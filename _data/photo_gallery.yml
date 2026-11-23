@@ -4,12 +4,14 @@
 default_widths: [640, 1280, 2560]
 
 regions:
+  - { key: "ak", label: "🇺🇸 Alaska" }
   - { key: "ca", label: "🇺🇸 California" }
   - { key: "ny", label: "🇺🇸 New York" }
   - { key: "jp", label: "🇯🇵 Japan" }
 
 # Map pins; each photo's "place" must match one of these ids.
 places:
+  - { id: "fairbanks", label: "Fairbanks", name: "Fairbanks, AK", region: "ak", lat: 64.8378, lng: -147.7164 }
   - { id: "stanford", label: "Stanford", name: "Stanford, CA", region: "ca", lat: 37.4275, lng: -122.1697 }
   - { id: "santa-monica", label: "Santa Monica", name: "Santa Monica, CA", region: "ca", lat: 34.0094, lng: -118.4973 }
   - { id: "petco-park", label: "Petco Park", name: "Petco Park, San Diego", region: "ca", lat: 32.7073, lng: -117.1566 }
@@ -23,6 +25,34 @@ places:
   - { id: "himeji", label: "Himeji", name: "Himeji, Japan", region: "jp", lat: 34.8394, lng: 134.6939 }
 
 photos:
+  - img: "fairbanks/DSC00774"
+    place: "fairbanks"
+    title: "🇺🇸 Fairbanks, AK"
+    date: "2026-11-23"
+    widths: [426, 853, 1707]
+    alt: "Hot Springs Gas in Fairbanks glowing green under a deep blue twilight sky, with a red GROCERY neon sign to the left and a thin orange band along the horizon"
+    exif:
+      - ["Camera", "Sony α6700"]
+      - ["Lens", "FE 20mm F1.8 G"]
+      - ["Focal", "20 mm"]
+      - ["Aperture", "f/4"]
+      - ["Shutter", "1/20"]
+      - ["ISO", "1250"]
+
+  - img: "fairbanks/DSC00422"
+    place: "fairbanks"
+    title: "🇺🇸 Fairbanks, AK"
+    date: "2026-11-21"
+    widths: [426, 853, 1706]
+    alt: "View from a dog sled behind a team of huskies running down a snowy trail through spruce forest, the trees streaked by motion blur under an overcast sky"
+    exif:
+      - ["Camera", "Sony α6700"]
+      - ["Lens", "FE 20mm F1.8 G"]
+      - ["Focal", "20 mm"]
+      - ["Aperture", "f/22"]
+      - ["Shutter", "1/5"]
+      - ["ISO", "125"]
+
   - img: "stanford/DSC09538"
     place: "stanford"
     title: "🇺🇸 Stanford, CA"
