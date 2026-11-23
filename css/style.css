@@ -567,6 +567,8 @@ footer {
 /* without align-self the row stretches the photo to a tall details panel and distorts it */
 .lightbox-body .lightbox-image { min-width: 0; max-height: calc(88vh - 52px); align-self: center; object-fit: contain; }
 .lightbox-image.has-lens { cursor: none; }
+/* the lightbox builds a video element on every gallery page; each page styles .lightbox-image as a block, which would otherwise override [hidden] */
+.lightbox-image[hidden] { display: none !important; }
 /* fixed to the viewport and click-through, so it never steals the image's mouse events */
 .lightbox-lens {
   display: none; position: fixed; z-index: 2100; width: 200px; height: 200px;
