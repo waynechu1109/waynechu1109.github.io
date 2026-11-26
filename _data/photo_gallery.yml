@@ -11,6 +11,7 @@ regions:
 
 # Map pins; each photo's "place" must match one of these ids.
 places:
+  - { id: "matanuska-glacier", label: "Matanuska Glacier", name: "Matanuska Glacier, AK", region: "ak", lat: 61.7906, lng: -147.7650 }
   - { id: "fairbanks", label: "Fairbanks", name: "Fairbanks, AK", region: "ak", lat: 64.8378, lng: -147.7164 }
   - { id: "stanford", label: "Stanford", name: "Stanford, CA", region: "ca", lat: 37.4275, lng: -122.1697 }
   - { id: "santa-monica", label: "Santa Monica", name: "Santa Monica, CA", region: "ca", lat: 34.0094, lng: -118.4973 }
@@ -25,6 +26,33 @@ places:
   - { id: "himeji", label: "Himeji", name: "Himeji, Japan", region: "jp", lat: 34.8394, lng: 134.6939 }
 
 photos:
+  - img: "matanuska_glacier/DSC01406"
+    place: "matanuska-glacier"
+    title: "🇺🇸 Matanuska Glacier, AK"
+    date: "2026-11-24"
+    alt: "Low winter sun bursting into a starburst between snow-covered peaks in the Matanuska Valley, with brush in the foreground streaked by motion blur"
+    exif:
+      - ["Camera", "Sony α6700"]
+      - ["Lens", "FE 20mm F1.8 G"]
+      - ["Focal", "20 mm"]
+      - ["Aperture", "f/22"]
+      - ["Shutter", "1/80"]
+      - ["ISO", "100"]
+
+  - img: "matanuska_glacier/DSC01087"
+    place: "matanuska-glacier"
+    title: "🇺🇸 Matanuska Glacier, AK"
+    date: "2026-11-24"
+    widths: [426, 853, 1707]
+    alt: "Black-and-white view of two snow-capped picnic tables half buried in snow, with the ridges of Matanuska Glacier and the mountains behind under a streaky sky"
+    exif:
+      - ["Camera", "Sony α6700"]
+      - ["Lens", "FE 20mm F1.8 G"]
+      - ["Focal", "20 mm"]
+      - ["Aperture", "f/5"]
+      - ["Shutter", "1/1250"]
+      - ["ISO", "160"]
+
   - img: "fairbanks/DSC00774"
     place: "fairbanks"
     title: "🇺🇸 Fairbanks, AK"
