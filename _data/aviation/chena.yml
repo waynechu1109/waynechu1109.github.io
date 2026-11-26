@@ -1,0 +1,35 @@
+- img: "chena_hotspring/DSC00638"
+  shot: "2026-11-22 13:56:46"
+  date: "2026-11-22"
+  title: "🇺🇸 Everts Air Cargo"
+  aircraft: "Douglas DC-6A"
+  regs: ["N6174C"]
+  story: "Hauled cargo for 62 years, from Flying Tiger Line in 1954 to Everts in Alaska, then made its last landing at a hot springs resort and was lifted onto pylons"
+  alt: "Everts Air Cargo Douglas DC-6A N6174C, with Charlie Brown and GOOD GRIEF painted on the nose, mounted on rusty steel pylons above frosted spruce and birch at Chena Hot Springs Resort, a red fire truck parked below"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "N6174C"]
+        - ["Type", "Douglas DC-6A"]
+        - ["MSN", "44075"]
+        - ["Line no.", "451"]
+        - ["Delivered", "1954-03-09"]
+        - ["Name", "Good Grief"]
+        - ["History", "Previously N34959 with Flying Tiger Line, N402US, N1281 and C-GBYN in Canada"]
+        - ["Note", "Never served with the military; its whole career was civil cargo"]
+        - ["Status", "Retired; flew its last flight into the Chena Hot Springs airstrip on 2016-10-02 and now stands on display on steel pylons at the resort"]
+      history:
+        - ["1954-03-09", "Delivered new to Flying Tiger Line as N34959"]
+        - ["1990", "Reportedly flown by Conifair Aviation in Quebec as C-GBYN, spraying against spruce budworm"]
+        - ["2009-11-02", "Registered to Everts Air Cargo of Fairbanks"]
+        - ["2016-10-02", "Last flight, landing at the Chena Hot Springs airstrip after 62 years of flying"]
+        - ["2018", "Reportedly hoisted onto three steel pylons that summer"]
+        - ["2022-05-18", "US registration N6174C canceled"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 20mm F1.8 G"]
+        - ["Focal", "20 mm"]
+        - ["Aperture", "f/4.5"]
+        - ["Shutter", "1/200"]
+        - ["ISO", "100"]

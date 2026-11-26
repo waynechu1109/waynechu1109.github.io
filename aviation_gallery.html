@@ -156,6 +156,7 @@ header_subtitle: "Selected aircraft photography organized by airport."
             { "key": "tw", "label": "🇹🇼 Taiwan" },
             { "key": "us", "label": "🇺🇸 Bay Area" },
             { "key": "jp", "label": "🇯🇵 Tokyo area" },
+            { "key": "ak", "label": "🇺🇸 Alaska" },
             { "key": "cn", "label": "🇨🇳 Guangzhou" }
           ],
           "spots": [
@@ -166,6 +167,7 @@ header_subtitle: "Selected aircraft photography organized by airport."
             { "label": "SJC", "name": "San Jose Mineta International Airport", "region": "us", "lat": 37.3626, "lng": -121.9291, "cards": "#ksjc .photo-card", "href": "ksjc" },
             { "label": "Fleet Week", "name": "SF Fleet Week", "region": "us", "lat": 37.808, "lng": -122.437, "cards": "#sf-fleet-week .photo-card", "href": "sf-fleet-week" },
             { "label": "Overhead", "name": "Overhead, Stanford", "region": "us", "lat": 37.4275, "lng": -122.1697, "cards": "#overhead .photo-card", "href": "overhead" },
+            { "label": "Chena", "name": "Chena Hot Springs Resort", "region": "ak", "lat": 65.0531, "lng": -146.0566, "cards": "#chena-hot-springs .photo-card", "href": "chena-hot-springs" },
             { "label": "HND", "name": "Tokyo Haneda Airport", "region": "jp", "lat": 35.5523, "lng": 139.7797, "cards": "#rjtt .photo-card", "href": "rjtt" },
             { "label": "NRT", "name": "Narita International Airport", "region": "jp", "lat": 35.7647, "lng": 140.3864, "cards": "#rjaa .photo-card", "href": "rjaa" },
             { "label": "OKO", "name": "Yokota Air Base", "region": "jp", "lat": 35.7485, "lng": 139.3485, "cards": "#rjty .photo-card", "href": "rjty" },
@@ -272,6 +274,7 @@ header_subtitle: "Selected aircraft photography organized by airport."
         <a href="#ksjc" class="resource-btn">🇺🇸 KSJC / SJC</a>
         <a href="#sf-fleet-week" class="resource-btn">🇺🇸 SF Fleet Week</a>
         <a href="#overhead" class="resource-btn">🇺🇸 Overhead</a>
+        <a href="#chena-hot-springs" class="resource-btn">🇺🇸 Chena Hot Springs</a>
         <a href="#rjtt" class="resource-btn">🇯🇵 RJTT / HND</a>
         <a href="#rjaa" class="resource-btn">🇯🇵 RJAA / NRT</a>
         <a href="#rjty" class="resource-btn">🇯🇵 RJTY / OKO</a>
@@ -424,6 +427,22 @@ header_subtitle: "Selected aircraft photography organized by airport."
         </p>
         <div class="photo-grid">
           {% assign sorted = site.data.aviation.overhead | sort: "shot" | reverse %}{% assign feat = sorted | where: "featured", true %}{% assign rest = sorted | where_exp: "p", "p.featured != true" %}{% assign photos = feat | concat: rest %}
+          {%- for p in photos %}{% include aviation_card.html p=p i=forloop.index n=photos.size %}{% endfor %}
+        </div>
+      </section>
+
+      <section id="chena-hot-springs" class="airport-section" data-code="CHENA" data-code-sub="Chena Hot Springs, Alaska" aria-labelledby="chena-hot-springs-heading">
+        <div class="airport-header">
+          <div>
+            <h3 id="chena-hot-springs-heading" class="airport-name">🇺🇸 Chena Hot Springs Resort</h3>
+            <p class="airport-meta">Alaska</p>
+          </div>
+        </div>
+        <p class="airport-description">
+          A hot springs resort at the end of Chena Hot Springs Road, northeast of Fairbanks, where an Everts Air Cargo DC-6 stands on steel pylons after its final landing on the resort&rsquo;s own airstrip.
+        </p>
+        <div class="photo-grid">
+          {% assign sorted = site.data.aviation.chena | sort: "shot" | reverse %}{% assign feat = sorted | where: "featured", true %}{% assign rest = sorted | where_exp: "p", "p.featured != true" %}{% assign photos = feat | concat: rest %}
           {%- for p in photos %}{% include aviation_card.html p=p i=forloop.index n=photos.size %}{% endfor %}
         </div>
       </section>
@@ -739,7 +758,7 @@ header_subtitle: "Selected aircraft photography organized by airport."
       var typeSelect = document.getElementById('browse-type');
       // shared-frame titles use the short name to fit, so fold it into the one the solo cards use
       var ALIAS = { 'JAL': 'Japan Airlines' };
-      var AIRLINER = /^(Boeing 7\d7|Airbus|Embraer E1|ATR|Fokker)/;
+      var AIRLINER = /^(Boeing 7\d7|Airbus|Embraer E1|ATR|Fokker|Douglas DC)/;
       // "Boeing 777-300ER, 737-800 & 787-9" lists three types; bare model numbers borrow the maker named before them
       function families(aircraft) {
         var maker = '';
