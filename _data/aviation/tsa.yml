@@ -181,3 +181,109 @@
         - ["Aperture", "f/9"]
         - ["Shutter", "1/500"]
         - ["ISO", "100"]
+
+- img: "tsa/DSC05651"
+  shot: "2015-11-16 10:4~"
+  date: "2015-11-16"
+  title: "🇹🇼 Mandarin Airlines"
+  aircraft: "Embraer E190"
+  regs: ["B-16829"]
+  liveries: ["Sun Moon Lake livery"]
+  alt: "Mandarin Airlines Embraer E190 B-16829 in the Sun Moon Lake livery, with a Formosan black bear carrying a red backpack and the characters 日月潭 on the fuselage, landing at Taipei Songshan Airport in front of city buildings"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "B-16829"]
+        - ["Now registered", "VH-ULH"]
+        - ["Type", "Embraer E190"]
+        - ["Variant", "ERJ-190AR"]
+        - ["MSN", "19000302"]
+        - ["Engines", "GE CF34-10E"]
+        - ["Delivered", "2009-07-24"]
+        - ["Livery", "Sun Moon Lake (日月潭彩繪機, also called 南投號), made with the Nantou County Government to promote tourism, with Sun Moon Lake, Yushan and a Formosan black bear"]
+        - ["Note", "Mandarin&rsquo;s eighth and last E190, leased from GECAS; reportedly billed at its debut as the world&rsquo;s first livery themed on a single scenic spot"]
+        - ["Status", "Now with National Jet Express in Australia as VH-ULH, based in Perth (seen 2026-09)"]
+      history:
+        - ["2009-07-24", "Delivered to Mandarin Airlines at São José dos Campos"]
+        - ["2010-11-24", "First flight in the Sun Moon Lake livery, to Hangzhou"]
+        - ["2021-09", "Reportedly back in standard colors by then"]
+        - ["2021-12-31", "Mandarin Airlines ended its E190 flying"]
+        - ["2022-03", "Registered VH-ULH in Australia"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony NEX-5R"]
+        - ["Focal", "167 mm"]
+        - ["Aperture", "f/9"]
+        - ["Shutter", "1/800"]
+        - ["ISO", "100"]
+
+- img: "tsa/DSC05684"
+  shot: "2015-11-16 10:50:23"
+  date: "2015-11-16"
+  title: "🇹🇼 Private"
+  aircraft: "Gulfstream G550"
+  regs: ["B-90609"]
+  alt: "White Gulfstream G550 business jet B-90609 with a red and blue cheatline taxiing at Taipei Songshan Airport, the red-and-white checkered wall behind"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "B-90609"]
+        - ["Now registered", "RP-C5300"]
+        - ["Type", "Gulfstream G550"]
+        - ["Variant", "GV-SP"]
+        - ["MSN", "5300"]
+        - ["Engines", "Rolls-Royce BR710"]
+        - ["Built", "2010"]
+        - ["History", "Rolled out as N300GA, the 300th G550"]
+        - ["Note", "One of Foxconn founder Terry Gou&rsquo;s business jets, according to Taiwanese media"]
+        - ["Status", "Moved to the Philippines as RP-C5300 after it was sold in 2025 (seen 2026-03)"]
+      history:
+        - ["2010-10", "Rolled out at Savannah as N300GA, Gulfstream&rsquo;s 300th G550"]
+        - ["2011-04-26", "Reportedly delivered to Taiwan as B-90609"]
+        - ["2025-01-17", "Reportedly registered N535PA in the US"]
+        - ["2025-06", "Registered RP-C5300 in the Philippines"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony NEX-5R"]
+        - ["Lens", "E 55-210mm F4.5-6.3 OSS"]
+        - ["Focal", "210 mm"]
+        - ["Aperture", "f/9"]
+        - ["Shutter", "1/800"]
+        - ["ISO", "100"]
+
+- img: "tsa/DSC05743"
+  shot: "2015-11-16 10:5~"
+  date: "2015-11-16"
+  title: "🇹🇼 Far Eastern Air Transport"
+  aircraft: "McDonnell Douglas MD-82"
+  regs: ["B-28021"]
+  liveries: ["NTHU Academic Train livery"]
+  alt: "Far Eastern Air Transport McDonnell Douglas MD-82 B-28021 with National Tsing Hua University titles under the windows, gear down on approach to Taipei Songshan Airport above the golden roof of the Grand Hotel"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "B-28021"]
+        - ["Type", "McDonnell Douglas MD-82"]
+        - ["Variant", "DC-9-82"]
+        - ["MSN", "53167"]
+        - ["Line no.", "2056"]
+        - ["First flight", "1993-03"]
+        - ["Delivered", "1993-04-06"]
+        - ["History", "Previously N836AU with USAir"]
+        - ["Livery", "清華大學高中學術列車, promoting National Tsing Hua University&rsquo;s talks for high schools across Taiwan; NTHU called it Taiwan&rsquo;s first university-themed aircraft livery"]
+        - ["Status", "Stored at Taipei Songshan since Far Eastern Air Transport stopped flying on 2019-12-12; no later fate found"]
+      history:
+        - ["1993-04-06", "Delivered new to USAir as N836AU"]
+        - ["1995-06-09", "Joined Far Eastern Air Transport as B-28021"]
+        - ["2004-08-24", "Ran off the runway at Taipei Songshan as flight EF182"]
+        - ["2007-08-22", "Right main gear left the runway at Magong as flight EF185"]
+        - ["2014-04-12", "Unveiled in the NTHU Academic Train livery at FAT&rsquo;s Taichung to Magong launch"]
+        - ["2019-12-12", "Flew Kinmen to Taipei on Far Eastern&rsquo;s last night of service"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony NEX-5R"]
+        - ["Focal", "210 mm"]
+        - ["Aperture", "f/9"]
+        - ["Shutter", "1/800"]
+        - ["ISO", "100"]
+
