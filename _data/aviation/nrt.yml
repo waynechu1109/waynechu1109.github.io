@@ -500,3 +500,37 @@
         - ["Shutter", "1/60"]
         - ["ISO", "400"]
 
+- img: "nrt/DSC01280"
+  shot: "2016-02-14 14:25:02"
+  date: "2016-02-14"
+  title: "🇷🇺 S7 Airlines"
+  aircraft: "Airbus A320"
+  regs: ["VP-BOG"]
+  alt: "S7 Airlines Airbus A320 VP-BOG in its lime-green livery with walking passenger silhouettes, hooked up to a tug at Tokyo Narita Airport with a ground marshaller in front"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "VP-BOG"]
+        - ["Now registered", "RA-73182"]
+        - ["Type", "Airbus A320"]
+        - ["Variant", "A320-214"]
+        - ["MSN", "5559"]
+        - ["Engines", "CFM56-5B4"]
+        - ["First flight", "2013-03-04"]
+        - ["Delivered", "2013-04-05"]
+        - ["Note", "S7 flew to Narita from Vladivostok and Khabarovsk at the time; it has not flown to Japan since suspending its international flights on 2022-03-05"]
+        - ["Status", "Still flying with S7 Airlines as RA-73182, in the Malyar street-art livery (seen 2026-11)"]
+      history:
+        - ["2013-04-05", "Delivered new to S7 Airlines on the Bermuda register"]
+        - ["2015-10-12", "Overflown by an L410 while holding on the runway at Petropavlovsk-Kamchatsky"]
+        - ["2021-04-30", "First flight in the Malyar livery, made with St Petersburg&rsquo;s Street Art Museum, from Mineralnye Vody to Moscow"]
+        - ["2022", "Moved to the Russian register as RA-73182, reportedly in April"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony NEX-5R"]
+        - ["Lens", "E 55-210mm F4.5-6.3 OSS"]
+        - ["Focal", "173 mm"]
+        - ["Aperture", "f/6.3"]
+        - ["Shutter", "1/320"]
+        - ["ISO", "125"]
+
