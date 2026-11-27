@@ -2041,3 +2041,36 @@
         - ["Shutter", "1/800"]
         - ["ISO", "100"]
 
+- img: "tpe/DSC00238"
+  shot: "2024-09-17 15:28:37"
+  date: "2024-09-17"
+  title: "🇹🇼 China Airlines Cargo"
+  aircraft: "Boeing 747-400F"
+  regs: ["B-18716"]
+  alt: "China Airlines Cargo Boeing 747-400F B-18716 climbing steeply out of Taiwan Taoyuan International Airport against green hills and dark clouds, heat haze rippling over the buildings below"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "B-18716"]
+        - ["Now registered", "TF-AKG"]
+        - ["Type", "Boeing 747-400F"]
+        - ["Variant", "747-409F (SCD)"]
+        - ["MSN", "33732"]
+        - ["Line no.", "1339"]
+        - ["Engines", "GE CF6-80C2"]
+        - ["Delivered", "2003-12-12"]
+        - ["Note", "One of three 747-400Fs China Airlines sold to Air Atlanta Icelandic in 2024"]
+        - ["Status", "Now with Air Atlanta Icelandic as TF-AKG, owned by Network Aviation (seen 2026-11)"]
+      history:
+        - ["2003-12-12", "Delivered new to China Airlines"]
+        - ["2013-09-08", "An air-conditioning duct came loose in cruise on flight CI5621 to Abu Dhabi; the crew made an emergency descent and returned to Taoyuan"]
+        - ["2024-12", "Handed over to Air Atlanta Icelandic and registered TF-AKG in Iceland"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6000"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "400 mm"]
+        - ["Aperture", "f/5.6"]
+        - ["Shutter", "1/2500"]
+        - ["ISO", "100"]
+
