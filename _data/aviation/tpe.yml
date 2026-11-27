@@ -2014,3 +2014,30 @@
         - ["Shutter", "1/500"]
         - ["ISO", "100"]
 
+- img: "tpe/DSC09890"
+  shot: "2025-08-14 17:15:12"
+  date: "2025-08-14"
+  title: "🇲🇾 Batik Air Malaysia"
+  aircraft: "Boeing 737 MAX 8"
+  regs: ["9M-LRF"]
+  alt: "Batik Air Malaysia Boeing 737 MAX 8 9M-LRF, its tail in a red, yellow and blue batik pattern, taxiing at Taiwan Taoyuan International Airport in late-afternoon sun"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "9M-LRF"]
+        - ["Type", "Boeing 737 MAX 8"]
+        - ["Variant", "737-8"]
+        - ["MSN", "42994"]
+        - ["History", "Briefly flew for parent Lion Air in Indonesia as PK-LQM"]
+        - ["Status", "Still flying with Batik Air Malaysia (seen 2026-11)"]
+      history:
+        - ["2017-06", "Reportedly delivered to Malindo Air, now Batik Air Malaysia"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6000"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "324 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/800"]
+        - ["ISO", "100"]
+
