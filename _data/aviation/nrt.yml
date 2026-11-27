@@ -1,11 +1,11 @@
-- img: "nrt/DSC06510"
-  shot: "2025-03-09 16:45:09"
+- img: "nrt/DSC06523"
+  shot: "2025-03-09 16:45:21"
   date: "2025-03-09"
   title: "🇸🇬 Singapore Airlines"
   aircraft: "Boeing 777-300ER"
   regs: ["9V-SWM"]
   liveries: ["Star Alliance livery"]
-  alt: "Singapore Airlines Boeing 777-300ER in Star Alliance livery on approach to Tokyo Narita Airport"
+  alt: "Singapore Airlines Boeing 777-300ER 9V-SWM in the Star Alliance livery, gear down on approach to Tokyo Narita Airport against a pastel evening sky with pink clouds below"
   details:
     - group: "Aircraft"
       rows:
@@ -23,9 +23,9 @@
       rows:
         - ["Camera", "Sony α6000"]
         - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
-        - ["Focal", "342 mm"]
+        - ["Focal", "238 mm"]
         - ["Aperture", "f/8"]
-        - ["Shutter", "1/250"]
+        - ["Shutter", "1/200"]
         - ["ISO", "250"]
 
 - img: "nrt/DSC05882"
@@ -533,4 +533,149 @@
         - ["Aperture", "f/6.3"]
         - ["Shutter", "1/320"]
         - ["ISO", "125"]
+
+- img: "nrt/DSC05443"
+  shot: "2025-03-09 07:07:05"
+  date: "2025-03-09"
+  title: "🇱🇰 SriLankan Airlines"
+  aircraft: "Airbus A330-300"
+  regs: ["4R-ALP"]
+  alt: "SriLankan Airlines Airbus A330-300 4R-ALP taxiing on a wet apron at Tokyo Narita Airport on a gray morning, its red, orange and green peacock tail against dark cedar trees"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "4R-ALP"]
+        - ["Type", "Airbus A330-300"]
+        - ["Variant", "A330-343"]
+        - ["MSN", "1669"]
+        - ["Engines", "Rolls-Royce Trent 772B"]
+        - ["Delivered", "2015-11"]
+        - ["Name", "City of Hasthi Shailapura, the old name of Kurunegala"]
+        - ["Note", "Delivered new to SriLankan, its only operator"]
+        - ["Status", "Still flying with SriLankan Airlines (seen 2026-11)"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6000"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "187 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/320"]
+        - ["ISO", "160"]
+
+- img: "nrt/DSC05838"
+  shot: "2025-03-09 11:18:24"
+  date: "2025-03-09"
+  title: "🇨🇳 Juneyao Air"
+  aircraft: "Boeing 787-9"
+  regs: ["B-208A"]
+  liveries: ["Chinese Silk Ribbon livery"]
+  alt: "Juneyao Air Boeing 787-9 B-208A in the Chinese Silk Ribbon livery, a maroon and gold ribbon sweeping along the fuselage, taxiing head-on at Tokyo Narita Airport with red engine nacelles"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "B-208A"]
+        - ["Type", "Boeing 787-9"]
+        - ["MSN", "64314"]
+        - ["Engines", "GE GEnx-1B"]
+        - ["Delivered", "2018-12"]
+        - ["Livery", "Chinese Silk Ribbon (中国丝带), a flowing red silk ribbon from Juneyao&rsquo;s public 787 livery contest, presented as a tribute to the Belt and Road initiative"]
+        - ["Note", "Reportedly Juneyao&rsquo;s third 787; the second in the Silk Ribbon scheme after B-207N, and Juneyao says every one of its 787s wears a special livery"]
+        - ["Status", "Still flying with Juneyao Air (seen 2026-10)"]
+      history:
+        - ["2018-12", "Delivered new to Juneyao Air in the Chinese Silk Ribbon livery"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6000"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "400 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/640"]
+        - ["ISO", "100"]
+
+- img: "nrt/DSC06202"
+  shot: "2025-03-09 13:50:40"
+  date: "2025-03-09"
+  title: "🇸🇲 Private"
+  aircraft: "Gulfstream G650ER"
+  regs: ["T7-88999"]
+  alt: "Blue and white Gulfstream G650ER T7-88999 with a magenta stripe, gear down on approach to Tokyo Narita Airport against dark clouds"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "T7-88999"]
+        - ["Type", "Gulfstream G650ER"]
+        - ["MSN", "6565"]
+        - ["Engines", "Rolls-Royce BR725"]
+        - ["Operator", "Green Tree Aviation Technology, based at Taipei Songshan"]
+        - ["Note", "Registered in San Marino (T7) though its operator is Taiwanese"]
+        - ["Status", "Still flying as T7-88999 (seen 2026-06)"]
+      history:
+        - ["2024-05", "Registered T7-88999 in San Marino"]
+        - ["2024-06", "Ferried from Gulfstream&rsquo;s Appleton completion center via Vancouver and Nagoya to Taipei Songshan"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6000"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "400 mm"]
+        - ["Aperture", "f/7.1"]
+        - ["Shutter", "1/1000"]
+        - ["ISO", "100"]
+
+- img: "nrt/DSC06468"
+  shot: "2025-03-09 16:28:37"
+  date: "2025-03-09"
+  title: "🇸🇬 Singapore Airlines"
+  aircraft: "Boeing 777-300ER"
+  regs: ["9V-SWZ"]
+  alt: "Singapore Airlines Boeing 777-300ER 9V-SWZ taxiing head-on at Tokyo Narita Airport in low golden evening sun, dark cedar trees behind"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "9V-SWZ"]
+        - ["Type", "Boeing 777-300ER"]
+        - ["Variant", "777-312ER"]
+        - ["MSN", "42239"]
+        - ["Line no.", "1266"]
+        - ["Engines", "GE90-115B"]
+        - ["Delivered", "2015-01-27"]
+        - ["Status", "Still flying with Singapore Airlines (seen 2026-11)"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6000"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "400 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/320"]
+        - ["ISO", "160"]
+
+- img: "nrt/DSC06580"
+  shot: "2025-03-09 16:55:37"
+  date: "2025-03-09"
+  title: "🇦🇺 Jetstar Airways"
+  aircraft: "Boeing 787-8"
+  regs: ["VH-VKD"]
+  alt: "Jetstar Airways Boeing 787-8 VH-VKD in silver and orange, gear down on approach to Tokyo Narita Airport under a hazy pink evening sky"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "VH-VKD"]
+        - ["Type", "Boeing 787-8"]
+        - ["MSN", "36229"]
+        - ["Line no.", "142"]
+        - ["Engines", "GE GEnx-1B"]
+        - ["Delivered", "2013-12-31"]
+        - ["Note", "The third 787 delivered to the Qantas Group"]
+        - ["Status", "Still with Jetstar Airways; reportedly in Hong Kong for its new cabin since 2026-10-23"]
+      history:
+        - ["2013-12-31", "Accepted by Jetstar at Everett"]
+        - ["2014-01-23", "Reportedly flew its first revenue flight, Sydney to Denpasar"]
+        - ["2026-10-23", "Reportedly ferried from Melbourne to Hong Kong for a cabin refit that doubles Business to 44 seats"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6000"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "288 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/250"]
+        - ["ISO", "400"]
 
