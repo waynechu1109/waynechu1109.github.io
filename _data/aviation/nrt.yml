@@ -122,16 +122,22 @@
   title: "🇨🇳 Juneyao Air"
   aircraft: "Boeing 787-9"
   regs: ["B-208A"]
-  alt: "Juneyao Air Boeing 787-9 B-208A on approach to Narita International Airport"
+  liveries: ["Chinese Silk Ribbon livery"]
+  alt: "Juneyao Air Boeing 787-9 B-208A in the Chinese Silk Ribbon livery, a red and gold ribbon sweeping from the nose to the tail, gear down on approach to Tokyo Narita Airport under a blue sky with scattered clouds"
   details:
     - group: "Aircraft"
       rows:
         - ["Registration", "B-208A"]
         - ["Type", "Boeing 787-9"]
         - ["MSN", "64314"]
+        - ["Engines", "GE GEnx-1B"]
         - ["First flight", "2018-12-06"]
-        - ["Delivered", "2018-12-22"]
-        - ["Status", "Still flying with Juneyao Air (seen 2026-09)"]
+        - ["Delivered", "2018-12"]
+        - ["Livery", "Chinese Silk Ribbon (中国丝带), a flowing red silk ribbon from Juneyao&rsquo;s public 787 livery contest, presented as a tribute to the Belt and Road initiative"]
+        - ["Note", "Reportedly Juneyao&rsquo;s third 787; the second in the Silk Ribbon scheme after B-207N, and Juneyao says every one of its 787s wears a special livery"]
+        - ["Status", "Still flying with Juneyao Air (seen 2026-10)"]
+      history:
+        - ["2018-12", "Delivered new to Juneyao Air in the Chinese Silk Ribbon livery"]
     - group: "Photo"
       rows:
         - ["Camera", "Sony α6000"]
@@ -577,6 +583,7 @@
         - ["Type", "Boeing 787-9"]
         - ["MSN", "64314"]
         - ["Engines", "GE GEnx-1B"]
+        - ["First flight", "2018-12-06"]
         - ["Delivered", "2018-12"]
         - ["Livery", "Chinese Silk Ribbon (中国丝带), a flowing red silk ribbon from Juneyao&rsquo;s public 787 livery contest, presented as a tribute to the Belt and Road initiative"]
         - ["Note", "Reportedly Juneyao&rsquo;s third 787; the second in the Silk Ribbon scheme after B-207N, and Juneyao says every one of its 787s wears a special livery"]
@@ -678,4 +685,33 @@
         - ["Aperture", "f/8"]
         - ["Shutter", "1/250"]
         - ["ISO", "400"]
+
+- img: "nrt/DSC06157"
+  shot: "2025-03-09 13:39:22"
+  date: "2025-03-09"
+  title: "🇹🇼 STARLUX Airlines"
+  aircraft: "Airbus A350-900"
+  regs: ["B-58506"]
+  alt: "Close-up of the nose of STARLUX Airlines Airbus A350-900 B-58506 taxiing at Tokyo Narita Airport, a pilot in a headset visible through the cockpit window above the gold belly"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "B-58506"]
+        - ["Type", "Airbus A350-900"]
+        - ["Variant", "A350-941"]
+        - ["MSN", "685"]
+        - ["Delivered", "2024-08"]
+        - ["History", "Flew its Airbus test flights as F-WZHE"]
+        - ["Status", "Still flying with STARLUX Airlines (seen 2026-11)"]
+      history:
+        - ["2024-08-07", "Reportedly made its first flight at Toulouse"]
+        - ["2024-08-29", "Reportedly ferried from Toulouse to Taipei on delivery"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6000"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "400 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/2500"]
+        - ["ISO", "100"]
 
