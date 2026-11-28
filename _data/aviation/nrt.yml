@@ -715,3 +715,115 @@
         - ["Shutter", "1/2500"]
         - ["ISO", "100"]
 
+- img: "nrt/DSC05482"
+  shot: "2025-03-09 07:09:25"
+  date: "2025-03-09"
+  title: "🇱🇰 SriLankan Airlines"
+  aircraft: "Airbus A330-300"
+  regs: ["4R-ALP"]
+  alt: "Close-up of the nose of SriLankan Airlines Airbus A330-300 4R-ALP at Tokyo Narita Airport, with its name City of Hasthi Shailapura, the Sri Lankan flag and two pilots behind the cockpit windows, one engine filling the left of the frame"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "4R-ALP"]
+        - ["Type", "Airbus A330-300"]
+        - ["Variant", "A330-343"]
+        - ["MSN", "1669"]
+        - ["Engines", "Rolls-Royce Trent 772B"]
+        - ["Delivered", "2015-11"]
+        - ["Name", "City of Hasthi Shailapura, the old name of Kurunegala"]
+        - ["Note", "Delivered new to SriLankan, its only operator"]
+        - ["Status", "Still flying with SriLankan Airlines (seen 2026-11)"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6000"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "400 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/500"]
+        - ["ISO", "160"]
+
+- img: "nrt/DSC06665"
+  shot: "2025-03-09 17:03:08"
+  date: "2025-03-09"
+  title: "🇶🇦 Qatar Airways"
+  aircraft: "Boeing 777-300ER"
+  regs: ["A7-BEJ"]
+  alt: "Qatar Airways Boeing 777-300ER A7-BEJ taxiing toward the camera at dusk at Tokyo Narita Airport, a Japan Airlines 787 at the gate and cargo pallets behind"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "A7-BEJ"]
+        - ["Type", "Boeing 777-300ER"]
+        - ["Variant", "777-3DZ(ER)"]
+        - ["MSN", "60336"]
+        - ["Engines", "GE90-115B"]
+        - ["Status", "Still flying with Qatar Airways (seen 2026-11)"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6000"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "100 mm"]
+        - ["Aperture", "f/7.1"]
+        - ["Shutter", "1/60"]
+        - ["ISO", "500"]
+
+- img: "nrt/DSC05515"
+  shot: "2025-03-09 07:18:16"
+  date: "2025-03-09"
+  title: "🇯🇵 Nippon Cargo Airlines"
+  aircraft: "Boeing 747-8F"
+  regs: ["JA14KZ"]
+  alt: "Nippon Cargo Airlines Boeing 747-8F JA14KZ with its blue NCA tail taxiing on a wet apron at Tokyo Narita Airport on a gray morning, dark cedar trees behind"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "JA14KZ"]
+        - ["Type", "Boeing 747-8F"]
+        - ["Variant", "747-8KZF"]
+        - ["MSN", "37394"]
+        - ["Line no.", "1469"]
+        - ["Engines", "GE GEnx-2B"]
+        - ["Delivered", "2013-11"]
+        - ["Note", "Reportedly completed by Boeing as an unsold white tail in 2013-01 before NCA took it"]
+        - ["Status", "Still flying with Nippon Cargo Airlines (seen 2026-11)"]
+      history:
+        - ["2013-11", "Delivered to Nippon Cargo Airlines"]
+        - ["2022-02-11", "Lost a left-wing flap track fairing while landing at Narita on KZ226 from Shanghai; nobody was hurt"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6000"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "173 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/400"]
+        - ["ISO", "160"]
+
+- img: "nrt/DSC06831"
+  shot: "2025-03-09 18:56:07"
+  date: "2025-03-09"
+  title: "🇦🇺 Qantas"
+  aircraft: "Airbus A330-300"
+  regs: ["VH-QPF"]
+  alt: "Qantas Airbus A330-300 VH-QPF taxiing at night at Tokyo Narita Airport, its red kangaroo tail and white fuselage lit by apron floodlights and its own landing light against a black sky"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "VH-QPF"]
+        - ["Type", "Airbus A330-300"]
+        - ["Variant", "A330-303"]
+        - ["MSN", "595"]
+        - ["Built", "2004"]
+        - ["Name", "Esperance"]
+        - ["Status", "Still flying with Qantas (seen 2026-11)"]
+      history:
+        - ["2004-06-18", "Reportedly delivered new to Qantas"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6000"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "189 mm"]
+        - ["Aperture", "f/5.6"]
+        - ["Shutter", "1/40"]
+        - ["ISO", "10000"]
+
