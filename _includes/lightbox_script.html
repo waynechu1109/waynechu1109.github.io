@@ -359,7 +359,7 @@
           return card ? card.id : "";
         }
         function setHash(id) {
-          // only the aviation page has linkable cards; elsewhere leave the address alone
+          // only pages that give their cards ids and a share button get linkable photos
           if (!shareBtn) return;
           shareBtn.hidden = !id;
           history.replaceState(history.state, "", location.pathname + location.search + (id ? "#" + id : ""));

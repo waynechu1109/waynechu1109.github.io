@@ -28,7 +28,7 @@ places:
 photos:
   - img: "matanuska_glacier/DSC01406"
     place: "matanuska-glacier"
-    title: "🇺🇸 Matanuska Glacier, AK"
+    title: "🇺🇸 Matanuska Valley, AK"
     date: "2026-11-24"
     alt: "Low winter sun bursting into a starburst between snow-covered peaks in the Matanuska Valley, with brush in the foreground streaked by motion blur"
     exif:
@@ -55,7 +55,7 @@ photos:
 
   - img: "fairbanks/DSC00774"
     place: "fairbanks"
-    title: "🇺🇸 Fairbanks, AK"
+    title: "🇺🇸 Hot Springs Gas, Fairbanks"
     date: "2026-11-23"
     widths: [426, 853, 1707]
     alt: "Hot Springs Gas in Fairbanks glowing green under a deep blue twilight sky, with a red GROCERY neon sign to the left and a thin orange band along the horizon"
@@ -69,7 +69,7 @@ photos:
 
   - img: "fairbanks/DSC00422"
     place: "fairbanks"
-    title: "🇺🇸 Fairbanks, AK"
+    title: "🇺🇸 Dog sledding near Fairbanks"
     date: "2026-11-21"
     widths: [426, 853, 1706]
     alt: "View from a dog sled behind a team of huskies running down a snowy trail through spruce forest, the trees streaked by motion blur under an overcast sky"
@@ -83,7 +83,7 @@ photos:
 
   - img: "stanford/DSC09538"
     place: "stanford"
-    title: "🇺🇸 Stanford, CA"
+    title: "🇺🇸 Stanford campus"
     date: "2026-11-10"
     widths: [426, 853, 1706]  # portrait: actual pixel widths of the -640/-1280/-2560 files
     alt: "Autumn tree in golden and orange leaves on the Stanford campus with the sun bursting through its branches into a starburst"
@@ -97,7 +97,7 @@ photos:
 
   - img: "santa_monica/DSC03656"
     place: "santa-monica"
-    title: "🇺🇸 Santa Monica, CA"
+    title: "🇺🇸 Santa Monica Bay"
     date: "2026-07-06"
     alt: "Lifeguard boat crossing Santa Monica Bay with the hazy Santa Monica Mountains behind"
     exif:
@@ -123,7 +123,7 @@ photos:
 
   - img: "sf/DSC04281"
     place: "san-francisco"
-    title: "🇺🇸 San Francisco, CA"
+    title: "🇺🇸 Golden Gate Bridge, San Francisco"
     date: "2026-08-16"
     alt: "Golden Gate Bridge seen from a grassy hillside under heavy clouds"
     exif:
@@ -176,7 +176,7 @@ photos:
 
   - img: "tokyo/DSC06882"
     place: "tokyo"
-    title: "🇯🇵 Tokyo, Japan"
+    title: "🇯🇵 Tokyo Skytree"
     date: "2025-03-10"
     alt: "Tokyo Skytree lit up at night at the end of a narrow street, with light trails from a passing bus"
     exif:
@@ -189,7 +189,7 @@ photos:
 
   - img: "tokyo/DSC08008"
     place: "tokyo"
-    title: "🇯🇵 Tokyo, Japan"
+    title: "🇯🇵 Sensō-ji, Asakusa"
     date: "2025-03-12"
     alt: "Sensō-ji Hōzōmon gate and five-story pagoda lit up at night in Asakusa"
     exif:
@@ -202,7 +202,7 @@ photos:
 
   - img: "tokyo/DSC08019"
     place: "tokyo"
-    title: "🇯🇵 Tokyo, Japan"
+    title: "🇯🇵 Kaminarimon, Asakusa"
     date: "2025-03-12"
     alt: "Kaminarimon gate and its giant red lantern at night on a rain-wet street in Asakusa"
     exif:
@@ -215,7 +215,7 @@ photos:
 
   - img: "tokyo/DSC08778"
     place: "tokyo"
-    title: "🇯🇵 Tokyo, Japan"
+    title: "🇯🇵 Tokyo Tower"
     date: "2025-03-14"
     alt: "Tokyo Tower framed between dark buildings against a clear blue sky"
     exif:
@@ -228,7 +228,7 @@ photos:
 
   - img: "himeji/DSC01346"
     place: "himeji"
-    title: "🇯🇵 Himeji, Japan"
+    title: "🇯🇵 Himeji Castle"
     date: "2023-01-17"
     alt: "White main keep of Himeji Castle against a cloudy blue sky"
     exif:
@@ -241,7 +241,7 @@ photos:
 
   - img: "himeji/DSC01354"
     place: "himeji"
-    title: "🇯🇵 Himeji, Japan"
+    title: "🇯🇵 Otemae-dori from Himeji Castle"
     date: "2023-01-17"
     alt: "View from Himeji Castle down the tree-lined Otemae-dori into Himeji city"
     exif:
@@ -254,7 +254,7 @@ photos:
 
   - img: "yosemite/DSC03092"
     place: "yosemite"
-    title: "🇺🇸 Yosemite, CA"
+    title: "🇺🇸 Yosemite Valley, CA"
     date: "2026-05-24"
     alt: "Last sunlight on a granite cliff ridge above a dark forest in Yosemite Valley"
     exif:
@@ -267,7 +267,7 @@ photos:
 
   - img: "ny/DSC05248"
     place: "new-york"
-    title: "🇺🇸 New York, NY"
+    title: "🇺🇸 Lower Manhattan, New York"
     date: "2026-09-23"
     alt: "Aerial view over Lower Manhattan and the Hudson River under heavy clouds"
     exif:

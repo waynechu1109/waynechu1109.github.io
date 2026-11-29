@@ -1,28 +1,30 @@
 {%- assign p = include.p -%}
 {%- assign base = "media/gallery/photo_gallery/" | append: p.img -%}
 {%- assign w = p.widths | default: site.data.photo_gallery.default_widths -%}
-        <article class="scene-card" data-place="{{ p.place }}">
-          <div class="scene-frame">
-            <img
-              src="{{ base }}-1280.jpg"
-              srcset="{{ base }}-640.jpg {{ w[0] }}w, {{ base }}-1280.jpg {{ w[1] }}w, {{ base }}-2560.jpg {{ w[2] }}w"
-              sizes="(max-width: 640px) 92vw, (max-width: 900px) 46vw, 340px"
-              data-full="{{ base }}-2560.jpg"
-              alt="{{ p.alt }}"
-              class="photo-image"
-              loading="lazy"
-            />
-          </div>
-          <div class="scene-body">
+{%- comment %} files are cut to 1280 on the long edge, so a portrait's middle width gives its ratio;
+landscapes are taken as 3:2 until the image loads and the script reads its real size {% endcomment -%}
+{%- if p.widths %}{% assign r = w[1] | times: 1.0 | divided_by: 1280 | round: 4 %}{% else %}{% assign r = p.ratio | default: 1.5 %}{% endif -%}
+        <article class="scene-card" id="p-{{ p.img | replace: '/', '-' }}" data-place="{{ p.place }}" style="--r: {{ r }}">
+          <img
+            src="{{ base }}-1280.jpg"
+            srcset="{{ base }}-640.jpg {{ w[0] }}w, {{ base }}-1280.jpg {{ w[1] }}w, {{ base }}-2560.jpg {{ w[2] }}w"
+            sizes="(max-width: 640px) 92vw, 560px"
+            data-full="{{ base }}-2560.jpg"
+            alt="{{ p.alt }}"
+            class="photo-image"
+            loading="lazy"
+          />
+          <div class="scene-caption">
             <h3 class="scene-title">{{ p.title }}</h3>
-            <p class="scene-date"><time datetime="{{ p.date }}">{{ p.date }}</time></p>
-            <details class="exif-details">
-              <summary>Photo info</summary>
-              <ul class="exif-list">
-                {%- for row in p.exif %}
-                <li><span class="exif-key">{{ row[0] }}</span><span class="exif-val">{{ row[1] }}</span></li>
-                {%- endfor %}
-              </ul>
-            </details>
+            <time class="scene-date" datetime="{{ p.date }}">{{ p.date }}</time>
           </div>
+          {%- comment %} never shown on the card; the lightbox copies it into its details panel {% endcomment %}
+          <details class="exif-details" hidden>
+            <summary>Photo info</summary>
+            <ul class="exif-list">
+              {%- for row in p.exif %}
+              <li><span class="exif-key">{{ row[0] }}</span><span class="exif-val">{{ row[1] }}</span></li>
+              {%- endfor %}
+            </ul>
+          </details>
         </article>

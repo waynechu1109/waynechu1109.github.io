@@ -46,6 +46,18 @@ header_subtitle: "Cities, landscapes, and moments worth remembering."
       <div class="scenes-grid">
         {%- for p in pg.photos %}{% include scene_card.html p=p %}{% endfor %}
       </div>
+      <script>
+        /* the page guesses each landscape at 3:2; a panorama or square crop corrects its row once it loads */
+        document.querySelectorAll('.scene-card .photo-image').forEach(function (img) {
+          function fit() {
+            if (!img.naturalWidth) return;
+            var r = img.naturalWidth / img.naturalHeight;
+            var card = img.closest('.scene-card');
+            if (Math.abs(r - parseFloat(card.style.getPropertyValue('--r'))) > 0.02) card.style.setProperty('--r', r.toFixed(4));
+          }
+          if (img.complete) fit(); else img.addEventListener('load', fit);
+        });
+      </script>
     </section>
   </main>
 
@@ -61,6 +73,7 @@ header_subtitle: "Cities, landscapes, and moments worth remembering."
       </div>
       <div class="lightbox-bar">
         <button class="lightbox-info-toggle" type="button" aria-expanded="false" aria-controls="lightbox-info" hidden>Details</button>
+        <button class="lightbox-share" type="button" hidden>Copy link</button>
       </div>
     </div>
     <button class="lightbox-nav lightbox-next" type="button" aria-label="Next photo">
