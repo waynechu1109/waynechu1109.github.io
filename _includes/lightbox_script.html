@@ -60,10 +60,10 @@
         }
 
         function captionFor(img) {
-          var card = img.closest(".photo-card");
+          var card = img.closest(".photo-card, .scene-card");
           if (!card) return "";
           var parts = [];
-          [".photo-title", ".photo-aircraft", ".reg-chip", ".photo-date time"].forEach(function (sel) {
+          [".photo-title", ".photo-aircraft", ".reg-chip", ".photo-date time", ".scene-title", ".scene-date"].forEach(function (sel) {
             card.querySelectorAll(sel).forEach(function (el) {
               var text = el.textContent.trim();
               if (text) parts.push(text);

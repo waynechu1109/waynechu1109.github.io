@@ -594,6 +594,10 @@ footer {
   gap: 8px 12px; margin-top: 14px; max-width: 100%;
 }
 .lightbox-bar:empty { display: none; }
+.lightbox-caption {
+  max-width: 100%; color: #e8eef5; font-size: .92rem; font-weight: 600;
+  text-align: center; letter-spacing: .02em;
+}
 .lightbox-bar .lightbox-caption { margin: 0; }
 .lightbox-info-toggle, .lightbox-share, .lightbox-sound {
   padding: 5px 14px; border-radius: 999px; cursor: pointer;
