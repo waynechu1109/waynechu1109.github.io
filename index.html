@@ -15,6 +15,11 @@ og_url: "https://waynechu1109.github.io/"
   <main id="pagecontainer">
     <section class="inner-page">
       <hr class="custom-hr" />
+      <p class="intro">
+        I'm a graduate researcher at the <a href="https://svl.stanford.edu/" target="_blank" rel="noopener noreferrer">Stanford Vision and Learning Lab</a>, collaborating with <a href="https://research.nvidia.com/labs/gear/" target="_blank" rel="noopener noreferrer">NVIDIA GEAR</a> on SimFoundry, a real-to-sim-to-real pipeline for training and evaluating robot manipulation policies. Earlier, I deployed real-time perception models on robots and vehicles at ITRI, and conducted remote research on 3D reconstruction with
+        <a href="https://www.weimingzhi.com/home" target="_blank" rel="noopener noreferrer">Prof. Weiming Zhi</a> and <a href="https://tyz1030.github.io/#about" target="_blank" rel="noopener noreferrer">Dr. Tianyi Zhang</a> at <a href="https://droplab.ri.cmu.edu/" target="_blank" rel="noopener noreferrer">the DROP Lab</a>, Carnegie Mellon University. <a href="#research-and-project" class="intro-more">See my research &darr;</a>
+      </p>
+
       <section class="news-section" aria-labelledby="news">
         <div class="news-header">
           <h2 id="news" class="news-title">News</h2>
@@ -77,31 +82,6 @@ og_url: "https://waynechu1109.github.io/"
           </details>
         </div>
       </section>
-
-      <p class="section-kicker">🌟 Highlight 🌟</p>
-
-      <p>
-        I'm a graduate researcher at the <a href="https://svl.stanford.edu/" target="_blank" rel="noopener noreferrer">Stanford Vision and Learning Lab</a>, collaborating with <a href="https://research.nvidia.com/labs/gear/" target="_blank" rel="noopener noreferrer">NVIDIA GEAR</a> on SimFoundry, a real-to-sim-to-real pipeline for training and evaluating robot manipulation policies. Earlier, I deployed real-time perception models on robots and vehicles at ITRI, and conducted remote research on 3D reconstruction with
-        <a href="https://www.weimingzhi.com/home" target="_blank" rel="noopener noreferrer">Prof. Weiming Zhi</a> and <a href="https://tyz1030.github.io/#about" target="_blank" rel="noopener noreferrer">Dr. Tianyi Zhang</a> at <a href="https://droplab.ri.cmu.edu/" target="_blank" rel="noopener noreferrer">the DROP Lab</a>, Carnegie Mellon University.
-      </p>
-
-      <!-- Hero media row -->
-      <div class="highlight-row">
-        <div class="highlight-internship-media">
-          <img src="media/projects/dtu_114_32-1360.jpg"
-               srcset="media/projects/dtu_114_32-680.jpg 680w, media/projects/dtu_114_32-1360.jpg 1360w"
-               sizes="(max-width: 700px) 90vw, 340px"
-               alt="Input photo of a ceramic Buddha statue (DTU scan 114) used for FINS single-image reconstruction" class="highlight-image" loading="lazy" />
-        </div>
-        <div class="highlight-clip-container">
-          <div class="clip-wrapper">
-            <video src="media/research/sdf_buddha.mp4" class="highlight-clip" width="800" height="800" data-autoplay poster="media/research/sdf_buddha_poster.jpg" muted loop playsinline preload="none" aria-label="FINS signed distance field reconstruction demo"></video>
-          </div>
-        </div>
-        <div class="highlight-internship-media">
-          <video src="media/research/franka_side.mp4" class="highlight-image" width="800" height="567" data-autoplay poster="media/research/franka_side_poster.jpg" muted loop playsinline preload="none" aria-label="Robotic arm surface-following demo"></video>
-        </div>
-      </div>
 
       <!-- Education -->
       <h2 id="education" class="title">Education</h2>
@@ -192,14 +172,24 @@ og_url: "https://waynechu1109.github.io/"
             <div class="internship-description">
               <h4>Mask2Former Semantic Segmentation</h4>
               <p>I built a custom semantic segmentation pipeline for robotics and autonomous driving by merging and re-annotating <strong>Mapillary and ADE20k</strong>, converting the data to COCO format, and training <strong>Mask2Former</strong> with <strong>NVIDIA TAO Toolkit</strong>. The final model was deployed in <strong>ROS2</strong> and delivered <strong>real-time inference at about 15 FPS</strong> on robot and vehicle platforms.</p>
-              <div class="clip-container"><div class="clip-wrapper"><video src="media/demos/merged_dog_.mp4" class="internship-clip" width="960" height="540" data-autoplay poster="media/demos/merged_dog__poster.jpg" muted loop playsinline preload="none" aria-label="Semantic segmentation demo on a quadruped robot"></video></div></div>
               <h4>Person Re-Identification (Re-ID)</h4>
               <p>I developed a real-time pedestrian detection and re-identification pipeline using <strong>YOLO11n</strong>, <strong>OSNet</strong>, and <strong>cosine-similarity matching</strong>. By exporting models to <strong>ONNX and TensorRT</strong> for acceleration, the system achieved <strong>about 25 FPS</strong> and was suitable for robotics and automotive deployment.</p>
-              <div class="clip-container"><div class="clip-wrapper"><video src="media/demos/reid_tracker_.mp4" class="internship-clip" width="1348" height="779" data-autoplay poster="media/demos/reid_tracker__poster.jpg" muted loop playsinline preload="none" aria-label="Person re-identification tracking demo"></video></div></div>
-              
               <h4>Sim2Real Quadruped Robot Terrain Traversal</h4>
               <p>I developed a <strong>sim-to-real terrain traversal</strong> pipeline for the <strong>Unitree Go2</strong> that combined Gazebo simulation, RealSense point clouds, and <strong>elevation mapping</strong> for locomotion over uneven ground. I also integrated point-cloud processing with <strong>reinforcement learning gait policies</strong>, added <strong>VIO</strong> and <strong>forward kinematics</strong> to handle sensor interruptions, and validated the full system on the physical robot.</p>
-              <div class="clip-container"><div class="clip-wrapper"><video src="media/demos/real_go2_walk_.mp4" class="internship-clip" width="981" height="607" data-autoplay poster="media/demos/real_go2_walk__poster.jpg" muted loop playsinline preload="none" aria-label="Unitree Go2 terrain traversal demo"></video></div></div>
+            </div>
+            <div class="demo-strip">
+              <figure class="demo-item" tabindex="0" role="button" aria-expanded="false" aria-label="Enlarge the semantic segmentation demo">
+                <video src="media/demos/merged_dog_.mp4" class="internship-clip" width="960" height="540" data-autoplay poster="media/demos/merged_dog__poster.jpg" muted loop playsinline preload="none" aria-label="Semantic segmentation demo on a quadruped robot"></video>
+                <figcaption>Semantic segmentation</figcaption>
+              </figure>
+              <figure class="demo-item" tabindex="0" role="button" aria-expanded="false" aria-label="Enlarge the person re-identification demo">
+                <video src="media/demos/reid_tracker_.mp4" class="internship-clip" width="1348" height="779" data-autoplay poster="media/demos/reid_tracker__poster.jpg" muted loop playsinline preload="none" aria-label="Person re-identification tracking demo"></video>
+                <figcaption>Person Re-ID</figcaption>
+              </figure>
+              <figure class="demo-item" tabindex="0" role="button" aria-expanded="false" aria-label="Enlarge the Go2 terrain traversal demo">
+                <video src="media/demos/real_go2_walk_.mp4" class="internship-clip" width="981" height="607" data-autoplay poster="media/demos/real_go2_walk__poster.jpg" muted loop playsinline preload="none" aria-label="Unitree Go2 terrain traversal demo"></video>
+                <figcaption>Go2 terrain traversal</figcaption>
+              </figure>
             </div>
           </div>
         </article>
@@ -220,6 +210,24 @@ og_url: "https://waynechu1109.github.io/"
           </div>
         </article>
       </section>
+      <script>
+        /* a demo opens to the full row on click or Enter; with reduced motion the clip shows its own controls,
+           so clicks on the video itself are left to those and only the caption toggles */
+        document.querySelectorAll('.demo-item').forEach(function (fig) {
+          function toggle() {
+            var open = fig.classList.toggle('is-open');
+            fig.setAttribute('aria-expanded', open ? 'true' : 'false');
+            fig.setAttribute('aria-label', fig.getAttribute('aria-label').replace(open ? 'Enlarge' : 'Shrink', open ? 'Shrink' : 'Enlarge'));
+          }
+          fig.addEventListener('click', function (e) {
+            if (e.target.tagName === 'VIDEO' && e.target.hasAttribute('controls')) return;
+            toggle();
+          });
+          fig.addEventListener('keydown', function (e) {
+            if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); }
+          });
+        });
+      </script>
 
       <!-- Research & Projects -->
       <h2 id="research-and-project" class="title">Research &amp; Projects</h2>
@@ -514,6 +522,236 @@ doi: 10.1007/978-981-97-4806-8_17.
           </div>
         </article>
       </div>
+      <!-- the same five papers for search engines; author entries for Wayne point at the Person in the page head -->
+      <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "ScholarlyArticle",
+              "headline": "Reliability-Aware Monocular Depth Supervision for Sparse-View Neural Reconstruction",
+              "author": [
+                {
+                  "@id": "https://waynechu1109.github.io/#person"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Yashasvini Gopalan"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Changju Yuan"
+                }
+              ],
+              "datePublished": "2026",
+              "url": "https://arxiv.org/abs/2607.02554",
+              "sameAs": [
+                "https://waynechu1109.github.io/cs231n-final-project/"
+              ],
+              "identifier": {
+                "@type": "PropertyValue",
+                "propertyID": "arXiv",
+                "value": "2607.02554"
+              }
+            },
+            {
+              "@type": "ScholarlyArticle",
+              "headline": "SimFoundry: Modular and Automated Scene Generation for Policy Learning and Evaluation",
+              "author": [
+                {
+                  "@type": "Person",
+                  "name": "Nadun Ranawaka"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Josiah Wong"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Wei-Lin Pai"
+                },
+                {
+                  "@id": "https://waynechu1109.github.io/#person"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Tianyuan Dai"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Masoud Moghani"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Hang Yin"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Yunfan Jiang"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Wesley Durbano"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Brandon Huynh"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Yu Fang"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Linxi Fan"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Danfei Xu"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Ruohan Zhang"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Li Fei-Fei"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Bowen Wen"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Ajay Mandlekar"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Yuke Zhu"
+                }
+              ],
+              "datePublished": "2026",
+              "isPartOf": {
+                "@type": "Event",
+                "name": "Conference on Robot Learning (CoRL) 2026"
+              },
+              "url": "https://arxiv.org/abs/2606.28276",
+              "sameAs": [
+                "https://research.nvidia.com/labs/gear/simfoundry/"
+              ],
+              "identifier": {
+                "@type": "PropertyValue",
+                "propertyID": "arXiv",
+                "value": "2606.28276"
+              }
+            },
+            {
+              "@type": "ScholarlyArticle",
+              "headline": "Efficient Construction of Implicit Surface Models From a Single Image for Motion Generation",
+              "alternativeHeadline": "FINS",
+              "author": [
+                {
+                  "@id": "https://waynechu1109.github.io/#person"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Tianyi Zhang"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Matthew Johnson-Roberson"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Weiming Zhi"
+                }
+              ],
+              "datePublished": "2026",
+              "publisher": {
+                "@type": "Organization",
+                "name": "IEEE"
+              },
+              "isPartOf": {
+                "@type": "Event",
+                "name": "2026 IEEE International Conference on Robotics and Automation (ICRA)"
+              },
+              "url": "https://ieeexplore.ieee.org/document/11696230",
+              "sameAs": [
+                "https://arxiv.org/abs/2509.20681",
+                "https://waynechu1109.github.io/fins.github.io/"
+              ],
+              "identifier": {
+                "@type": "PropertyValue",
+                "propertyID": "arXiv",
+                "value": "2509.20681"
+              }
+            },
+            {
+              "@type": "ScholarlyArticle",
+              "headline": "Laser-Assisted Guidance Landing Technology for Drones",
+              "author": [
+                {
+                  "@type": "Person",
+                  "name": "Yung-Ching Kuo"
+                },
+                {
+                  "@id": "https://waynechu1109.github.io/#person"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Yu-Po Cho"
+                },
+                {
+                  "@type": "Person",
+                  "name": "Jang-Ping Sheu"
+                }
+              ],
+              "datePublished": "2024",
+              "publisher": {
+                "@type": "Organization",
+                "name": "IEEE"
+              },
+              "pagination": "670-675",
+              "isPartOf": {
+                "@type": "Event",
+                "name": "2024 IEEE 21st International Conference on Mobile Ad-Hoc and Smart Systems (MASS)"
+              },
+              "url": "https://ieeexplore.ieee.org/document/10723664",
+              "identifier": {
+                "@type": "PropertyValue",
+                "propertyID": "DOI",
+                "value": "10.1109/MASS62177.2024.00107"
+              }
+            },
+            {
+              "@type": "ScholarlyArticle",
+              "headline": "Dodging Dynamical Obstacles Using Turtlebot4 Camera Feed",
+              "author": [
+                {
+                  "@id": "https://waynechu1109.github.io/#person"
+                }
+              ],
+              "datePublished": "2024",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Springer Nature Singapore"
+              },
+              "pagination": "195-204",
+              "isbn": "978-981-97-4806-8",
+              "isPartOf": {
+                "@type": "Book",
+                "name": "Proceedings of the 10th International Conference on Mechanical, Automotive and Materials Engineering"
+              },
+              "url": "https://doi.org/10.1007/978-981-97-4806-8_17",
+              "identifier": {
+                "@type": "PropertyValue",
+                "propertyID": "DOI",
+                "value": "10.1007/978-981-97-4806-8_17"
+              }
+            }
+          ]
+        }
+      </script>
 
       <!-- Awards -->
       <h2 id="selected-awards" class="title">Selected Awards</h2>

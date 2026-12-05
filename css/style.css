@@ -810,6 +810,4 @@ footer {
   background: var(--primary);
   color: #0f1620;
 }
-[data-theme="dark"] .highlight-image,
-[data-theme="dark"] .highlight-clip { box-shadow: 0 10px 24px rgba(0,0,0,.4); }
 [data-theme="dark"] pre { color: #dfe6ef; }
