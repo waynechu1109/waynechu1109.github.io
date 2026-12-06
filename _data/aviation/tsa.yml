@@ -225,6 +225,7 @@
   title: "🇹🇼 Private"
   aircraft: "Gulfstream G550"
   regs: ["B-90609"]
+  story: "The 300th Gulfstream G550, reported to be one of Foxconn founder Terry Gou&rsquo;s business jets, sold to the Philippines in 2025"
   alt: "White Gulfstream G550 business jet B-90609 with a red and blue cheatline taxiing at Taipei Songshan Airport, the red-and-white checkered wall behind"
   details:
     - group: "Aircraft"
@@ -259,6 +260,7 @@
   title: "🇹🇼 Far Eastern Air Transport"
   aircraft: "McDonnell Douglas MD-82"
   regs: ["B-28021"]
+  story: "Wore Taiwan&rsquo;s first university-themed livery for National Tsing Hua University, then was grounded when Far Eastern Air Transport stopped flying in 2019"
   liveries: ["NTHU Academic Train livery"]
   alt: "Far Eastern Air Transport McDonnell Douglas MD-82 B-28021 with National Tsing Hua University titles under the windows, gear down on approach to Taipei Songshan Airport above the golden roof of the Grand Hotel"
   details:
