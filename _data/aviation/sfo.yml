@@ -136,7 +136,7 @@
         - ["First flight", "2020-10-23"]
         - ["Delivered", "2020-11"]
         - ["Livery", "GREAT Futures sticker for the UK&ndash;Saudi Arabia partnership, with the Saudi Vision 2030 logo; seen since 2024"]
-        - ["Status", "Still flying with British Airways (seen 2026-06)"]
+        - ["Status", "Still flying with British Airways (seen 2026-11)"]
       history:
         - ["2024", "Seen with the GREAT Futures sticker"]
     - group: "Photo"
@@ -246,7 +246,7 @@
         - ["MSN", "36317"]
         - ["Engines", "GE90-115B"]
         - ["Delivered", "2010-04"]
-        - ["Status", "Still flying with Air India (seen 2026-05)"]
+        - ["Status", "Still flying with Air India (seen 2026-10)"]
     - group: "Photo"
       rows:
         - ["Camera", "Sony α6000"]
@@ -302,7 +302,7 @@
         - ["Engines", "GE90-94B"]
         - ["Livery", "Star Alliance"]
         - ["Note", "Built for Continental Airlines"]
-        - ["Status", "Still flying with United Airlines (seen 2026-06)"]
+        - ["Status", "Still flying with United Airlines (seen 2026-11)"]
     - group: "Photo"
       rows:
         - ["Camera", "Sony α6700"]
@@ -352,7 +352,7 @@
         - ["Variant", "A330-941"]
         - ["Engines", "Rolls-Royce Trent 7000"]
         - ["Livery", "Condor striped livery in green (&ldquo;Island&rdquo;)"]
-        - ["Status", "Still flying with Condor (seen 2026-06)"]
+        - ["Status", "Still flying with Condor (seen 2026-10)"]
     - group: "Photo"
       rows:
         - ["Camera", "Sony α6700"]

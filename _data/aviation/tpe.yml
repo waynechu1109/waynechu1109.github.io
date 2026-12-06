@@ -49,7 +49,7 @@
         - ["Engines", "CFM56-7B26"]
         - ["Delivered", "2010-12"]
         - ["Livery", "Negaraku (Malaysian flag) scheme with oneworld titles"]
-        - ["Status", "Still flying with Malaysia Airlines (seen 2026-04)"]
+        - ["Status", "Still flying with Malaysia Airlines (seen 2026-11)"]
     - group: "Photo"
       rows:
         - ["Camera", "Sony α6000"]
@@ -137,7 +137,7 @@
         - ["Delivered", "2021-04"]
         - ["Livery", "Tiger-stripe tail with Airbus &ldquo;A320neo&rdquo; titles"]
         - ["Note", "Tigerair Taiwan&rsquo;s first A320neo; arrived at TPE on 2021-04-02"]
-        - ["Status", "Still flying with Tigerair Taiwan (seen 2026-06)"]
+        - ["Status", "Still flying with Tigerair Taiwan (seen 2026-12)"]
       history:
         - ["2021-04-02", "Arrived at TPE as Tigerair Taiwan&rsquo;s first A320neo"]
     - group: "Photo"
@@ -196,7 +196,7 @@
         - ["Built", "1998"]
         - ["History", "Delivered to Lauda Air; later flown by Austrian Airlines"]
         - ["Note", "Photographed under tow outside the Evergreen Aviation Technologies (EGAT) maintenance hangar"]
-        - ["Status", "Still flying with Austrian Airlines (seen 2026-03)"]
+        - ["Status", "Still flying with Austrian Airlines (seen 2026-11)"]
     - group: "Photo"
       rows:
         - ["Camera", "Sony α6000"]
@@ -304,10 +304,12 @@
         - ["MSN", "752"]
         - ["Livery", "SkyTeam alliance livery, since 2012"]
         - ["Previous livery", "Taiwanese Fruits, 2006 to 2012"]
-        - ["Status", "Still flying with China Airlines in SkyTeam livery (seen 2026-06)"]
+        - ["Status", "Still flying with China Airlines in SkyTeam livery (seen 2026-11)"]
       history:
         - ["2006-06", "Began flying in the Taiwanese Fruits livery"]
         - ["2012", "Repainted in SkyTeam alliance livery"]
+      watch:
+        - ["2027-03", "Unconfirmed talk that this is the next China Airlines A330 to retire as 787-9s arrive; recheck"]
     - group: "Photo"
       rows:
         - ["Camera", "Sony α6000"]
@@ -362,7 +364,7 @@
         - ["Engines", "GE90-110B1L"]
         - ["Delivered", "2017-02"]
         - ["History", "Previously registered in Belgium as OO-TSC"]
-        - ["Status", "Still flying with FedEx Express (seen 2026-05)"]
+        - ["Status", "Still flying with FedEx Express (seen 2026-11)"]
     - group: "Photo"
       rows:
         - ["Camera", "Sony α6000"]
@@ -564,7 +566,7 @@
         - ["Variant", "A380-861"]
         - ["Engines", "Engine Alliance GP7200"]
         - ["Livery", "&ldquo;Destination Dubai&rdquo;, with a cabin crew member holding a &ldquo;See you there&rdquo; sign"]
-        - ["Status", "Still flying with Emirates (seen 2026-06)"]
+        - ["Status", "Still flying with Emirates (seen 2026-10)"]
     - group: "Photo"
       rows:
         - ["Camera", "Sony α6000"]
@@ -648,7 +650,7 @@
         - ["Line no.", "456"]
         - ["Engines", "Rolls-Royce Trent 1000"]
         - ["First flight", "2016"]
-        - ["Status", "Still flying with Air New Zealand (seen 2026-04)"]
+        - ["Status", "Still flying with Air New Zealand (seen 2026-11)"]
     - group: "Photo"
       rows:
         - ["Camera", "Sony α6000"]
@@ -1254,7 +1256,7 @@
         - ["MSN", "5108"]
         - ["Built", "2012"]
         - ["Livery", "Dark blue Booking.com special scheme with 春秋航空 titles"]
-        - ["Status", "Still flying with Spring Airlines in the Booking.com livery (seen 2026-02)"]
+        - ["Status", "Still flying with Spring Airlines (seen 2026-07); the Booking.com livery has no dated sighting since 2024-01"]
     - group: "Photo"
       rows:
         - ["Camera", "Sony α6000"]
@@ -1283,7 +1285,7 @@
         - ["Engines", "GE GE90-115B"]
         - ["Delivered", "2010-11-14"]
         - ["Livery", "Star Alliance livery"]
-        - ["Status", "Still flying with EVA Air in Star Alliance livery (seen 2026-05)"]
+        - ["Status", "Still flying with EVA Air in Star Alliance livery (seen 2026-11)"]
     - group: "Photo"
       rows:
         - ["Camera", "Sony α6000"]
@@ -1342,7 +1344,7 @@
         - ["Engines", "GE GEnx-1B"]
         - ["Delivered", "2023-05-05"]
         - ["Livery", "Star Alliance livery since delivery, marking EVA&rsquo;s tenth year in the alliance; EVA&rsquo;s only Dreamliner in a special livery"]
-        - ["Status", "Still flying with EVA Air in Star Alliance livery (seen 2026-01)"]
+        - ["Status", "Still flying with EVA Air in Star Alliance livery (seen 2026-11)"]
       history:
         - ["2023-05-05", "Handed over to EVA at Boeing&rsquo;s North Charleston plant as its eighth 787-10"]
     - group: "Photo"
@@ -1450,7 +1452,7 @@
         - ["Type", "Airbus A321neo"]
         - ["Variant", "A321-251NX"]
         - ["Flight", "CX464"]
-        - ["Status", "Still flying with Cathay Pacific (seen 2026-02)"]
+        - ["Status", "Still flying with Cathay Pacific (seen 2026-09)"]
     - group: "Photo"
       rows:
         - ["Format", "Video clip, approach and touchdown"]
@@ -1475,7 +1477,7 @@
         - ["MSN", "32697"]
         - ["History", "Built for Emirates as A6-EMQ before joining Cathay Pacific"]
         - ["Flight", "CX488"]
-        - ["Status", "Still flying with Cathay Pacific (seen 2026-01)"]
+        - ["Status", "Reportedly parked by Cathay Pacific since 2026-09; last confirmed flight 2026-01-11, CX564 Taipei to Osaka Kansai"]
     - group: "Photo"
       rows:
         - ["Format", "Video clip, approach and touchdown"]

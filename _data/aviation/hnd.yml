@@ -125,7 +125,9 @@
         - ["Delivered", "2014-06-28"]
         - ["Livery", "Small &ldquo;1500&rdquo; sticker marking the 1,500th 747 built"]
         - ["Note", "The 1,500th Boeing 747 and Lufthansa&rsquo;s 14th 747-8"]
-        - ["Status", "Still with Lufthansa (seen 2026-06)"]
+        - ["Status", "Still with Lufthansa (seen 2026-11)"]
+      history:
+        - ["2026-06-27", "Returned to Frankfurt on LH402 to Newark after the crew noticed a burning brake smell"]
     - group: "Photo"
       rows:
         - ["Camera", "Sony α6000"]
@@ -595,7 +597,9 @@
         - ["Delivered", "2014-06-28"]
         - ["Livery", "Small &ldquo;1500&rdquo; sticker marking the 1,500th 747 built"]
         - ["Note", "The 1,500th Boeing 747 and Lufthansa&rsquo;s 14th 747-8"]
-        - ["Status", "Still with Lufthansa (seen 2026-06)"]
+        - ["Status", "Still with Lufthansa (seen 2026-11)"]
+      history:
+        - ["2026-06-27", "Returned to Frankfurt on LH402 to Newark after the crew noticed a burning brake smell"]
     - group: "Photo"
       rows:
         - ["Camera", "Sony α6000"]
