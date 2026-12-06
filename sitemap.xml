@@ -7,10 +7,12 @@ sitemap: false
 with "sitemap: false" in its front matter. No lastmod: GitHub Pages builds from a fresh checkout, so every
 file would claim the build time as its edit date. {% endcomment %}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-{%- assign pages = site.pages | where_exp: "p", "p.sitemap != false" | where_exp: "p", "p.url contains '.html' or p.url == '/'" | sort: "url" %}
-{%- for p in pages %}
+{%- comment %} plain if-tests rather than "or" inside where_exp, which GitHub Pages' Jekyll 3 cannot parse {% endcomment %}
+{%- assign pages = site.pages | sort: "url" %}
+{%- for p in pages %}{% if p.sitemap == false %}{% continue %}{% endif %}
+{%- if p.url == "/" or p.url contains ".html" %}
   <url>
     <loc>{{ site.url }}{{ p.url | replace: "/index.html", "/" }}</loc>
   </url>
-{%- endfor %}
+{%- endif %}{% endfor %}
 </urlset>
