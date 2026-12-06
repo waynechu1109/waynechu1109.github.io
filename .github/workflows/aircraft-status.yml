@@ -1,0 +1,77 @@
+# Runs scripts/stale_status.rb every week and keeps its report in one issue. The issue is rewritten in
+# place each run; a comment, which is what sends a notification, goes out only when the watch dates that
+# are due or coming up change, since the stale list moves every week and would otherwise be noise.
+name: Aircraft status check
+
+on:
+  schedule:
+    - cron: "0 16 * * 0"   # Sunday 16:00 UTC, Monday morning in Taiwan
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      LABEL: aircraft-status
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.4"
+
+      - name: Run the status check
+        run: ruby scripts/stale_status.rb | tee report.txt
+
+      - name: Update the issue
+        run: |
+          gh label create "$LABEL" --color c98b32 --description "Weekly aircraft status report" --force >/dev/null
+          open=$(gh issue list --label "$LABEL" --state open --json number -q '.[0].number')
+
+          if grep -q "Nothing needs attention" report.txt; then
+            if [ -n "$open" ]; then
+              gh issue close "$open" --comment "Everything is up to date as of $(date -u +%F)."
+            fi
+            exit 0
+          fi
+
+          # the count is the number in parentheses at the end of a section heading
+          count() { n=$(sed -nE "s/^$1 \(([0-9]+)\)$/\1/p" report.txt); echo "${n:-0}"; }
+          due=$(count "Watch dates that have passed")
+          soon=$(count "Watch dates in the next 30 days")
+          stale=$(count "Stale statuses")
+          title="Aircraft status: $due due, $soon coming up, $stale stale"
+
+          {
+            echo "Weekly output of \`scripts/stale_status.rb\`, last run $(date -u +%F)."
+            echo
+            echo '```text'
+            cat report.txt
+            echo '```'
+          } > body.md
+
+          # the part worth a notification: the two watch-date sections, up to the stale list
+          watch() { sed -n '/^Watch dates/,/^Stale statuses/p' "$1" | grep -v '^Stale statuses'; }
+          watch report.txt > watch_new.txt
+
+          if [ -z "$open" ]; then
+            gh issue create --title "$title" --label "$LABEL" --body-file body.md
+          else
+            gh issue view "$open" --json body -q .body > old_body.md
+            watch old_body.md > watch_old.txt
+            gh issue edit "$open" --title "$title" --body-file body.md
+            if ! diff -q watch_old.txt watch_new.txt >/dev/null; then
+              {
+                echo "Watch dates changed this week:"
+                echo
+                echo '```text'
+                cat watch_new.txt
+                echo '```'
+              } > comment.md
+              gh issue comment "$open" --body-file comment.md
+            fi
+          fi
