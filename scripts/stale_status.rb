@@ -1,7 +1,8 @@
 #!/usr/bin/env ruby
 # Lists aviation cards whose Status needs another look: statuses older than a cutoff,
 # civil aircraft with no status, statuses with no date, and watch dates that have
-# passed or are coming up.
+# passed or are coming up. Retired aircraft and ones that moved to another operator are
+# left out; stored airframes are only flagged once their status is two years old.
 #
 #   ruby scripts/stale_status.rb              # six-month cutoff, today's date
 #   ruby scripts/stale_status.rb 3            # three-month cutoff
@@ -19,6 +20,9 @@ ROOT = File.expand_path("..", __dir__)
 cutoff_months = (ARGV[0] || 6).to_i
 today = ARGV[1] ? Date.parse(ARGV[1]) : Date.today
 SOON_DAYS = 30
+SETTLED = ["Left ", "Returned", "Moved to", "Now with"]
+STORED = /\A(Reportedly )?stored/i
+STORED_MONTHS = 24
 
 def month_start(text)
   y, m, d = text.split("-").map(&:to_i)
@@ -60,8 +64,9 @@ aircraft.each_value do |a|
     missing << "#{a[:id]} (#{where})" if a[:civil]
     next
   end
-  # a retirement is settled history; it does not go stale the way "still flying" does
-  next if a[:status].start_with?("Retired")
+  # a retirement or a move to another operator is settled history and does not go stale the way
+  # "still flying" does; the prefixes are the ones the cards use for their Retired and Moved on dots
+  next if a[:status].start_with?("Retired", *SETTLED)
   dates = a[:status].scan(/\b(?:19|20)\d\d-\d\d(?:-\d\d)?\b/)
   if dates.empty?
     undated << "#{a[:id]}: #{a[:status]} (#{where})"
@@ -69,7 +74,9 @@ aircraft.each_value do |a|
   end
   newest = dates.map { |d| month_start(d) }.max
   age = months_between(newest, today)
-  stale << [age, "#{a[:id]}: #{age} months since #{newest.strftime('%Y-%m')} (#{where})"] if age >= cutoff_months
+  # a stored airframe's fate is still open, but it rarely changes within months, so it waits longer
+  limit = a[:status].match?(STORED) ? STORED_MONTHS : cutoff_months
+  stale << [age, "#{a[:id]}: #{age} months since #{newest.strftime('%Y-%m')} (#{where})"] if age >= limit
 end
 
 def section(title, lines)
@@ -79,7 +86,7 @@ def section(title, lines)
   puts
 end
 
-puts "Checked #{aircraft.size} aircraft on #{today}, flagging statuses #{cutoff_months}+ months old."
+puts "Checked #{aircraft.size} aircraft on #{today}, flagging statuses #{cutoff_months}+ months old (stored airframes #{STORED_MONTHS}+)."
 puts
 section("Watch dates that have passed", due.sort.map(&:last))
 section("Watch dates in the next #{SOON_DAYS} days", soon.sort.map(&:last))
