@@ -87,15 +87,17 @@
     - group: "Aircraft"
       rows:
         - ["Registration", "B-16851"]
+        - ["Now registered", "P2-ATW"]
         - ["Type", "ATR 72-600"]
         - ["Variant", "ATR 72-212A"]
         - ["MSN", "1460"]
         - ["Engines", "Pratt &amp; Whitney Canada PW127M"]
         - ["Delivered", "2017-11"]
         - ["Note", "Mandarin Airlines&rsquo; first ATR 72-600"]
-        - ["Status", "Returned to its lessor by Mandarin Airlines in 2025-08 and ferried to Ho Chi Minh City for a return check; next operator not yet known"]
+        - ["Status", "Now with PNG Air in Papua New Guinea as P2-ATW, leased from Avation since 2025-11 (seen 2026-08)"]
       history:
         - ["2025-08", "Returned to its lessor; ferried from Songshan to Ho Chi Minh City as AE6851"]
+        - ["2025-11", "Moved to PNG Air as P2-ATW"]
     - group: "Photo"
       rows:
         - ["Camera", "Sony α6000"]

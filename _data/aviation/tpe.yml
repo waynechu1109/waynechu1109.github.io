@@ -833,15 +833,17 @@
     - group: "Aircraft"
       rows:
         - ["Registration", "HS-VKE"]
+        - ["Now registered", "AP-BPI"]
         - ["Type", "Airbus A320"]
         - ["Variant", "A320-214"]
         - ["MSN", "4512"]
         - ["Engines", "CFM International CFM56-5B"]
         - ["Livery", "SkyBoss, promoting Vietjet&rsquo;s premium SkyBoss fare class"]
-        - ["Status", "Still registered to Thai Vietjet Air (2026-01); last flight record found 2025-09"]
+        - ["Status", "Now with AirSial in Pakistan as AP-BPI, leased from AerCap since 2026-04 (seen 2026-04)"]
       history:
         - ["2025-09", "Last flight record found"]
         - ["2026-01", "Still registered to Thai Vietjet Air"]
+        - ["2026-04-09", "Arrived in Islamabad as AP-BPI, AirSial&rsquo;s tenth aircraft"]
     - group: "Photo"
       rows:
         - ["Camera", "Sony α6000"]
@@ -1084,7 +1086,7 @@
         - ["MSN", "2529"]
         - ["Engines", "CFM International CFM56-5B"]
         - ["History", "Delivered new to Niki in 2005 as OE-LEA; per one fleet database, later D-ASPG with Small Planet Airlines Germany (2016), XU-127 and XU-991 with Lanmei Airlines, and wet-leased to Bamboo Airways in 2024"]
-        - ["Status", "Royal Air Philippines suspended its scheduled passenger flights on 2026-01-04 and reportedly went into liquidation; the aircraft was last tracked arriving at Clark that day, and its later fate is unknown"]
+        - ["Status", "Reportedly stored with no operator since 2026-01; Royal Air Philippines stopped scheduled passenger flights on 2026-01-04 and kept flying cargo, and the aircraft was last tracked arriving at Clark that day"]
       history:
         - ["2005-09-27", "Delivered new to Niki as OE-LEA"]
         - ["2016", "Reportedly re-registered D-ASPG for Small Planet Airlines Germany (fleet database)"]
@@ -1373,7 +1375,7 @@
         - ["MSN", "6700"]
         - ["Built", "2015"]
         - ["Flight", "IT217"]
-        - ["Status", "Last recorded with Tigerair Taiwan in 2025-02; no 2026 record found"]
+        - ["Status", "Still flying with Tigerair Taiwan (seen 2026-11)"]
     - group: "Photo"
       rows:
         - ["Format", "Video clip, approach and touchdown"]
@@ -1503,7 +1505,7 @@
         - ["MSN", "7982"]
         - ["Livery", "Rakuten Monkeys (樂天桃猿) baseball team, the second Tigerair Taiwan &times; Rakuten Monkeys jet, since 2023-12-08"]
         - ["Flight", "IT217"]
-        - ["Status", "Last recorded with Tigerair Taiwan in 2025-02; no 2026 record found"]
+        - ["Status", "Still flying with Tigerair Taiwan (seen 2026-11)"]
       history:
         - ["2023-12-08", "Debuted in the Rakuten Monkeys livery on IT228 Taoyuan to Niigata"]
     - group: "Photo"

@@ -196,7 +196,10 @@
         - ["Line no.", "85"]
         - ["Engines", "GE GEnx-1B"]
         - ["Delivered", "2013-11-08"]
-        - ["Status", "Last recorded with Hainan Airlines in 2024-06; no 2026 record found"]
+        - ["Status", "Stored by Hainan Airlines since 2026-08, when the airline grounded its 787-8 fleet; last recorded flight 2026-07-20, HU762 Budapest to Shenzhen"]
+      history:
+        - ["2025-01-27", "Hainan Airlines&rsquo; board approved selling or leasing its nine owned 787-8s"]
+        - ["2026-08", "Stored as Hainan grounded its 787-8 fleet"]
     - group: "Photo"
       rows:
         - ["Camera", "Sony α5000"]
