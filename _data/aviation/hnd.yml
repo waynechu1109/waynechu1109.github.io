@@ -183,11 +183,11 @@
         - ["Engines", "GE CF6-80C2B6"]
         - ["Livery", "Pokémon &ldquo;Rokon Jet Hokkaido&rdquo; (Vulpix and Alolan Vulpix), since 2021-12-01; reportedly planned to run until about 2026-12"]
         - ["History", "Flown by ANA before moving to AIR DO, where it was repainted for the Rokon Jet in 2021"]
-        - ["Status", "Still flying with AIR DO in the Rokon Jet Hokkaido livery (seen 2026-10)"]
+        - ["Status", "Still flying with AIR DO in the Rokon Jet Hokkaido livery (seen 2026-11)"]
       history:
         - ["2021-12-01", "Began flying as the Pok&eacute;mon Rokon Jet Hokkaido at AIR DO"]
       watch:
-        - ["2026-12", "Rokon Jet Hokkaido livery is reportedly planned to end around now; check the livery and status"]
+        - ["2027-01", "Rokon Jet Hokkaido livery was reportedly due to end around 2026-12, though AIR DO had announced no date by 2026-12-06; check the livery and status"]
     - group: "Photo"
       rows:
         - ["Camera", "Sony α6000"]
@@ -415,11 +415,11 @@
         - ["Engines", "GE CF6-80C2B6"]
         - ["Livery", "Pokémon &ldquo;Rokon Jet Hokkaido&rdquo; (Vulpix and Alolan Vulpix), since 2021-12-01; reportedly planned to run until about 2026-12"]
         - ["History", "Flown by ANA before moving to AIR DO, where it was repainted for the Rokon Jet in 2021"]
-        - ["Status", "Still flying with AIR DO in the Rokon Jet Hokkaido livery (seen 2026-10)"]
+        - ["Status", "Still flying with AIR DO in the Rokon Jet Hokkaido livery (seen 2026-11)"]
       history:
         - ["2021-12-01", "Began flying as the Pok&eacute;mon Rokon Jet Hokkaido at AIR DO"]
       watch:
-        - ["2026-12", "Rokon Jet Hokkaido livery is reportedly planned to end around now; check the livery and status"]
+        - ["2027-01", "Rokon Jet Hokkaido livery was reportedly due to end around 2026-12, though AIR DO had announced no date by 2026-12-06; check the livery and status"]
     - group: "Photo"
       rows:
         - ["Camera", "Sony α6000"]
@@ -755,6 +755,7 @@
         - ["Engines", "CFM International CFM56-3"]
         - ["Livery", "ANA Technical Training titles"]
         - ["History", "Retired from ANA&rsquo;s &ldquo;Super Dolphin&rdquo; 737-500 fleet in 2018 and kept at Haneda as a maintenance training airframe"]
+        - ["Status", "Retired from passenger service in 2018; kept at Haneda as an ANA maintenance training airframe (seen 2025-03)"]
       history:
         - ["2018-02-01", "Last revenue flight with ANA&rsquo;s 737-500 fleet"]
         - ["2018-07", "Began use as a maintenance training airframe at Haneda"]
@@ -812,6 +813,7 @@
         - ["Engines", "CFM International CFM56-3"]
         - ["Livery", "ANA Technical Training titles"]
         - ["History", "Retired from ANA&rsquo;s &ldquo;Super Dolphin&rdquo; 737-500 fleet in 2018 and kept at Haneda as a maintenance training airframe"]
+        - ["Status", "Retired from passenger service in 2018; kept at Haneda as an ANA maintenance training airframe (seen 2025-03)"]
       history:
         - ["2018-02-01", "Last revenue flight with ANA&rsquo;s 737-500 fleet"]
         - ["2018-07", "Began use as a maintenance training airframe at Haneda"]

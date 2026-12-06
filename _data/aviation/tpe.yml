@@ -966,14 +966,18 @@
     - group: "Aircraft"
       rows:
         - ["Registration", "B-18709"]
+        - ["Now registered", "N438GT"]
         - ["Type", "Boeing 747-400F"]
         - ["Variant", "747-409F(SCD)"]
         - ["Engines", "General Electric CF6-80C2"]
         - ["MSN", "30766"]
         - ["Delivered", "2002-02-04"]
-        - ["Status", "With China Airlines Cargo in the latest fleet listings, but no 2026 flight record found; China Airlines is selling four of its eight 747-400Fs to Cargolux for removal in 2027, and which four has not been made public"]
-      watch:
-        - ["2027-01", "China Airlines hands four 747-400Fs to Cargolux during 2027; check whether this is one of them"]
+        - ["Status", "Now with Atlas Air in the US as N438GT, registered since 2024-05-28 (seen 2026-12)"]
+      history:
+        - ["2002-02-04", "Delivered to China Airlines"]
+        - ["2023-09-28", "Reportedly flew its last China Airlines service, CI5118 Taipei to Los Angeles"]
+        - ["2023-09", "Returned to its lessor"]
+        - ["2024-05-28", "Registered N438GT to Atlas Air"]
     - group: "Photo"
       rows:
         - ["Camera", "Sony α6000"]
@@ -1049,9 +1053,9 @@
         - ["MSN", "29174"]
         - ["Line no.", "481"]
         - ["Livery", "Star Alliance"]
-        - ["Status", "Still flying with Asiana Airlines (seen 2026-10); Asiana leaves Star Alliance on 2026-12-16"]
+        - ["Status", "Still flying with Asiana Airlines (seen 2026-10); Asiana leaves Star Alliance on 2026-12-16 and merges into Korean Air on 2026-12-17"]
       watch:
-        - ["2026-12-16", "Asiana leaves Star Alliance; drop the Star Alliance tag and update the status"]
+        - ["2026-12-16", "Asiana leaves Star Alliance; keep the tag, which describes the photo, but note in the Livery row whether the jet has been repainted"]
         - ["2026-12-17", "Asiana merges into Korean Air; check the operator, registration and title"]
     - group: "Photo"
       rows:
