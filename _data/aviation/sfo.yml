@@ -683,3 +683,232 @@
         - ["Aperture", "f/8"]
         - ["Shutter", "1/1000"]
         - ["ISO", "100"]
+
+- img: "sfo/DSC01510"
+  shot: "2026-12-07 10:38:00"
+  date: "2026-12-07"
+  title: "🇳🇿 Air New Zealand"
+  aircraft: "Boeing 787-9"
+  regs: ["ZK-NZN"]
+  alt: "Air New Zealand Boeing 787-9 ZK-NZN on approach to San Francisco International Airport under a clear blue sky, its black tail and silver fern on the rear fuselage"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "ZK-NZN"]
+        - ["Type", "Boeing 787-9"]
+        - ["MSN", "38182"]
+        - ["Line no.", "749"]
+        - ["Engines", "Rolls-Royce Trent 1000"]
+        - ["First flight", "2018-08-28"]
+        - ["Delivered", "2018-09"]
+        - ["Note", "Air New Zealand&rsquo;s 12th 787; one of the 14 787-9s refitted with the new cabin and Business Premier Luxe, which Air New Zealand finished in 2026-12"]
+        - ["Status", "Still flying with Air New Zealand (seen 2026-12)"]
+      history:
+        - ["2018-09", "Delivered new to Air New Zealand"]
+        - ["2021-12-21", "Reportedly returned with an engine overheat warning after leaving Sydney"]
+        - ["2026-02", "Reportedly arrived in Singapore for its cabin refit"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "400 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/1600"]
+        - ["ISO", "200"]
+
+- img: "sfo/DSC01555"
+  shot: "2026-12-07 10:38:28"
+  date: "2026-12-07"
+  title: "🇳🇿 Air New Zealand"
+  aircraft: "Boeing 787-9"
+  regs: ["ZK-NZN"]
+  alt: "Air New Zealand Boeing 787-9 ZK-NZN seen from behind on approach to San Francisco International Airport, with a Frontier Airlines jet climbing away in the background"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "ZK-NZN"]
+        - ["Type", "Boeing 787-9"]
+        - ["MSN", "38182"]
+        - ["Line no.", "749"]
+        - ["Engines", "Rolls-Royce Trent 1000"]
+        - ["First flight", "2018-08-28"]
+        - ["Delivered", "2018-09"]
+        - ["Note", "Air New Zealand&rsquo;s 12th 787; one of the 14 787-9s refitted with the new cabin and Business Premier Luxe, which Air New Zealand finished in 2026-12"]
+        - ["Background", "Frontier Airlines Airbus A320-family jet departing"]
+        - ["Status", "Still flying with Air New Zealand (seen 2026-12)"]
+      history:
+        - ["2018-09", "Delivered new to Air New Zealand"]
+        - ["2021-12-21", "Reportedly returned with an engine overheat warning after leaving Sydney"]
+        - ["2026-02", "Reportedly arrived in Singapore for its cabin refit"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "400 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/2500"]
+        - ["ISO", "200"]
+
+- img: "sfo/DSC01771"
+  shot: "2026-12-07 11:00:10"
+  date: "2026-12-07"
+  title: "🇺🇸 Alaska Airlines"
+  aircraft: "Boeing 737-900ER"
+  regs: ["N265AK"]
+  liveries: ["Honoring Those Who Serve livery"]
+  alt: "Alaska Airlines Boeing 737-900ER N265AK in the Honoring Those Who Serve livery, with a blue tail, a red stripe and flag-painted winglets, on approach to San Francisco International Airport"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "N265AK"]
+        - ["Type", "Boeing 737-900ER"]
+        - ["Variant", "737-990ER"]
+        - ["MSN", "62682"]
+        - ["Line no.", "6113"]
+        - ["Engines", "CFM56-7B27E"]
+        - ["Delivered", "2016-10-17"]
+        - ["Livery", "&ldquo;Honoring Those Who Serve&rdquo;, saluting US service members, veterans and their families; a five-star medallion and five cowl stripes for the five branches, and the Fallen Soldier Program crest by the cargo door"]
+        - ["Note", "The first aircraft in the scheme, sketched on a napkin by Alaska maintenance technicians; later versions followed on 737-800 N570AS, Horizon E175 N651QX and 737 MAX 8 N806AK"]
+        - ["Status", "Still flying with Alaska Airlines (seen 2026-12)"]
+      history:
+        - ["2016-10-17", "Delivered new to Alaska Airlines"]
+        - ["2016-10-26", "Unveiled in the Honoring Those Who Serve livery at Alaska&rsquo;s Seattle hangar ahead of Veterans Day"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "400 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/1600"]
+        - ["ISO", "200"]
+
+- img: "sfo/DSC01873"
+  shot: "2026-12-07 11:19:04"
+  date: "2026-12-07"
+  title: "🇳🇱 KLM"
+  aircraft: "Boeing 787-10"
+  regs: ["PH-BKA"]
+  liveries: ["KLM 100 logo"]
+  alt: "KLM Boeing 787-10 PH-BKA with the centenary 100 logo on its forward fuselage, sunlight glinting off the windows, on approach to San Francisco International Airport"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "PH-BKA"]
+        - ["Type", "Boeing 787-10"]
+        - ["MSN", "42485"]
+        - ["Line no.", "862"]
+        - ["Engines", "GE GEnx-1B"]
+        - ["First flight", "2019-06-15"]
+        - ["Delivered", "2019-06"]
+        - ["Name", "Oranjebloesem (Orange Blossom); KLM names its 787-10s after flowers"]
+        - ["Livery", "KLM centenary &ldquo;100&rdquo; logo, carried since delivery in 2019 ahead of the airline&rsquo;s 100th birthday on 1919-10-07; &ldquo;The Flying Dutchman&rdquo; titles below the registration"]
+        - ["Note", "KLM&rsquo;s first 787-10"]
+        - ["Status", "Still flying with KLM (seen 2026-12)"]
+      history:
+        - ["2019-06-30", "Arrived at Schiphol as KLM&rsquo;s first 787-10, welcomed with a water salute"]
+        - ["2023-12-06", "Returned to Amsterdam on KL741 with an engine problem after dumping fuel"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "400 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/2000"]
+        - ["ISO", "200"]
+
+- img: "sfo/DSC01922"
+  shot: "2026-12-07 11:19:24"
+  date: "2026-12-07"
+  title: "🇳🇱 KLM"
+  aircraft: "Boeing 787-10"
+  regs: ["PH-BKA"]
+  liveries: ["KLM 100 logo"]
+  alt: "KLM Boeing 787-10 PH-BKA in side view on approach to San Francisco International Airport, the centenary 100 logo forward and The Flying Dutchman titles aft"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "PH-BKA"]
+        - ["Type", "Boeing 787-10"]
+        - ["MSN", "42485"]
+        - ["Line no.", "862"]
+        - ["Engines", "GE GEnx-1B"]
+        - ["First flight", "2019-06-15"]
+        - ["Delivered", "2019-06"]
+        - ["Name", "Oranjebloesem (Orange Blossom); KLM names its 787-10s after flowers"]
+        - ["Livery", "KLM centenary &ldquo;100&rdquo; logo, carried since delivery in 2019 ahead of the airline&rsquo;s 100th birthday on 1919-10-07; &ldquo;The Flying Dutchman&rdquo; titles below the registration"]
+        - ["Note", "KLM&rsquo;s first 787-10"]
+        - ["Status", "Still flying with KLM (seen 2026-12)"]
+      history:
+        - ["2019-06-30", "Arrived at Schiphol as KLM&rsquo;s first 787-10, welcomed with a water salute"]
+        - ["2023-12-06", "Returned to Amsterdam on KL741 with an engine problem after dumping fuel"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "400 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/2500"]
+        - ["ISO", "200"]
+
+- img: "sfo/DSC01950"
+  shot: "2026-12-07 11:22:21"
+  date: "2026-12-07"
+  title: "🇸🇻 Avianca El Salvador"
+  aircraft: "Airbus A320neo"
+  regs: ["N905AV"]
+  alt: "Avianca Airbus A320neo N905AV, with an El Salvador flag beside its registration, on approach to San Francisco International Airport as a high jet leaves a contrail above"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "N905AV"]
+        - ["Type", "Airbus A320neo"]
+        - ["Variant", "A320-251N"]
+        - ["MSN", "12100"]
+        - ["Engines", "CFM LEAP-1A26"]
+        - ["Built", "2024"]
+        - ["Note", "Flown by Avianca El Salvador, the former TACA International; it carries a US registration held by UMB Bank as trustee, the usual setup for a leased jet, with El Salvador&rsquo;s flag for the airline that flies it"]
+        - ["Status", "Still flying with Avianca El Salvador (seen 2026-12)"]
+      history:
+        - ["2024-10-29", "Registered N905AV in the US"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "400 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/2000"]
+        - ["ISO", "200"]
+
+- img: "sfo/DSC01602"
+  shot: "2026-12-07 10:40:53"
+  date: "2026-12-07"
+  title: "🇺🇸 United Airlines"
+  aircraft: "Boeing 777-200ER"
+  regs: ["N78001"]
+  alt: "United Airlines Boeing 777-200ER N78001 seen from behind on approach to San Francisco International Airport, with a United Boeing 737 climbing away below it"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "N78001"]
+        - ["Type", "Boeing 777-200ER"]
+        - ["Variant", "777-224(ER)"]
+        - ["MSN", "27577"]
+        - ["Line no.", "161"]
+        - ["Engines", "GE GE90-90B"]
+        - ["Delivered", "1998-09"]
+        - ["History", "Flew for Continental Airlines until the United merger"]
+        - ["Note", "One of Continental&rsquo;s first two 777s, with N78002; reportedly named Gordon M. Bethune after Continental&rsquo;s former CEO"]
+        - ["Background", "United Airlines Boeing 737 departing"]
+        - ["Status", "Still flying with United Airlines (seen 2026-12)"]
+      history:
+        - ["1998-09", "Delivered new to Continental Airlines, one of its first two 777s"]
+        - ["2010-11", "Reportedly moved to United as the two airlines merged"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "400 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/3200"]
+        - ["ISO", "200"]
+
