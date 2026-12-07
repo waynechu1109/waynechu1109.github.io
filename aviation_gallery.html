@@ -570,7 +570,6 @@ header_subtitle: "Selected aircraft photography organized by airport."
        between them. The lead card keeps its wide layout, and photos dated only to a month are left alone,
        since they may not be from the same day. Runs before the other card scripts so they see the stacks */
     (function () {
-      function hhmm(card) { var t = card.dataset.shot || ''; return /^\d{4}-\d\d-\d\d \d\d:\d\d/.test(t) ? t.slice(11, 16) : ''; }
       document.querySelectorAll('.airport-section .photo-grid').forEach(function (grid) {
         var groups = {}, order = [];
         Array.prototype.forEach.call(grid.children, function (card) {
@@ -596,18 +595,15 @@ header_subtitle: "Selected aircraft photography organized by airport."
           tabs.className = 'stack-tabs';
           tabs.setAttribute('role', 'tablist');
           tabs.setAttribute('aria-label', cards.length + ' photos of ' + key.split('|')[0] + ' that day');
-          // tabs read as times unless two photos share a minute, which would leave them indistinguishable
-          var times = cards.map(hhmm);
-          var byTime = times.every(function (t, i) { return t && times.indexOf(t) === i; });
+          // numbered rather than timed: camera clocks are not always right, and the order is what matters
           cards.forEach(function (card, i) {
             stack.appendChild(card);
             var t = document.createElement('button');
             t.type = 'button';
             t.className = 'stack-tab';
             t.setAttribute('role', 'tab');
-            t.textContent = byTime ? times[i] : String(i + 1);
-            if (!byTime && card.dataset.shot) t.title = card.dataset.shot.slice(11);
-            t.setAttribute('aria-label', 'Photo ' + (i + 1) + ' of ' + cards.length + (hhmm(card) ? ', ' + hhmm(card) : ''));
+            t.textContent = String(i + 1);
+            t.setAttribute('aria-label', 'Photo ' + (i + 1) + ' of ' + cards.length);
             t.addEventListener('click', function () { show(i); });
             tabs.appendChild(t);
           });
