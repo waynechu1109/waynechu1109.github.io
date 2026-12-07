@@ -358,7 +358,32 @@
     .photo-card[hidden], .airport-section[hidden] { display: none !important; }
     .page-toc-link.is-empty, .airport-links a.is-empty { opacity: .4; }
     .photo-card { scroll-margin-top: calc(var(--nav-offset) + 16px); }
-    .photo-card.is-offpage { display: none !important; }
+    .photo-card.is-offpage, .photo-stack.is-offpage, .photo-stack[hidden] { display: none !important; }
+    /* a stack of same-day photos of one aircraft: the cards sit on top of each other, two paler sheets peek out
+       behind to show there is more than one, and index tabs on the photo flip between them */
+    .photo-stack { position: relative; isolation: isolate; display: grid; }
+    .photo-stack > .photo-card { grid-area: 1 / 1; }
+    .photo-stack > .photo-card.is-away { visibility: hidden; pointer-events: none; }
+    .photo-stack::before, .photo-stack::after {
+      content: ""; position: absolute; inset: 0; z-index: -1; border-radius: 16px;
+      background: var(--surface); border: 1px solid rgba(var(--line-rgb),.14);
+    }
+    .photo-stack::before { transform: translate(7px, 7px); opacity: .45; }
+    .photo-stack::after { transform: translate(3.5px, 3.5px); opacity: .75; }
+    .stack-tabs {
+      position: absolute; top: 10px; right: 10px; z-index: 3; display: flex; gap: 3px;
+      padding: 3px; border-radius: 9px; background: rgba(12,22,36,.55); backdrop-filter: blur(4px);
+    }
+    .stack-tabs[hidden] { display: none; }
+    .stack-tab {
+      min-width: 38px; padding: 3px 7px; border: 0; border-radius: 6px; cursor: pointer;
+      font: inherit; font-size: .7rem; font-weight: 700; letter-spacing: .03em; font-variant-numeric: tabular-nums;
+      color: rgba(255,255,255,.82); background: transparent; transition: background .15s ease, color .15s ease;
+    }
+    .stack-tab:hover { color: #fff; background: rgba(255,255,255,.14); }
+    .stack-tab[aria-selected="true"] { color: #0f1b2f; background: #fff; }
+    .stack-tab[hidden] { display: none; }
+    .stack-tab:focus-visible { outline: 2px solid #fff; outline-offset: 1px; }
     .section-pager { display: flex; align-items: center; justify-content: center; gap: 6px; margin: 18px 0 0; }
     .section-pager[hidden] { display: none; }
     .pager-btn, .pager-page {
@@ -666,6 +691,7 @@
     [data-theme="dark"] .story-headline { color: #e8eef5; }
     [data-theme="dark"] .photo-search { border-color: var(--border); }
     [data-theme="dark"] .photo-browse select { border-color: var(--border); }
+    [data-theme="dark"] .photo-stack::before, [data-theme="dark"] .photo-stack::after { background: var(--surface-alt); border-color: var(--border); }
     [data-theme="dark"] .pager-btn, [data-theme="dark"] .pager-page { background: var(--surface-alt); border-color: var(--border); }
     [data-theme="dark"] .pager-btn:hover:not(:disabled), [data-theme="dark"] .pager-page:hover { background: #223145; }
     [data-theme="dark"] .pager-page[aria-current="true"] { color: #0f1b2f; background: var(--primary-deep); border-color: var(--primary-deep); }

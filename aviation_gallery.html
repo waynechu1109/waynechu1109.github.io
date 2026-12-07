@@ -565,6 +565,106 @@ header_subtitle: "Selected aircraft photography organized by airport."
   </div>
 
   <script>
+    /* Photo stacks: the same aircraft shot at the same airport on the same day shares one grid cell. The photos
+       stay separate cards inside it, so each keeps its own exposure, time and alt text, and small tabs flip
+       between them. The lead card keeps its wide layout, and photos dated only to a month are left alone,
+       since they may not be from the same day. Runs before the other card scripts so they see the stacks */
+    (function () {
+      function hhmm(card) { var t = card.dataset.shot || ''; return /^\d{4}-\d\d-\d\d \d\d:\d\d/.test(t) ? t.slice(11, 16) : ''; }
+      document.querySelectorAll('.airport-section .photo-grid').forEach(function (grid) {
+        var groups = {}, order = [];
+        Array.prototype.forEach.call(grid.children, function (card) {
+          if (!card.classList.contains('photo-card') || card.classList.contains('is-lead')) return;
+          var day = card.querySelector('.photo-date time');
+          day = day && day.getAttribute('datetime');
+          var regs = Array.prototype.map.call(card.querySelectorAll('.photo-tags .reg-chip'), function (c) { return c.textContent.trim(); }).sort().join(',');
+          if (!regs || !day || day.length < 10) return;
+          var key = regs + '|' + day;
+          if (!groups[key]) { groups[key] = []; order.push(key); }
+          groups[key].push(card);
+        });
+        order.forEach(function (key) {
+          var cards = groups[key];
+          if (cards.length < 2) return;
+          var stack = document.createElement('div');
+          stack.className = 'photo-stack';
+          grid.insertBefore(stack, cards[0]);
+          // flip in the order they were taken
+          cards.sort(function (a, b) { return a.dataset.shot < b.dataset.shot ? -1 : 1; });
+          stack.dataset.shot = cards[0].dataset.shot;
+          var tabs = document.createElement('div');
+          tabs.className = 'stack-tabs';
+          tabs.setAttribute('role', 'tablist');
+          tabs.setAttribute('aria-label', cards.length + ' photos of ' + key.split('|')[0] + ' that day');
+          // tabs read as times unless two photos share a minute, which would leave them indistinguishable
+          var times = cards.map(hhmm);
+          var byTime = times.every(function (t, i) { return t && times.indexOf(t) === i; });
+          cards.forEach(function (card, i) {
+            stack.appendChild(card);
+            var t = document.createElement('button');
+            t.type = 'button';
+            t.className = 'stack-tab';
+            t.setAttribute('role', 'tab');
+            t.textContent = byTime ? times[i] : String(i + 1);
+            if (!byTime && card.dataset.shot) t.title = card.dataset.shot.slice(11);
+            t.setAttribute('aria-label', 'Photo ' + (i + 1) + ' of ' + cards.length + (hhmm(card) ? ', ' + hhmm(card) : ''));
+            t.addEventListener('click', function () { show(i); });
+            tabs.appendChild(t);
+          });
+          stack.appendChild(tabs);
+          function show(i) {
+            if (!cards[i] || cards[i].hidden) return;
+            cards.forEach(function (c, j) { c.classList.toggle('is-away', j !== i); });
+            Array.prototype.forEach.call(tabs.children, function (t, j) {
+              t.setAttribute('aria-selected', j === i ? 'true' : 'false');
+              t.tabIndex = j === i ? 0 : -1;
+            });
+            stack.dataset.active = i;
+          }
+          // the filter and the pager call these: show a given card, or move off one that was filtered out
+          stack.showCard = function (card) { show(cards.indexOf(card)); };
+          stack.refresh = function () {
+            Array.prototype.forEach.call(tabs.children, function (t, j) { t.hidden = cards[j].hidden; });
+            var visible = cards.filter(function (c) { return !c.hidden; });
+            stack.hidden = !visible.length;
+            tabs.hidden = visible.length < 2;
+            if (visible.length && cards[+stack.dataset.active].hidden) show(cards.indexOf(visible[0]));
+          };
+          tabs.addEventListener('keydown', function (e) {
+            if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+            e.preventDefault();
+            e.stopPropagation();
+            var step = e.key === 'ArrowRight' ? 1 : -1, i = +stack.dataset.active;
+            for (var n = 0; n < cards.length; n++) {
+              i = (i + step + cards.length) % cards.length;
+              if (!cards[i].hidden) break;
+            }
+            show(i);
+            tabs.children[i].focus();
+          });
+          // a swipe across the photo flips within the stack; at either end it falls through to the page swipe
+          var x0 = null, y0 = 0;
+          stack.addEventListener('touchstart', function (e) {
+            x0 = e.touches.length === 1 ? e.touches[0].clientX : null;
+            y0 = x0 === null ? 0 : e.touches[0].clientY;
+          }, { passive: true });
+          stack.addEventListener('touchend', function (e) {
+            if (x0 === null) return;
+            var dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+            x0 = null;
+            if (Math.abs(dx) <= 60 || Math.abs(dx) <= Math.abs(dy) * 1.5) return;
+            var next = +stack.dataset.active + (dx < 0 ? 1 : -1);
+            if (next < 0 || next >= cards.length) return;
+            e.stopPropagation();
+            show(next);
+          });
+          show(0);
+        });
+      });
+    })();
+  </script>
+
+  <script>
     /* Story rail: the arrows scroll by a screenful of cards and gray out at either end */
     (function () {
       var rail = document.querySelector('.story-rail');
@@ -683,7 +783,10 @@ header_subtitle: "Selected aircraft photography organized by airport."
         var group = byReg[reg];
         if (group.length < 2) return;
         group.forEach(function (card) {
-          var others = group.filter(function (c) { return c !== card; });
+          // a card's stack-mates are one tab away, so they are not repeated as links
+          var stack = card.closest('.photo-stack');
+          var others = group.filter(function (c) { return c !== card && (!stack || c.closest('.photo-stack') !== stack); });
+          if (!others.length) return;
           // attach to the list that describes this registration, so multi-aircraft cards put it in the right group
           var lists = Array.prototype.slice.call(card.querySelectorAll('.exif-list'));
           var list = lists.filter(function (ul) {
@@ -807,12 +910,17 @@ header_subtitle: "Selected aircraft photography organized by airport."
 
       // Reordering within each airport. Newest first is the page as built, so it restores the original order,
       // the lead card and the featured photo; the other orders drop the lead so no single photo looks promoted
+      // a grid cell is a lone card or a stack of same-day photos; sorting and paging move cells, not cards
+      var cellsOf = function (grid) {
+        return Array.prototype.filter.call(grid.children, function (el) { return el.classList.contains('photo-card') || el.classList.contains('photo-stack'); });
+      };
+      var cellOf = function (card) { return card.closest('.photo-stack') || card; };
       var airlineOf = new Map();
-      items.forEach(function (it) { airlineOf.set(it.card, it.airlines[0] || ''); });
+      items.forEach(function (it) { if (!airlineOf.has(cellOf(it.card))) airlineOf.set(cellOf(it.card), it.airlines[0] || ''); });
       sections.forEach(function (section) {
-        section.querySelectorAll('.photo-card').forEach(function (card, i) {
-          card.dataset.order = i;
-          if (card.classList.contains('is-lead')) card.dataset.lead = '1';
+        cellsOf(section.querySelector('.photo-grid')).forEach(function (cell, i) {
+          cell.dataset.order = i;
+          if (cell.classList.contains('is-lead')) cell.dataset.lead = '1';
         });
       });
       var byOrder = function (a, b) { return a.dataset.order - b.dataset.order; };
@@ -829,10 +937,9 @@ header_subtitle: "Selected aircraft photography organized by airport."
         currentSort = mode;
         sections.forEach(function (section) {
           var grid = section.querySelector('.photo-grid');
-          var cards = Array.prototype.slice.call(grid.querySelectorAll('.photo-card'));
-          cards.sort(SORTS[mode]).forEach(function (card) {
-            grid.appendChild(card);
-            card.classList.toggle('is-lead', mode === '' && card.dataset.lead === '1');
+          cellsOf(grid).sort(SORTS[mode]).forEach(function (cell) {
+            grid.appendChild(cell);
+            if (cell.classList.contains('photo-card')) cell.classList.toggle('is-lead', mode === '' && cell.dataset.lead === '1');
           });
         });
       }
@@ -875,7 +982,7 @@ header_subtitle: "Selected aircraft photography organized by airport."
         });
       });
       function paginate(state) {
-        var shown = Array.prototype.filter.call(state.grid.querySelectorAll('.photo-card'), function (c) { return !c.hidden; });
+        var shown = cellsOf(state.grid).filter(function (c) { return !c.hidden; });
         var first = shown[0] && shown[0].classList.contains('is-lead') ? PER_PAGE + 1 : PER_PAGE;
         state.pages = shown.length ? [shown.slice(0, first)] : [];
         for (var i = first; i < shown.length; i += PER_PAGE) state.pages.push(shown.slice(i, i + PER_PAGE));
@@ -894,7 +1001,7 @@ header_subtitle: "Selected aircraft photography organized by airport."
       }
       function render(state, dir) {
         var onPage = state.pages[state.page] || [];
-        state.grid.querySelectorAll('.photo-card').forEach(function (c) {
+        cellsOf(state.grid).forEach(function (c) {
           c.classList.toggle('is-offpage', onPage.indexOf(c) === -1);
         });
         var n = state.pages.length;
@@ -927,8 +1034,10 @@ header_subtitle: "Selected aircraft photography organized by airport."
       function reveal(card) {
         var state = card && pagers.get(card.closest('.airport-section'));
         if (!state) return;
+        var cell = cellOf(card);
+        if (cell.showCard) cell.showCard(card);
         for (var i = 0; i < state.pages.length; i++) {
-          if (state.pages[i].indexOf(card) !== -1) return turn(state, i, false);
+          if (state.pages[i].indexOf(cell) !== -1) return turn(state, i, false);
         }
       }
       // links to a card (shared links, "Also spotted") and the lightbox both turn to the page that holds the photo;
@@ -964,6 +1073,7 @@ header_subtitle: "Selected aircraft photography organized by airport."
           it.card.hidden = !ok;
           if (ok) shown++;
         });
+        document.querySelectorAll('.photo-stack').forEach(function (st) { st.refresh(); });
         sections.forEach(function (section) {
           section.hidden = !section.querySelector('.photo-card:not([hidden])');
           paginate(pagers.get(section));
