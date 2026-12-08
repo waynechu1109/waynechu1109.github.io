@@ -195,6 +195,8 @@ header_subtitle: "Selected aircraft photography organized by airport."
           <filter id="stamp-rough"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="1.5"/></filter>
         </svg>
       </details>
+{% include fate_map.html %}
+
       <script>
         /* Spotting passport: one stamp per section, built from the cards so new photos and airports stamp themselves */
         document.addEventListener('DOMContentLoaded', function () {

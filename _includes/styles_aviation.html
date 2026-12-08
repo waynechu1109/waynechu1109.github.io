@@ -358,6 +358,35 @@
     .photo-card[hidden], .airport-section[hidden] { display: none !important; }
     .page-toc-link.is-empty, .airport-links a.is-empty { opacity: .4; }
     .photo-card { scroll-margin-top: calc(var(--nav-offset) + 16px); }
+    /* Where are they now: one color per fate, shared by the legend, the end points, the lines and the popup */
+    .fate-map-wrap { margin-top: 12px; }
+    .fate-map { height: 440px; }
+    .fate-flying { --fate: #2e9e5b; }
+    .fate-stored { --fate: #c98b32; }
+    .fate-preserved { --fate: #8a5cc2; }
+    .fate-scrapped { --fate: #7d8794; }
+    .fate-legend { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 0 0 10px; font-size: .8rem; color: var(--muted); }
+    .fate-key { display: inline-flex; align-items: center; gap: 6px; }
+    .fate-key::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--fate); }
+    .fate-pin span {
+      display: block; width: 14px; height: 14px; border-radius: 50%;
+      background: var(--fate); border: 2px solid #fff; box-shadow: 0 2px 6px rgba(0,0,0,.35);
+    }
+    .fate-pin:hover span, .fate-pin:focus-visible span { transform: scale(1.25); }
+    .fate-line { stroke-dasharray: 6 6; stroke-opacity: .85; fill: none; }
+    .fate-line-flying { stroke: #2e9e5b; }
+    .fate-line-stored { stroke: #c98b32; }
+    .fate-line-preserved { stroke: #8a5cc2; }
+    .fate-line-scrapped { stroke: #7d8794; }
+    .fate-origin .spot-dot { width: 10px; height: 10px; }
+    .fate-pop img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 8px; margin-bottom: 8px; }
+    .fate-pop p { margin: 0 0 4px; line-height: 1.4; }
+    .fate-pop-kind { font-size: .72rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--fate); }
+    .fate-pop-reg { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-weight: 700; font-size: .9rem; }
+    .fate-pop-type { font-size: .8rem; color: #5d6a78; }
+    .fate-pop-note { font-size: .82rem; }
+    .fate-pop-link { display: inline-block; margin-top: 4px; font-weight: 700; font-size: .82rem; }
+    @media (max-width: 640px) { .fate-map { height: 340px; } }
     .photo-card.is-offpage, .photo-stack.is-offpage, .photo-stack[hidden] { display: none !important; }
     /* a stack of same-day photos of one aircraft: the cards sit on top of each other, two paler sheets peek out
        behind to show there is more than one, and index tabs on the photo flip between them */

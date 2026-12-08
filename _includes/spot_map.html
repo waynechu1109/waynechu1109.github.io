@@ -161,21 +161,29 @@
             redraw();
           }
 
-          function load(cb) {
-            var base = 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/';
-            var css = document.createElement('link');
-            css.rel = 'stylesheet';
-            css.href = base + 'leaflet.min.css';
-            css.integrity = 'sha512-h9FcoyWjHcOcmEVkxOfTLnmZFWIH0iZhZT1H2TbOq55xssQGEJHEaIm+PgoUaZbRvQTNTluNOEfb1ZRy6D3BOw==';
-            css.crossOrigin = 'anonymous';
-            document.head.appendChild(css);
-            var js = document.createElement('script');
-            js.src = base + 'leaflet.min.js';
-            js.integrity = 'sha512-puJW3E/qXDqYp9IfhAI54BJEaWIfloJ7JWs7OeD5i6ruC9JZL1gERT1wjtwXFlh7CjE7ZJ+/vcRZRkIYIb6p4g==';
-            js.crossOrigin = 'anonymous';
-            js.onload = cb;
-            document.head.appendChild(js);
-          }
+          // shared with the fate map: fetched once however many maps open, and callers queue while it loads
+          window.loadLeaflet = window.loadLeaflet || (function () {
+            var queue = null;
+            return function (cb) {
+              if (window.L) return cb();
+              if (queue) return queue.push(cb);
+              queue = [cb];
+              var base = 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/';
+              var css = document.createElement('link');
+              css.rel = 'stylesheet';
+              css.href = base + 'leaflet.min.css';
+              css.integrity = 'sha512-h9FcoyWjHcOcmEVkxOfTLnmZFWIH0iZhZT1H2TbOq55xssQGEJHEaIm+PgoUaZbRvQTNTluNOEfb1ZRy6D3BOw==';
+              css.crossOrigin = 'anonymous';
+              document.head.appendChild(css);
+              var js = document.createElement('script');
+              js.src = base + 'leaflet.min.js';
+              js.integrity = 'sha512-puJW3E/qXDqYp9IfhAI54BJEaWIfloJ7JWs7OeD5i6ruC9JZL1gERT1wjtwXFlh7CjE7ZJ+/vcRZRkIYIb6p4g==';
+              js.crossOrigin = 'anonymous';
+              js.onload = function () { queue.forEach(function (f) { f(); }); queue = null; };
+              document.head.appendChild(js);
+            };
+          })();
+          var load = window.loadLeaflet;
 
           if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setup);
           else setup();

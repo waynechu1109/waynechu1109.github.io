@@ -98,6 +98,7 @@
       history:
         - ["2025-08", "Returned to its lessor; ferried from Songshan to Ho Chi Minh City as AE6851"]
         - ["2025-11", "Moved to PNG Air as P2-ATW"]
+      now: { place: "Port Moresby, Papua New Guinea", lat: -9.4434, lng: 147.22, kind: "flying", note: "Flying for PNG Air as P2-ATW since 2025-11" }
     - group: "Photo"
       rows:
         - ["Camera", "Sony α6000"]
@@ -211,6 +212,7 @@
         - ["2021-09", "Reportedly back in standard colors by then"]
         - ["2021-12-31", "Mandarin Airlines ended its E190 flying"]
         - ["2022-03", "Registered VH-ULH in Australia"]
+      now: { place: "Perth, Australia", lat: -31.9403, lng: 115.9669, kind: "flying", note: "Flying for National Jet Express out of Perth as VH-ULH" }
     - group: "Photo"
       rows:
         - ["Camera", "Sony NEX-5R"]

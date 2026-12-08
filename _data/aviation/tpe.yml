@@ -714,6 +714,7 @@
         - ["Livery", "Polar Air Cargo forward fuselage with DHL yellow tail section"]
         - ["Operator", "Polar Air Cargo, an Atlas Air subsidiary, flying for DHL"]
         - ["Status", "Now with DHL Air as G-DHLK (seen 2026-08)"]
+      now: { place: "East Midlands, UK", lat: 52.8311, lng: -1.3281, kind: "flying", note: "Flying for DHL Air as G-DHLK; East Midlands is DHL&rsquo;s main UK hub" }
     - group: "Photo"
       rows:
         - ["Camera", "Sony α6000"]
@@ -844,6 +845,7 @@
         - ["2025-09", "Last flight record found"]
         - ["2026-01", "Still registered to Thai Vietjet Air"]
         - ["2026-04-09", "Arrived in Islamabad as AP-BPI, AirSial&rsquo;s tenth aircraft"]
+      now: { place: "Islamabad, Pakistan", lat: 33.549, lng: 72.825, kind: "flying", note: "Delivered to AirSial at Islamabad as AP-BPI on 2026-04-09" }
     - group: "Photo"
       rows:
         - ["Camera", "Sony α6000"]
@@ -1091,6 +1093,7 @@
         - ["2005-09-27", "Delivered new to Niki as OE-LEA"]
         - ["2016", "Reportedly re-registered D-ASPG for Small Planet Airlines Germany (fleet database)"]
         - ["2026-01-04", "Last tracked flight, arriving at Clark as Royal Air Philippines suspended its scheduled passenger flights"]
+      now: { place: "Clark, Philippines", lat: 15.186, lng: 120.56, kind: "stored", note: "Reportedly stored at Clark since Royal Air Philippines stopped passenger flights on 2026-01-04" }
     - group: "Photo"
       rows:
         - ["Camera", "Sony α6000"]
@@ -1624,6 +1627,7 @@
         - ["2017-09", "Registered VP-BIO for VIM Airlines"]
         - ["2018-02", "Registered SU-TCH for AlMasria Universal Airlines in Egypt"]
         - ["2020-08", "Reportedly re-registered EI-GTE and later scrapped at Lourdes (one photo caption)"]
+      now: { place: "Tarbes&ndash;Lourdes, France", lat: 43.1787, lng: -0.0064, kind: "scrapped", note: "Reportedly re-registered EI-GTE and scrapped at Tarbes&ndash;Lourdes (one photo caption)" }
     - group: "Photo"
       rows:
         - ["Camera", "Sony NEX-5R"]
@@ -1743,6 +1747,7 @@
         - ["2013-11-13", "Debuted in the Welcome to Taiwan livery on Songshan to Haneda"]
         - ["2022", "Left the China Airlines fleet"]
         - ["2023-11", "Delivered to Air Samarkand in Uzbekistan as UK33001, the airline&rsquo;s first aircraft"]
+      now: { place: "Samarkand, Uzbekistan", lat: 39.7005, lng: 66.9838, kind: "flying", note: "Air Samarkand&rsquo;s first aircraft, as UK33001 since 2023-11" }
     - group: "Photo"
       rows:
         - ["Camera", "Sony NEX-5R"]
@@ -1774,6 +1779,7 @@
       history:
         - ["2016-11-22", "TransAsia Airways shut down"]
         - ["2026-07", "Wet-leased to Nouvelair in Tunisia, then parked at Monastir"]
+      now: { place: "Monastir, Tunisia", lat: 35.7581, lng: 10.7547, kind: "stored", note: "As 9H-MMO with Malta MedAir; reported parked at Monastir in 2026-07 after a wet lease to Nouvelair" }
     - group: "Photo"
       rows:
         - ["Camera", "Sony NEX-5R"]
@@ -1846,6 +1852,7 @@
         - ["2018-10", "Orient Thai Airlines stopped flying"]
         - ["2019-09-11", "Dismantled; the fuselage was moved to private land in Guanyin, Taoyuan"]
         - ["2025-08", "Listed as on display at an aircraft-restaurant site in Guanyin"]
+      now: { place: "Guanyin, Taoyuan", lat: 25.0335, lng: 121.082, kind: "preserved", note: "Dismantled in 2019; the fuselage sits on private land in Guanyin, listed in 2025 as on display at a restaurant site" }
     - group: "Photo"
       rows:
         - ["Camera", "Sony NEX-5R"]
@@ -1943,6 +1950,7 @@
       history:
         - ["2017-07-30", "Retirement flight BR1012 from Taipei to San Bernardino"]
         - ["2020-06", "Reportedly broken up"]
+      now: { place: "San Bernardino, California", lat: 34.0954, lng: -117.235, kind: "scrapped", note: "Retirement flight to San Bernardino on 2017-07-30; reportedly broken up in 2020-06" }
     - group: "Photo"
       rows:
         - ["Camera", "Sony NEX-5R"]
@@ -1981,6 +1989,7 @@
         - ["2021-05-16", "Returned to standard EVA colors"]
         - ["2024-06-17", "Retirement flight from Taipei to Ireland West Airport Knock"]
         - ["2024-07", "EirTrade began taking it apart at Knock"]
+      now: { place: "Knock, Ireland", lat: 53.9103, lng: -8.8185, kind: "scrapped", note: "Broken up by EirTrade at Ireland West Airport Knock from 2024-07" }
     - group: "Photo"
       rows:
         - ["Camera", "Sony NEX-5R"]

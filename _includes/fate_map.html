@@ -1,0 +1,119 @@
+{%- comment %} "Where are they now": every aircraft group with a now: entry, drawn as an arc from the airport where
+it was photographed to where it is today. The origin is looked up in the browser from the card's section, so a
+card only needs its destination. {% endcomment -%}
+{%- assign keys = "tpe,tsa,hsz,sfo,sjc,sf_fleet_week,overhead,chena,hnd,nrt,oko,rjtj,can" | split: "," -%}
+      <details class="spot-map-wrap fate-map-wrap">
+        <summary class="spot-map-summary">
+          <span class="spot-map-title">Where are they now</span>
+          <span class="spot-map-toggle" aria-hidden="true"></span>
+        </summary>
+        <div class="spot-map-body">
+          <div class="fate-legend" aria-hidden="true">
+            <span class="fate-key fate-flying">Still flying</span>
+            <span class="fate-key fate-stored">Stored</span>
+            <span class="fate-key fate-preserved">Preserved</span>
+            <span class="fate-key fate-scrapped">Broken up</span>
+          </div>
+          <div id="fate-map" class="spot-map fate-map"></div>
+          <p class="spot-map-hint">Each line runs from the airport where the photo was taken to where the aircraft ended up. Click an end point for its story.</p>
+        </div>
+      </details>
+      <script type="application/json" id="fate-map-data">
+        [
+          {%- assign first = true %}
+          {%- for key in keys %}{% assign set = site.data.aviation[key] %}{% for p in set %}{% for g in p.details %}{% if g.now %}
+          {%- assign reg = "" %}{% assign later = "" %}
+          {%- for row in g.rows %}{% if row[0] == "Registration" %}{% assign reg = row[1] %}{% elsif row[0] == "Now registered" or row[0] == "Last registered" %}{% assign later = row[1] %}{% endif %}{% endfor %}
+          {% unless first %},{% endunless %}{% assign first = false %}{ "card": {{ "p-" | append: p.img | replace: "/", "-" | jsonify }}, "reg": {{ reg | jsonify }}, "later": {{ later | jsonify }}, "title": {{ p.title | jsonify }}, "aircraft": {{ p.aircraft | jsonify }}, "thumb": {{ "media/gallery/aviation_gallery/" | append: p.img | append: "-640.jpg" | jsonify }}, "place": {{ g.now.place | jsonify }}, "lat": {{ g.now.lat }}, "lng": {{ g.now.lng }}, "kind": {{ g.now.kind | jsonify }}, "note": {{ g.now.note | jsonify }} }
+          {%- endif %}{% endfor %}{% endfor %}{% endfor %}
+        ]
+      </script>
+
+      <script>
+        /* Where are they now: collapsed by default; Leaflet is shared with the spotting map and fetched on first open */
+        (function () {
+          var mapEl = document.getElementById('fate-map');
+          var dataEl = document.getElementById('fate-map-data');
+          var spotsEl = document.getElementById('spot-map-data');
+          if (!mapEl || !dataEl || !spotsEl) return;
+          var fates = JSON.parse(dataEl.textContent);
+          var spots = JSON.parse(spotsEl.textContent).spots;
+          var KIND = { flying: 'Still flying', stored: 'Stored', preserved: 'Preserved', scrapped: 'Broken up' };
+          var wrap = mapEl.closest('details');
+          var started = false;
+          wrap.addEventListener('toggle', function () {
+            if (!wrap.open || started) return;
+            started = true;
+            window.loadLeaflet(init);
+          });
+
+          // points along the great circle, with longitudes unwrapped so a line over the Pacific or the pole stays whole
+          function arc(a, b, n) {
+            var rad = Math.PI / 180;
+            var la1 = a[0] * rad, lo1 = a[1] * rad, la2 = b[0] * rad, lo2 = b[1] * rad;
+            var d = 2 * Math.asin(Math.sqrt(Math.pow(Math.sin((la2 - la1) / 2), 2) + Math.cos(la1) * Math.cos(la2) * Math.pow(Math.sin((lo2 - lo1) / 2), 2)));
+            if (!d) return [a, b];
+            var out = [], prev = a[1];
+            for (var i = 0; i <= n; i++) {
+              var f = i / n, A = Math.sin((1 - f) * d) / Math.sin(d), B = Math.sin(f * d) / Math.sin(d);
+              var x = A * Math.cos(la1) * Math.cos(lo1) + B * Math.cos(la2) * Math.cos(lo2);
+              var y = A * Math.cos(la1) * Math.sin(lo1) + B * Math.cos(la2) * Math.sin(lo2);
+              var z = A * Math.sin(la1) + B * Math.sin(la2);
+              var lng = Math.atan2(y, x) / rad;
+              while (lng - prev > 180) lng -= 360;
+              while (prev - lng > 180) lng += 360;
+              out.push([Math.atan2(z, Math.sqrt(x * x + y * y)) / rad, lng]);
+              prev = lng;
+            }
+            return out;
+          }
+
+          function esc(t) { var d = document.createElement('div'); d.textContent = t; return d.innerHTML; }
+
+          function init() {
+            var L = window.L;
+            var map = L.map(mapEl, { scrollWheelZoom: false, zoomSnap: 0.5, minZoom: 1.5, worldCopyJump: false });
+            L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+              maxZoom: 19,
+              attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+            }).addTo(map);
+            var all = L.latLngBounds([]);
+            var origins = {};
+            fates.forEach(function (f) {
+              var card = document.getElementById(f.card);
+              var section = card && card.closest('.airport-section');
+              var from = section && spots.filter(function (s) { return s.href === section.id; })[0];
+              if (!from) return;
+              // the same western-hemisphere shift the spotting map uses, so the two maps line up
+              var start = [from.lat, from.lng < 0 ? from.lng + 360 : from.lng];
+              var path = arc(start, [f.lat, f.lng], 64);
+              var end = path[path.length - 1];
+              all.extend(start).extend(end);
+              L.polyline(path, { className: 'fate-line fate-line-' + f.kind, weight: 2, interactive: false }).addTo(map);
+              if (!origins[from.label]) {
+                origins[from.label] = true;
+                // origins stay unlabelled: Taoyuan and Songshan sit almost on top of each other, and the popup names the airport
+                L.marker(start, {
+                  icon: L.divIcon({ className: 'spot-pin spot-pin-spot fate-origin', iconSize: [12, 12], html: '<span class="spot-dot"></span>' }),
+                  title: from.name, keyboard: false
+                }).addTo(map);
+              }
+              var regs = esc(f.reg) + (f.later ? ' &rarr; ' + esc(f.later) : '');
+              var popup = '<div class="fate-pop">'
+                + '<img src="' + f.thumb + '" alt="" loading="lazy">'
+                + '<p class="fate-pop-kind fate-' + f.kind + '">' + KIND[f.kind] + ' &middot; ' + f.place + '</p>'
+                + '<p class="fate-pop-reg">' + regs + '</p>'
+                + '<p class="fate-pop-type">' + esc(f.title) + ' &middot; ' + esc(f.aircraft) + ' &middot; shot at ' + esc(from.label) + '</p>'
+                + '<p class="fate-pop-note">' + f.note + '</p>'
+                + '<a class="fate-pop-link" href="#' + f.card + '">See the photo &rarr;</a></div>';
+              L.marker(end, {
+                icon: L.divIcon({ className: 'fate-pin fate-' + f.kind, iconSize: [14, 14], html: '<span></span>' }),
+                title: f.reg + ', ' + KIND[f.kind] + ', ' + f.place.replace(/&ndash;/g, '-')
+              }).bindPopup(popup, { maxWidth: 260, minWidth: 220 }).addTo(map);
+            });
+            map.on('click focus', function () { map.scrollWheelZoom.enable(); });
+            map.on('mouseout blur', function () { map.scrollWheelZoom.disable(); });
+            map.fitBounds(all.pad(0.1));
+          }
+        })();
+      </script>
