@@ -783,6 +783,7 @@
         - ["ISO", "200"]
 
 - img: "sfo/DSC01873"
+  featured: true
   shot: "2026-12-07 11:19:04"
   date: "2026-12-07"
   title: "🇳🇱 KLM"
@@ -817,6 +818,7 @@
         - ["ISO", "200"]
 
 - img: "sfo/DSC01922"
+  featured: true
   shot: "2026-12-07 11:19:24"
   date: "2026-12-07"
   title: "🇳🇱 KLM"
