@@ -567,13 +567,13 @@ header_subtitle: "Selected aircraft photography organized by airport."
   <script>
     /* Photo stacks: the same aircraft shot at the same airport on the same day shares one grid cell. The photos
        stay separate cards inside it, so each keeps its own exposure, time and alt text, and small tabs flip
-       between them. The lead card keeps its wide layout, and photos dated only to a month are left alone,
-       since they may not be from the same day. Runs before the other card scripts so they see the stacks */
+       between them. A stack that holds the lead card fills the lead row. Photos dated only to a month are left
+       alone, since they may not be from the same day. Runs before the other card scripts so they see the stacks */
     (function () {
       document.querySelectorAll('.airport-section .photo-grid').forEach(function (grid) {
         var groups = {}, order = [];
         Array.prototype.forEach.call(grid.children, function (card) {
-          if (!card.classList.contains('photo-card') || card.classList.contains('is-lead')) return;
+          if (!card.classList.contains('photo-card')) return;
           var day = card.querySelector('.photo-date time');
           day = day && day.getAttribute('datetime');
           var regs = Array.prototype.map.call(card.querySelectorAll('.photo-tags .reg-chip'), function (c) { return c.textContent.trim(); }).sort().join(',');
@@ -588,6 +588,11 @@ header_subtitle: "Selected aircraft photography organized by airport."
           var stack = document.createElement('div');
           stack.className = 'photo-stack';
           grid.insertBefore(stack, cards[0]);
+          // a stack holding the lead card takes the lead's full row, and every photo in it gets the lead layout
+          if (cards.some(function (c) { return c.classList.contains('is-lead'); })) {
+            stack.classList.add('is-lead-stack');
+            cards.forEach(function (c) { if (c.querySelector('.lead-facts')) c.classList.add('is-lead'); });
+          }
           // flip in the order they were taken
           cards.sort(function (a, b) { return a.dataset.shot < b.dataset.shot ? -1 : 1; });
           stack.dataset.shot = cards[0].dataset.shot;
@@ -607,10 +612,16 @@ header_subtitle: "Selected aircraft photography organized by airport."
             t.addEventListener('click', function () { show(i); });
             tabs.appendChild(t);
           });
-          stack.appendChild(tabs);
           function show(i) {
             if (!cards[i] || cards[i].hidden) return;
             cards.forEach(function (c, j) { c.classList.toggle('is-away', j !== i); });
+            // the tabs ride on the showing photo, so they sit on the image whatever the card's layout
+            var frame = cards[i].querySelector('.photo-frame');
+            if (frame && tabs.parentNode !== frame) {
+              var had = tabs.contains(document.activeElement);
+              frame.appendChild(tabs);
+              if (had) tabs.children[i].focus();
+            }
             Array.prototype.forEach.call(tabs.children, function (t, j) {
               t.setAttribute('aria-selected', j === i ? 'true' : 'false');
               t.tabIndex = j === i ? 0 : -1;
@@ -916,7 +927,7 @@ header_subtitle: "Selected aircraft photography organized by airport."
       sections.forEach(function (section) {
         cellsOf(section.querySelector('.photo-grid')).forEach(function (cell, i) {
           cell.dataset.order = i;
-          if (cell.classList.contains('is-lead')) cell.dataset.lead = '1';
+          if (cell.classList.contains('is-lead') || cell.classList.contains('is-lead-stack')) cell.dataset.lead = '1';
         });
       });
       var byOrder = function (a, b) { return a.dataset.order - b.dataset.order; };
@@ -935,7 +946,12 @@ header_subtitle: "Selected aircraft photography organized by airport."
           var grid = section.querySelector('.photo-grid');
           cellsOf(grid).sort(SORTS[mode]).forEach(function (cell) {
             grid.appendChild(cell);
-            if (cell.classList.contains('photo-card')) cell.classList.toggle('is-lead', mode === '' && cell.dataset.lead === '1');
+            var lead = mode === '' && cell.dataset.lead === '1';
+            if (cell.classList.contains('photo-card')) cell.classList.toggle('is-lead', lead);
+            else if (cell.dataset.lead === '1') {
+              cell.classList.toggle('is-lead-stack', lead);
+              Array.prototype.forEach.call(cell.querySelectorAll(':scope > .photo-card'), function (c) { c.classList.toggle('is-lead', lead); });
+            }
           });
         });
       }
@@ -979,7 +995,7 @@ header_subtitle: "Selected aircraft photography organized by airport."
       });
       function paginate(state) {
         var shown = cellsOf(state.grid).filter(function (c) { return !c.hidden; });
-        var first = shown[0] && shown[0].classList.contains('is-lead') ? PER_PAGE + 1 : PER_PAGE;
+        var first = shown[0] && (shown[0].classList.contains('is-lead') || shown[0].classList.contains('is-lead-stack')) ? PER_PAGE + 1 : PER_PAGE;
         state.pages = shown.length ? [shown.slice(0, first)] : [];
         for (var i = first; i < shown.length; i += PER_PAGE) state.pages.push(shown.slice(i, i + PER_PAGE));
         state.total = shown.length;

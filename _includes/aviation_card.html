@@ -21,7 +21,7 @@
               <img
                 src="{{ base }}-1280.jpg"
                 srcset="{{ base }}-640.jpg 640w, {{ base }}-1280.jpg 1280w, {{ base }}-2560.jpg 2560w"
-                sizes="{% if lead %}(max-width: 900px) 92vw, 680px{% else %}(max-width: 640px) 92vw, (max-width: 900px) 46vw, 330px{% endif %}"
+                sizes="{% if lead or p.featured %}(max-width: 900px) 92vw, 680px{% else %}(max-width: 640px) 92vw, (max-width: 900px) 46vw, 330px{% endif %}"
                 data-full="{{ base }}-2560.jpg"
                 {%- if p.video %} data-video="media/gallery/aviation_gallery/{{ p.video }}"{% endif %}
                 alt="{{ p.alt }}"
@@ -46,7 +46,8 @@
               <p class="photo-tags">{% for r in p.regs %}<span class="reg-chip">{{ r }}</span>{% endfor %}{% if p.livery_break %}<span class="tag-break"></span>{% endif %}{% for l in p.liveries %}<span class="livery-tag">{{ l }}</span>{% endfor %}</p>
               {%- endif %}
               <p class="photo-date"><time datetime="{{ p.date }}">{{ p.date }}</time>{% for b in badges %}{% assign bp = b | split: "|" %}{% assign k = bp | last %}<span class="status status-{{ k }}">{% if bp.size > 1 %}{{ bp[0] }} {% endif %}{% case k %}{% when "flying" %}Still flying{% when "retired" %}Retired{% when "moved" %}Moved on{% else %}Unconfirmed{% endcase %}</span>{% endfor %}</p>
-              {%- if lead %}
+              {%- comment %} a featured card may share the lead spot in a stack, so it carries the lead facts too {% endcomment %}
+              {%- if lead or p.featured %}
               {%- assign multi = false %}{% assign ac = 0 %}
               {%- for g in p.details %}{% assign g0 = g.group | slice: 0, 8 %}{% if g0 == "Aircraft" %}{% assign ac = ac | plus: 1 %}{% endif %}{% endfor %}
               {%- if ac > 1 %}{% assign multi = true %}{% endif %}
