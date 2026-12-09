@@ -12,6 +12,7 @@
         - ["Type", "Airbus A380-800"]
         - ["Variant", "A380-861"]
         - ["MSN", "181"]
+        - ["Delivered", "2015-06"]
         - ["Status", "Still flying with Qatar Airways (seen 2026-11)"]
       history:
         - ["2026-03-25", "Last scheduled flight before Qatar grounded its A380 fleet, QR837 Bangkok to Doha"]
@@ -67,6 +68,8 @@
       rows:
         - ["Registration", "B-6641"]
         - ["Type", "Airbus A320"]
+        - ["MSN", "4140"]
+        - ["Delivered", "2010-04-14"]
         - ["Status", "Still flying with Chongqing Airlines (seen 2026-11)"]
     - group: "Photo"
       rows:
@@ -143,6 +146,7 @@
         - ["Type", "Airbus A320"]
         - ["Variant", "A320-214"]
         - ["MSN", "2980"]
+        - ["Delivered", "2006-12-11"]
         - ["Livery", "Star Alliance livery, one of two Shenzhen Airlines A320s in the scheme alongside B-6296"]
         - ["Status", "Still flying with Shenzhen Airlines in Star Alliance livery (seen 2026-10)"]
     - group: "Photo"
@@ -223,6 +227,7 @@
         - ["Type", "Boeing 737-800"]
         - ["Variant", "737-85C"]
         - ["MSN", "39335"]
+        - ["Delivered", "2014"]
         - ["Status", "Still flying with Hebei Airlines (seen 2026-08)"]
     - group: "Photo"
       rows:
@@ -249,6 +254,7 @@
         - ["Variant", "737-89P(WL)"]
         - ["MSN", "41509"]
         - ["Line no.", "5405"]
+        - ["Delivered", "2015-05-14"]
         - ["Livery", "Yunnan peacock (雲南孔雀), flown by China Eastern&rsquo;s Yunnan branch"]
         - ["Note", "Sister ship B-1791 in the same livery was the aircraft lost as MU5735 in 2022"]
         - ["Status", "Still flying with China Eastern (seen 2026-11)"]

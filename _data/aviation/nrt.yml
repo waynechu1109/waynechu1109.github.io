@@ -159,7 +159,9 @@
       rows:
         - ["Registration", "JA772F"]
         - ["Type", "Boeing 777F"]
+        - ["MSN", "65757"]
         - ["Engines", "GE90-110B1L"]
+        - ["Delivered", "2019-06-11"]
         - ["Name", "BLUE JAY, the nickname ANA gave its 777Fs"]
         - ["Note", "One of the two 777Fs that made ANA the first Japanese airline to fly the type, from 2019"]
         - ["Status", "Still flying with ANA Cargo (seen 2026-08)"]
@@ -217,6 +219,7 @@
         - ["Variant", "777-3DZ(ER)"]
         - ["MSN", "60336"]
         - ["Engines", "GE90-115B"]
+        - ["First flight", "2016-05-16"]
         - ["Status", "Still flying with Qatar Airways (seen 2026-11)"]
     - group: "Photo"
       rows:
@@ -240,6 +243,7 @@
         - ["Registration", "ET-ARE"]
         - ["Type", "Boeing 787-8"]
         - ["MSN", "34751"]
+        - ["Delivered", "2014-08"]
         - ["Status", "Still flying with Ethiopian Airlines (seen 2026-12)"]
     - group: "Photo"
       rows:
@@ -263,7 +267,9 @@
         - ["Registration", "B-1979"]
         - ["Type", "Boeing 737-800"]
         - ["Variant", "737-86N"]
+        - ["MSN", "41252"]
         - ["Engines", "CFM International CFM56-7B"]
+        - ["Delivered", "2014-08"]
         - ["Livery", "&ldquo;Hometown Henan&rdquo; (老家河南), with Luoyang peonies and Yellow River motifs"]
         - ["Note", "Flies the Narita to Zhengzhou route, into Henan&rsquo;s capital"]
         - ["Status", "Still flying with China Southern in Hometown Henan livery (seen 2026-03)"]
@@ -322,6 +328,7 @@
         - ["Variant", "777-3FX(ER)"]
         - ["MSN", "39681"]
         - ["Engines", "GE90-115B"]
+        - ["Delivered", "2011-05"]
         - ["Status", "Still flying with Etihad Airways (seen 2026-09)"]
     - group: "Photo"
       rows:
@@ -346,6 +353,7 @@
         - ["Type", "Boeing 787-8"]
         - ["MSN", "34838"]
         - ["Engines", "GE GEnx-1B"]
+        - ["Delivered", "2012-09"]
         - ["History", "Flown by Japan Airlines before being refitted for ZIPAIR, which took it in 2024-01 as its 8th aircraft"]
         - ["Status", "Still flying with ZIPAIR (seen 2026-11)"]
       history:
@@ -374,7 +382,9 @@
         - ["Registration", "9M-MAG"]
         - ["Type", "Airbus A350-900"]
         - ["Variant", "A350-941"]
+        - ["MSN", "213"]
         - ["Engines", "Rolls-Royce Trent XWB-84"]
+        - ["Delivered", "2018-07"]
         - ["Livery", "&ldquo;Malaysia Negaraku&rdquo;, a stylized Malaysian flag on the rear fuselage; one of three Malaysia Airlines A350s in it"]
         - ["Status", "Still flying with Malaysia Airlines in Negaraku livery (seen 2026-10)"]
     - group: "Photo"
@@ -404,6 +414,7 @@
         - ["MSN", "25777"]
         - ["Line no.", "946"]
         - ["Engines", "Pratt &amp; Whitney PW4056"]
+        - ["Delivered", "1992-12-03"]
         - ["History", "Delivered to Asiana as a passenger 747-400 in 1992 and later converted to a freighter"]
         - ["Status", "Left Asiana Cargo on 2025-12-14 as N271KP, reported as the last Asiana 747-400 to go, and listed for KP Aviation; the FAA now shows N271KP only as a canceled reservation"]
       history:
@@ -435,6 +446,7 @@
         - ["Variant", "A350-941"]
         - ["MSN", "312"]
         - ["Engines", "Rolls-Royce Trent XWB-84"]
+        - ["Delivered", "2019-05-29"]
         - ["Status", "Still flying with Iberia (seen 2026-07)"]
     - group: "Photo"
       rows:
@@ -460,6 +472,7 @@
         - ["Variant", "777-206(ER)"]
         - ["MSN", "32704"]
         - ["Engines", "GE90-94B"]
+        - ["Delivered", "2004-04-23"]
         - ["Name", "Galápagos Islands"]
         - ["Status", "Still flying with KLM (seen 2026-11)"]
     - group: "Aircraft &middot; Peach"
@@ -496,6 +509,7 @@
         - ["Variant", "A350-941"]
         - ["MSN", "295"]
         - ["Engines", "Rolls-Royce Trent XWB-84"]
+        - ["Delivered", "2019-05"]
         - ["Status", "Still flying with Air China (seen 2026-10)"]
     - group: "Photo"
       rows:
@@ -759,6 +773,7 @@
         - ["Variant", "777-3DZ(ER)"]
         - ["MSN", "60336"]
         - ["Engines", "GE90-115B"]
+        - ["First flight", "2016-05-16"]
         - ["Status", "Still flying with Qatar Airways (seen 2026-11)"]
     - group: "Photo"
       rows:

@@ -95,6 +95,7 @@
       rows:
         - ["Registration", "XA-TVH"]
         - ["Type", "Airbus A320neo"]
+        - ["MSN", "13114"]
         - ["Engines", "Pratt &amp; Whitney PW1100G"]
         - ["Delivered", "2026-05"]
         - ["Note", "Volaris&rsquo; 156th aircraft, assembled at Airbus Mobile, Alabama"]

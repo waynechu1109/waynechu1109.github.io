@@ -269,7 +269,9 @@
         - ["Registration", "CS-TUM"]
         - ["Type", "Airbus A330-900"]
         - ["Variant", "A330-941"]
+        - ["MSN", "1918"]
         - ["Engines", "Rolls-Royce Trent 7000"]
+        - ["Delivered", "2019-08-09"]
         - ["Name", "Nuno Álvares Pereira"]
         - ["Livery", "&ldquo;It&rsquo;s Portugal Time&rdquo;, Portuguese Football Federation decals for the 2026 World Cup"]
         - ["Note", "Flew the Portugal national team to the 2026 World Cup"]
@@ -299,7 +301,9 @@
         - ["Registration", "N77022"]
         - ["Type", "Boeing 777-200ER"]
         - ["Variant", "777-224(ER)"]
+        - ["MSN", "39777"]
         - ["Engines", "GE90-94B"]
+        - ["Delivered", "2010-07-22"]
         - ["Livery", "Star Alliance"]
         - ["Note", "Built for Continental Airlines"]
         - ["Status", "Still flying with United Airlines (seen 2026-11)"]
@@ -325,6 +329,7 @@
       rows:
         - ["Registration", "SP-LSC"]
         - ["Type", "Boeing 787-9"]
+        - ["MSN", "39293"]
         - ["Delivered", "2018"]
         - ["Livery", "&ldquo;Proud of Poland&rsquo;s Independence&rdquo; (Dumni z Niepodległości Polski), marking 100 years of Polish independence, since delivery"]
         - ["Status", "Still flying with LOT Polish Airlines (seen 2026-11)"]
@@ -350,7 +355,9 @@
         - ["Registration", "D-ANRD"]
         - ["Type", "Airbus A330-900"]
         - ["Variant", "A330-941"]
+        - ["MSN", "1972"]
         - ["Engines", "Rolls-Royce Trent 7000"]
+        - ["Delivered", "2023-05-26"]
         - ["Livery", "Condor striped livery in green (&ldquo;Island&rdquo;)"]
         - ["Status", "Still flying with Condor (seen 2026-10)"]
     - group: "Photo"
@@ -375,7 +382,9 @@
       rows:
         - ["Registration", "N61101"]
         - ["Type", "Boeing 787-9"]
+        - ["MSN", "68647"]
         - ["Engines", "GE GEnx-1B"]
+        - ["Delivered", "2026-02-27"]
         - ["Livery", "&ldquo;100 Years&rdquo;, marking United&rsquo;s centennial in 2026"]
         - ["Background", "Another United Boeing 777 landing"]
         - ["Status", "Still flying with United (seen 2026-09)"]
@@ -542,7 +551,9 @@
         - ["Registration", "A6-EVP"]
         - ["Type", "Airbus A380-800"]
         - ["Variant", "A380-842"]
+        - ["MSN", "269"]
         - ["Engines", "Rolls-Royce Trent 900"]
+        - ["Delivered", "2021-05"]
         - ["Background", "A gull in the foreground and another jet passing high above"]
         - ["Status", "Still flying with Emirates (seen 2026-11)"]
     - group: "Photo"
@@ -568,6 +579,7 @@
         - ["Type", "Boeing 787-8"]
         - ["MSN", "34838"]
         - ["Engines", "GE GEnx-1B"]
+        - ["Delivered", "2012-09"]
         - ["History", "Flown by Japan Airlines before being refitted for ZIPAIR, which took it in 2024-01 as its 8th aircraft"]
         - ["Status", "Still flying with ZIPAIR (seen 2026-11)"]
       history:
@@ -596,6 +608,7 @@
         - ["Variant", "A350-941"]
         - ["MSN", "127"]
         - ["Engines", "Rolls-Royce Trent XWB-84"]
+        - ["Delivered", "2017-08"]
         - ["Name", "Bonn"]
         - ["Status", "Still flying with Lufthansa (seen 2026-11)"]
     - group: "Photo"
@@ -622,6 +635,7 @@
         - ["Variant", "A330-941"]
         - ["MSN", "2051"]
         - ["Engines", "Rolls-Royce Trent 7000"]
+        - ["Delivered", "2024-01"]
         - ["History", "First registered I-ITYB, then moved to the Irish register as EI-TYB"]
         - ["Status", "Still flying with ITA Airways (seen 2026-11)"]
     - group: "Photo"
@@ -673,7 +687,9 @@
         - ["Registration", "F-GZNT"]
         - ["Type", "Boeing 777-300ER"]
         - ["Variant", "777-328(ER)"]
+        - ["MSN", "38705"]
         - ["Engines", "GE90-115B"]
+        - ["Delivered", "2016-03-29"]
         - ["Status", "Still flying with Air France (seen 2026-11)"]
     - group: "Photo"
       rows:

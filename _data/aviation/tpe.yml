@@ -249,6 +249,7 @@
         - ["Variant", "777-35E(ER)"]
         - ["MSN", "63529"]
         - ["Engines", "GE90-115B"]
+        - ["Delivered", "2017-09"]
         - ["Livery", "Sanrio Characters (Hello Kitty, My Melody, Kuromi, Cinnamoroll and friends)"]
         - ["Status", "Still flying with EVA Air (seen 2026-07)"]
     - group: "Photo"
@@ -276,6 +277,7 @@
         - ["Variant", "A380-861"]
         - ["MSN", "147"]
         - ["Engines", "Engine Alliance GP7200"]
+        - ["Delivered", "2014-03-27"]
         - ["Livery", "&ldquo;Destination Dubai&rdquo;, with &ldquo;Fly Better&rdquo; on the engines"]
         - ["Status", "Still flying with Emirates in Destination Dubai livery (seen 2026-07)"]
     - group: "Photo"
@@ -302,6 +304,7 @@
         - ["Type", "Airbus A330-300"]
         - ["Variant", "A330-302"]
         - ["MSN", "752"]
+        - ["Delivered", "2006-06"]
         - ["Livery", "SkyTeam alliance livery, since 2012"]
         - ["Previous livery", "Taiwanese Fruits, 2006 to 2012"]
         - ["Status", "Still flying with China Airlines in SkyTeam livery (seen 2026-11)"]
@@ -389,6 +392,7 @@
         - ["Type", "Boeing 787-9"]
         - ["MSN", "37131"]
         - ["Engines", "Rolls-Royce Trent 1000"]
+        - ["Delivered", "2019-06-26"]
         - ["Livery", "Pikachu Jet TR (Pokémon), since 2022-07"]
         - ["Note", "The first Pokémon Jet flown by an airline outside Japan"]
         - ["Status", "Still flying with Scoot in Pikachu Jet livery (seen 2026-07)"]
@@ -417,7 +421,9 @@
         - ["Registration", "9M-MTG"]
         - ["Type", "Airbus A330-300"]
         - ["Variant", "A330-323"]
+        - ["MSN", "1318"]
         - ["Engines", "Pratt &amp; Whitney PW4000"]
+        - ["Delivered", "2012-05-31"]
         - ["Livery", "&ldquo;Malaysia Negaraku&rdquo; Harimau Malaya, supporting the Malaysian national football team, since 2020"]
         - ["Status", "Still flying with Malaysia Airlines (seen 2026-10); last confirmed in the Harimau Malaya livery in 2026-02"]
       history:
@@ -446,7 +452,9 @@
         - ["Registration", "JA824P"]
         - ["Type", "Airbus A320"]
         - ["Variant", "A320-214 (ceo)"]
+        - ["MSN", "8835"]
         - ["Engines", "CFM International CFM56-5B"]
+        - ["Delivered", "2019-03"]
         - ["Livery", "&ldquo;Unari-kun Jet&rdquo;, marking 70 years of Narita as a city, with mascot Unari-kun on the rear fuselage, 2024-06-20 to 2024-12-12"]
         - ["Status", "Still flying with Peach (seen 2026-09)"]
       history:
@@ -475,6 +483,7 @@
         - ["Registration", "B-18101"]
         - ["Type", "Airbus A321neo"]
         - ["Variant", "A321-271NX"]
+        - ["MSN", "10730"]
         - ["Engines", "Pratt &amp; Whitney PW1100G"]
         - ["Delivered", "2021-11"]
         - ["Livery", "&ldquo;Pikachu Jet CI&rdquo; Pokémon livery, since 2022-09"]
@@ -537,7 +546,9 @@
       rows:
         - ["Registration", "N411DX"]
         - ["Type", "Airbus A330-900"]
+        - ["MSN", "1991"]
         - ["Engines", "Rolls-Royce Trent 7000"]
+        - ["Delivered", "2021-05"]
         - ["Livery", "Team USA, marking Delta&rsquo;s partnership as official airline of Team USA through the LA28 Games"]
         - ["Note", "Fleet number 3411 on the tail"]
         - ["Status", "Still flying with Delta Air Lines (Team USA livery) (seen 2026-09)"]
@@ -564,7 +575,9 @@
         - ["Registration", "A6-EOT"]
         - ["Type", "Airbus A380-800"]
         - ["Variant", "A380-861"]
+        - ["MSN", "204"]
         - ["Engines", "Engine Alliance GP7200"]
+        - ["Delivered", "2015-12"]
         - ["Livery", "&ldquo;Destination Dubai&rdquo;, with a cabin crew member holding a &ldquo;See you there&rdquo; sign"]
         - ["Status", "Still flying with Emirates (seen 2026-10)"]
     - group: "Photo"
@@ -711,6 +724,7 @@
         - ["Variant", "767-3JH(F)"]
         - ["MSN", "37810"]
         - ["Line no.", "1041"]
+        - ["Delivered", "2012"]
         - ["Livery", "Polar Air Cargo forward fuselage with DHL yellow tail section"]
         - ["Operator", "Polar Air Cargo, an Atlas Air subsidiary, flying for DHL"]
         - ["Status", "Now with DHL Air as G-DHLK (seen 2026-08)"]
@@ -768,6 +782,7 @@
         - ["Type", "Boeing 747-400"]
         - ["Variant", "747-409"]
         - ["MSN", "33734"]
+        - ["Delivered", "2004-12-07"]
         - ["Livery", "China Airlines 60th anniversary titles"]
         - ["Note", "One of the last four 747-400s in China Airlines&rsquo; passenger fleet in 2020; reportedly withdrawn and stored during 2020, per a fleet database and forum posts"]
         - ["Status", "Retired in early 2021 with China Airlines&rsquo; last passenger 747-400s; registered to JetOneX in the US as N337JX since 2021-07"]
@@ -812,6 +827,7 @@
         - ["Variant", "A330-243F"]
         - ["MSN", "1062"]
         - ["Engines", "Rolls-Royce Trent 772B"]
+        - ["Delivered", "2010-11-03"]
         - ["Status", "Still flying with Hong Kong Air Cargo (seen 2026-10)"]
     - group: "Photo"
       rows:
@@ -839,6 +855,7 @@
         - ["Variant", "A320-214"]
         - ["MSN", "4512"]
         - ["Engines", "CFM International CFM56-5B"]
+        - ["Delivered", "2010-11-18"]
         - ["Livery", "SkyBoss, promoting Vietjet&rsquo;s premium SkyBoss fare class"]
         - ["Status", "Now with AirSial in Pakistan as AP-BPI, leased from AerCap since 2026-04 (seen 2026-04)"]
       history:
@@ -869,7 +886,9 @@
         - ["Registration", "B-5943"]
         - ["Type", "Airbus A330-200"]
         - ["Variant", "A330-243"]
+        - ["MSN", "1520"]
         - ["Engines", "Rolls-Royce Trent 772B"]
+        - ["Delivered", "2014-04-24"]
         - ["Livery", "Eastday.com (东方网), advertising the Shanghai online news service, with a blue, purple, yellow and red wave along the fuselage"]
         - ["Status", "Still flying with China Eastern Airlines (seen 2026-08)"]
     - group: "Photo"
@@ -897,6 +916,7 @@
         - ["MSN", "38076"]
         - ["Line no.", "1534"]
         - ["Engines", "GE GEnx-2B67"]
+        - ["Delivered", "2016-09-29"]
         - ["Status", "Still flying with Cargolux (seen 2026-11)"]
     - group: "Photo"
       rows:
@@ -923,6 +943,7 @@
         - ["MSN", "33751"]
         - ["Line no.", "634"]
         - ["Engines", "GE90-115B"]
+        - ["Delivered", "2007-05-10"]
         - ["Livery", "The previous EVA livery, with a white upper fuselage, green belly and the globe logo on the tail; the aircraft has since been repainted in EVA&rsquo;s current livery"]
         - ["Status", "Still flying with EVA Air (seen 2026-08)"]
     - group: "Photo"
@@ -950,6 +971,7 @@
         - ["MSN", "39298"]
         - ["Line no.", "757"]
         - ["Engines", "GE GEnx-1B"]
+        - ["Delivered", "2018-10"]
         - ["Livery", "787 livery, with large &ldquo;787&rdquo; titles on the forward fuselage"]
         - ["Status", "Still flying with EVA Air (seen 2026-09)"]
     - group: "Photo"
@@ -1007,6 +1029,8 @@
         - ["Registration", "HS-VKL"]
         - ["Type", "Airbus A321"]
         - ["Variant", "A321-211 (ceo, sharklets)"]
+        - ["MSN", "7680"]
+        - ["Delivered", "2017-05"]
         - ["Livery", "Hybrid scheme: the purple fuselage and big &ldquo;WOW&rdquo; titles of the defunct Icelandic airline WOW air, with Vietjet titles on the tail and engines"]
         - ["Status", "Still flying with Thai Vietjet Air (seen 2026-11)"]
     - group: "Photo"
@@ -1031,6 +1055,8 @@
         - ["Registration", "B-2844"]
         - ["Type", "Boeing 757-200F"]
         - ["Variant", "757-2Z0(PCF)"]
+        - ["MSN", "27511"]
+        - ["Delivered", "1995-05-04"]
         - ["History", "Converted from a passenger 757-200 to a freighter (PCF)"]
         - ["Status", "Still flying with SF Airlines (seen 2026-09)"]
     - group: "Photo"
@@ -1058,6 +1084,7 @@
         - ["Variant", "777-28E(ER)"]
         - ["MSN", "29174"]
         - ["Line no.", "481"]
+        - ["Delivered", "2004-05-27"]
         - ["Livery", "Star Alliance"]
         - ["Status", "Still flying with Asiana Airlines (seen 2026-10); Asiana leaves Star Alliance on 2026-12-16 and merges into Korean Air on 2026-12-17"]
       watch:
@@ -1087,6 +1114,7 @@
         - ["Variant", "A320-214"]
         - ["MSN", "2529"]
         - ["Engines", "CFM International CFM56-5B"]
+        - ["Delivered", "2005-09-27"]
         - ["History", "Delivered new to Niki in 2005 as OE-LEA; per one fleet database, later D-ASPG with Small Planet Airlines Germany (2016), XU-127 and XU-991 with Lanmei Airlines, and wet-leased to Bamboo Airways in 2024"]
         - ["Status", "Reportedly stored with no operator since 2026-01; Royal Air Philippines stopped scheduled passenger flights on 2026-01-04 and kept flying cargo, and the aircraft was last tracked arriving at Clark that day"]
       history:
@@ -1176,6 +1204,7 @@
         - ["Type", "Boeing 787-8"]
         - ["MSN", "34424"]
         - ["Line no.", "96"]
+        - ["Delivered", "2013-06-13"]
         - ["At TPE", "Parked outside the Evergreen Aviation Technologies (EGAT) hangar"]
         - ["Status", "Still flying with TUI Airways (seen 2026-10)"]
     - group: "Photo"
@@ -1403,6 +1432,7 @@
         - ["Variant", "777-35E(ER)"]
         - ["MSN", "63529"]
         - ["Engines", "GE90-115B"]
+        - ["Delivered", "2017-09"]
         - ["Livery", "Sanrio Characters (Hello Kitty, My Melody, Kuromi, Cinnamoroll and friends)"]
         - ["Flight", "BR201"]
         - ["Status", "Still flying with EVA Air (seen 2026-07)"]
@@ -1456,6 +1486,8 @@
         - ["Registration", "B-HPG"]
         - ["Type", "Airbus A321neo"]
         - ["Variant", "A321-251NX"]
+        - ["MSN", "10191"]
+        - ["Delivered", "2021-06"]
         - ["Flight", "CX464"]
         - ["Status", "Still flying with Cathay Pacific (seen 2026-09)"]
     - group: "Photo"
@@ -1480,6 +1512,7 @@
         - ["Type", "Boeing 777-300"]
         - ["Variant", "777-31H"]
         - ["MSN", "32697"]
+        - ["Delivered", "2002-04-24"]
         - ["History", "Built for Emirates as A6-EMQ before joining Cathay Pacific"]
         - ["Flight", "CX488"]
         - ["Status", "Reportedly parked by Cathay Pacific since 2026-09; last confirmed flight 2026-01-11, CX564 Taipei to Osaka Kansai"]
@@ -1506,6 +1539,7 @@
         - ["Type", "Airbus A320"]
         - ["Variant", "A320-232 (sharklets)"]
         - ["MSN", "7982"]
+        - ["Delivered", "2017-12-08"]
         - ["Livery", "Rakuten Monkeys (樂天桃猿) baseball team, the second Tigerair Taiwan &times; Rakuten Monkeys jet, since 2023-12-08"]
         - ["Flight", "IT217"]
         - ["Status", "Still flying with Tigerair Taiwan (seen 2026-11)"]
@@ -1588,6 +1622,7 @@
         - ["MSN", "39298"]
         - ["Line no.", "757"]
         - ["Engines", "GE GEnx-1B"]
+        - ["Delivered", "2018-10"]
         - ["Livery", "787 livery, with large &ldquo;787&rdquo; titles on the forward fuselage"]
         - ["Status", "Still flying with EVA Air (seen 2026-09)"]
     - group: "Photo"
@@ -1616,6 +1651,7 @@
         - ["Type", "Airbus A330-200"]
         - ["Variant", "A330-203"]
         - ["MSN", "661"]
+        - ["Delivered", "2005-05-04"]
         - ["Livery", "Hello Kitty &ldquo;Speed Puff&rdquo; (雲彩機), 2012-06 to 2017"]
         - ["Note", "The only EVA aircraft to wear Hello Kitty colors twice; it was also the second first-generation Hello Kitty jet, from 2006-10 to early 2009"]
         - ["Status", "Left EVA Air in 2017-03; flew as VP-BIO for VIM Airlines from 2017-09, then as SU-TCH for AlMasria Universal Airlines from 2018-02"]
@@ -1651,6 +1687,7 @@
         - ["Type", "Airbus A330-300"]
         - ["Variant", "A330-302"]
         - ["MSN", "1539"]
+        - ["Delivered", "2014-06"]
         - ["Livery", "Cloud Gate Dance Theatre (雲門舞集), with dancers and calligraphy chosen by Lin Hwai-min, unveiled in 2014-07"]
         - ["Status", "Still flying with China Airlines (seen 2026-10)"]
       history:
@@ -1707,13 +1744,15 @@
         - ["Type", "Airbus A340-300"]
         - ["Variant", "A340-313X"]
         - ["MSN", "433"]
+        - ["Delivered", "2001-10-31"]
         - ["Livery", "&ldquo;The Official Airline for Climate Monitoring&rdquo;, with a flight attendant cradling the Earth; it previously wore the 50th anniversary livery"]
         - ["Note", "Carried IAGOS atmospheric sensors from 2012-06, making China Airlines the first Asian airline in the Pacific Greenhouse Gases Measurement project"]
-        - ["Status", "Retired by China Airlines after its last commercial flight on 2017-05-31, the airline&rsquo;s final A340-300 service; ferried to the US on 2017-06-26"]
+        - ["Status", "Retired by China Airlines after its last commercial flight on 2017-05-31, the airline&rsquo;s final A340-300 service; ferried to the US on 2017-06-26 and broken up in 2020-07"]
       history:
         - ["2012-06", "Fitted with IAGOS climate sensors and repainted as the Official Airline for Climate Monitoring"]
         - ["2017-05-31", "Last commercial flight, CI916 Hong Kong to Taipei, ending China Airlines&rsquo; A340-300 service"]
         - ["2017-06-26", "Ferried from Taoyuan to the US"]
+        - ["2020-07", "Broken up"]
     - group: "Photo"
       rows:
         - ["Camera", "Sony NEX-5R"]
@@ -2045,10 +2084,11 @@
         - ["Type", "Boeing 737 MAX 8"]
         - ["Variant", "737-8"]
         - ["MSN", "42994"]
-        - ["History", "Briefly flew for parent Lion Air in Indonesia as PK-LQM"]
+        - ["Delivered", "2017-08-25"]
+        - ["History", "Delivered new to parent Lion Air in Indonesia as PK-LQM before joining Batik Air Malaysia"]
         - ["Status", "Still flying with Batik Air Malaysia (seen 2026-11)"]
       history:
-        - ["2017-06", "Reportedly delivered to Malindo Air, now Batik Air Malaysia"]
+        - ["2017-08-25", "Delivered new to Lion Air as PK-LQM"]
     - group: "Photo"
       rows:
         - ["Camera", "Sony α6000"]

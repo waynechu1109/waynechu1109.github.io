@@ -172,6 +172,7 @@
         - ["Type", "Boeing 777-200ER"]
         - ["Variant", "777-246(ER)"]
         - ["MSN", "32895"]
+        - ["Delivered", "2004-06-24"]
         - ["Livery", "oneworld alliance livery"]
         - ["Status", "Retired by JAL; registered to Logistic Air in the US as N778LG since 2022-05, with no flights confirmed since"]
       history:
