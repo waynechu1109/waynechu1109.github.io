@@ -930,3 +930,227 @@
         - ["Shutter", "1/3200"]
         - ["ISO", "200"]
 
+- img: "sfo/DSC02000"
+  shot: "2026-12-09 10:37:24"
+  date: "2026-12-09"
+  title: "🇭🇰 Cathay Pacific"
+  aircraft: "Boeing 777-300ER"
+  regs: ["B-KQW"]
+  liveries: ["80 Years Together sticker"]
+  alt: "Cathay Pacific Boeing 777-300ER B-KQW on approach to San Francisco International Airport under a clear blue sky, an 80 Years Together decal near its rear door"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "B-KQW"]
+        - ["Type", "Boeing 777-300ER"]
+        - ["Variant", "777-367ER"]
+        - ["MSN", "41763"]
+        - ["Line no.", "1282"]
+        - ["Engines", "GE GE90-115B"]
+        - ["Delivered", "2015-03"]
+        - ["Livery", "Standard livery with the &ldquo;80 Years Together&rdquo; decal Cathay added across its fleet for its 80th anniversary in 2026"]
+        - ["Status", "Still flying with Cathay Pacific (seen 2026-12)"]
+      history:
+        - ["2026-01-06", "Cathay launched its 80 Years Together anniversary celebrations"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "400 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/2000"]
+        - ["ISO", "200"]
+
+- img: "sfo/DSC02055"
+  shot: "2026-12-09 10:40:48"
+  date: "2026-12-09"
+  title: "🇳🇿 Air New Zealand"
+  aircraft: "Boeing 787-9"
+  regs: ["ZK-NZE"]
+  liveries: ["All-black livery"]
+  alt: "Air New Zealand Boeing 787-9 ZK-NZE in the all-black livery with a silver fern on the rear fuselage, on approach to San Francisco International Airport"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "ZK-NZE"]
+        - ["Type", "Boeing 787-9"]
+        - ["MSN", "34334"]
+        - ["Line no.", "169"]
+        - ["Engines", "Rolls-Royce Trent 1000"]
+        - ["First flight", "2014-05-28"]
+        - ["Delivered", "2014-07"]
+        - ["Livery", "All black with the silver fern, worn since it was rolled out in 2014"]
+        - ["Note", "The world&rsquo;s first delivered 787-9, to launch customer Air New Zealand, and the only all-black jet among its first 14 787-9s"]
+        - ["Status", "Still flying with Air New Zealand (seen 2026-12)"]
+      history:
+        - ["2014-05-28", "First flight from Paine Field"]
+        - ["2014-07-09", "Delivery celebrated by Boeing and Air New Zealand as the first 787-9"]
+        - ["2014-08-09", "Reportedly flew its first revenue flight, NZ103 Auckland to Sydney"]
+        - ["2019-04", "Reportedly struck by a catering truck and out of service for almost a year"]
+        - ["2025-10", "Reportedly arrived in Singapore for its cabin refit"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "400 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/1600"]
+        - ["ISO", "200"]
+
+- img: "sfo/DSC02147"
+  shot: "2026-12-09 10:57:42"
+  date: "2026-12-09"
+  title: "🇺🇸 Alaska Airlines"
+  aircraft: "Boeing 737-900ER"
+  regs: ["N492AS"]
+  liveries: ["Our Commitment livery"]
+  alt: "Alaska Airlines Boeing 737-900ER N492AS in the black Our Commitment livery, orange silhouettes of children along the fuselage and the words Do What Is Right, on approach to San Francisco International Airport"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "N492AS"]
+        - ["Type", "Boeing 737-900ER"]
+        - ["Variant", "737-990ER"]
+        - ["MSN", "44110"]
+        - ["Line no.", "5686"]
+        - ["Engines", "CFM56-7B27E"]
+        - ["Delivered", "2015-12"]
+        - ["Livery", "&ldquo;Our Commitment&rdquo;, made with UNCF: silhouettes of 14 children, grandchildren and mentees of Alaska&rsquo;s Black employees, with quotes from Martin Luther King Jr. and Nelson Mandela"]
+        - ["Note", "Designed by Alaska&rsquo;s Jonny Mack with Chicago artist Ad&eacute; Hogue, as a pledge on education and racial equity after 2020"]
+        - ["Status", "Still flying with Alaska Airlines (seen 2026-12)"]
+      history:
+        - ["2015-12", "Delivered new to Alaska Airlines"]
+        - ["2021-04-26", "Revealed in the Our Commitment livery"]
+        - ["2021-04-27", "First flight in the livery, AS4 Seattle to Washington"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "400 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/1600"]
+        - ["ISO", "200"]
+
+- img: "sfo/DSC02384-2"
+  shot: "2026-12-09 12:13:28"
+  date: "2026-12-09"
+  title: "🇫🇷 Air France"
+  aircraft: "Boeing 777-300ER"
+  regs: ["F-GSQK"]
+  alt: "Air France Boeing 777-300ER F-GSQK on approach to San Francisco International Airport under a clear blue sky"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "F-GSQK"]
+        - ["Type", "Boeing 777-300ER"]
+        - ["Variant", "777-328ER"]
+        - ["MSN", "32845"]
+        - ["Line no.", "530"]
+        - ["Engines", "GE GE90-115B"]
+        - ["Delivered", "2005-11"]
+        - ["Note", "Refitted with Air France&rsquo;s new La Premi&egrave;re suites and business class"]
+        - ["Status", "Still flying with Air France (seen 2026-12)"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "250 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/2000"]
+        - ["ISO", "200"]
+
+- img: "sfo/DSC02527"
+  shot: "2026-12-09 12:33:57"
+  date: "2026-12-09"
+  title: "🇰🇷 Air Premia"
+  aircraft: "Boeing 787-9"
+  regs: ["HL8389"]
+  alt: "Air Premia Boeing 787-9 HL8389 in white with a navy tail and three red dots, on approach to San Francisco International Airport"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "HL8389"]
+        - ["Type", "Boeing 787-9"]
+        - ["MSN", "66816"]
+        - ["Line no.", "1082"]
+        - ["Engines", "Rolls-Royce Trent 1000 TEN"]
+        - ["First flight", "2021-03-03"]
+        - ["Delivered", "2023-05"]
+        - ["Note", "Built new for Air Premia in 2021, then parked at Victorville for two years during Boeing&rsquo;s 787 delivery pause; flies Air Premia&rsquo;s Incheon to San Francisco route, opened in 2024"]
+        - ["Status", "Still flying with Air Premia (seen 2026-12)"]
+      history:
+        - ["2021-03-03", "First flight at Charleston"]
+        - ["2021-03", "Stored at Victorville before delivery"]
+        - ["2023-05-28", "Arrived at Incheon as Air Premia&rsquo;s fifth 787"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "312 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/2000"]
+        - ["ISO", "200"]
+
+- img: "sfo/DSC02588"
+  shot: "2026-12-09 12:36:12"
+  date: "2026-12-09"
+  title: "🇫🇯 Fiji Airways"
+  aircraft: "Airbus A330-200"
+  regs: ["DQ-FJU"]
+  liveries: ["oneworld livery"]
+  alt: "Fiji Airways Airbus A330-200 DQ-FJU in the oneworld livery with masi patterns on its tail, gear down on approach to San Francisco International Airport"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "DQ-FJU"]
+        - ["Type", "Airbus A330-200"]
+        - ["Variant", "A330-243"]
+        - ["MSN", "1416"]
+        - ["Engines", "Rolls-Royce Trent 772B"]
+        - ["Delivered", "2013-05"]
+        - ["Name", "Island of Namuka-i-Lau, home of Makereta Matemosi, the masi artist behind the Fiji Airways design"]
+        - ["Livery", "oneworld alliance livery over the airline&rsquo;s masi patterns, after Fiji Airways became a full oneworld member on 2025-04-01"]
+        - ["Status", "Still flying with Fiji Airways (seen 2026-12)"]
+      history:
+        - ["2013-05", "Delivered new to Air Pacific, which became Fiji Airways the next month"]
+        - ["2025-04-01", "Fiji Airways became a full oneworld member"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "400 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/2000"]
+        - ["ISO", "200"]
+
+- img: "sfo/DSC02611"
+  shot: "2026-12-09 12:36:23"
+  date: "2026-12-09"
+  title: "🇫🇯 Fiji Airways"
+  aircraft: "Airbus A330-200"
+  regs: ["DQ-FJU"]
+  liveries: ["oneworld livery"]
+  alt: "Fiji Airways Airbus A330-200 DQ-FJU in side view on approach to San Francisco International Airport, the member of oneworld titles forward and masi patterns on the tail and engines"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "DQ-FJU"]
+        - ["Type", "Airbus A330-200"]
+        - ["Variant", "A330-243"]
+        - ["MSN", "1416"]
+        - ["Engines", "Rolls-Royce Trent 772B"]
+        - ["Delivered", "2013-05"]
+        - ["Name", "Island of Namuka-i-Lau, home of Makereta Matemosi, the masi artist behind the Fiji Airways design"]
+        - ["Livery", "oneworld alliance livery over the airline&rsquo;s masi patterns, after Fiji Airways became a full oneworld member on 2025-04-01"]
+        - ["Status", "Still flying with Fiji Airways (seen 2026-12)"]
+      history:
+        - ["2013-05", "Delivered new to Air Pacific, which became Fiji Airways the next month"]
+        - ["2025-04-01", "Fiji Airways became a full oneworld member"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "321 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/2500"]
+        - ["ISO", "200"]
