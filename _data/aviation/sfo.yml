@@ -1371,6 +1371,35 @@
         - ["Shutter", "1/80"]
         - ["ISO", "50"]
 
+- img: "sfo/DSC03247"
+  shot: "2026-12-10 11:49:10"
+  date: "2026-12-10"
+  title: "🇰🇷 Korean Air"
+  aircraft: "Boeing 787-10"
+  regs: ["HL8732"]
+  alt: "Korean Air Boeing 787-10 HL8732 in the airline&rsquo;s new light blue livery, its full length side-on along the seawall at San Francisco International Airport above the blue bay"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "HL8732"]
+        - ["Type", "Boeing 787-10"]
+        - ["MSN", "66883"]
+        - ["Line no.", "1254"]
+        - ["Engines", "GE GEnx-1B"]
+        - ["Delivered", "2025-10-15"]
+        - ["Livery", "Korean Air&rsquo;s 2025 livery, metallic light blue with bold KOREAN titles and a simplified taeguk, worn from delivery"]
+        - ["Status", "Still flying with Korean Air (seen 2026-12)"]
+      history:
+        - ["2025-10-15", "Delivered new to Korean Air"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "358 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/1250"]
+        - ["ISO", "160"]
+
 - img: "sfo/DSC03286"
   shot: "2026-12-10 11:53:18"
   date: "2026-12-10"
