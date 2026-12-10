@@ -1074,7 +1074,7 @@
   title: "🇰🇷 Asiana Airlines"
   aircraft: "Boeing 777-200ER"
   regs: ["HL7732"]
-  liveries: ["Star Alliance"]
+  liveries: ["Star Alliance livery"]
   alt: "Asiana Airlines Boeing 777-200ER HL7732 in the Star Alliance livery banking away from Taiwan Taoyuan International Airport against a deep blue sky"
   details:
     - group: "Aircraft"

@@ -293,7 +293,7 @@
   title: "🇺🇸 United Airlines"
   aircraft: "Boeing 777-200ER"
   regs: ["N77022"]
-  liveries: ["Star Alliance"]
+  liveries: ["Star Alliance livery"]
   alt: "United Airlines Boeing 777-200ER N77022 in Star Alliance livery on approach to San Francisco International Airport under a deep blue sky"
   details:
     - group: "Aircraft"
@@ -818,7 +818,7 @@
         - ["First flight", "2019-06-15"]
         - ["Delivered", "2019-06"]
         - ["Name", "Oranjebloesem (Orange Blossom); KLM names its 787-10s after flowers"]
-        - ["Livery", "KLM centenary &ldquo;100&rdquo; logo, carried since delivery in 2019 ahead of the airline&rsquo;s 100th birthday on 1919-10-07; &ldquo;The Flying Dutchman&rdquo; titles below the registration"]
+        - ["Livery", "KLM centenary &ldquo;100&rdquo; logo, carried since delivery in 2019 ahead of the airline&rsquo;s 100th birthday on 2019-10-07; &ldquo;The Flying Dutchman&rdquo; titles below the registration"]
         - ["Note", "KLM&rsquo;s first 787-10"]
         - ["Status", "Still flying with KLM (seen 2026-12)"]
       history:
@@ -853,7 +853,7 @@
         - ["First flight", "2019-06-15"]
         - ["Delivered", "2019-06"]
         - ["Name", "Oranjebloesem (Orange Blossom); KLM names its 787-10s after flowers"]
-        - ["Livery", "KLM centenary &ldquo;100&rdquo; logo, carried since delivery in 2019 ahead of the airline&rsquo;s 100th birthday on 1919-10-07; &ldquo;The Flying Dutchman&rdquo; titles below the registration"]
+        - ["Livery", "KLM centenary &ldquo;100&rdquo; logo, carried since delivery in 2019 ahead of the airline&rsquo;s 100th birthday on 2019-10-07; &ldquo;The Flying Dutchman&rdquo; titles below the registration"]
         - ["Note", "KLM&rsquo;s first 787-10"]
         - ["Status", "Still flying with KLM (seen 2026-12)"]
       history:
@@ -1154,3 +1154,220 @@
         - ["Aperture", "f/8"]
         - ["Shutter", "1/2500"]
         - ["ISO", "200"]
+
+- img: "sfo/DSC03218"
+  shot: "2026-12-10 11:46:14"
+  date: "2026-12-10"
+  title: "🇳🇱 KLM"
+  aircraft: "Boeing 787-10"
+  regs: ["PH-BKA"]
+  liveries: ["KLM 100 logo"]
+  alt: "KLM Boeing 787-10 PH-BKA moments from touchdown at San Francisco International Airport, panned against the bay with the runway seawall blurred behind"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "PH-BKA"]
+        - ["Type", "Boeing 787-10"]
+        - ["MSN", "42485"]
+        - ["Line no.", "862"]
+        - ["Engines", "GE GEnx-1B"]
+        - ["First flight", "2019-06-15"]
+        - ["Delivered", "2019-06"]
+        - ["Name", "Oranjebloesem (Orange Blossom); KLM names its 787-10s after flowers"]
+        - ["Livery", "KLM centenary &ldquo;100&rdquo; logo, carried since delivery in 2019 ahead of the airline&rsquo;s 100th birthday on 2019-10-07; &ldquo;The Flying Dutchman&rdquo; titles below the registration"]
+        - ["Note", "KLM&rsquo;s first 787-10"]
+        - ["Status", "Still flying with KLM (seen 2026-12)"]
+      history:
+        - ["2019-06-30", "Arrived at Schiphol as KLM&rsquo;s first 787-10, welcomed with a water salute"]
+        - ["2023-12-06", "Returned to Amsterdam on KL741 with an engine problem after dumping fuel"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "400 mm"]
+        - ["Aperture", "f/18"]
+        - ["Shutter", "1/80"]
+        - ["ISO", "50"]
+
+- img: "sfo/DSC03226"
+  shot: "2026-12-10 11:46:19"
+  date: "2026-12-10"
+  title: "🇳🇱 KLM"
+  aircraft: "Boeing 787-10"
+  regs: ["PH-BKA"]
+  liveries: ["KLM 100 logo"]
+  alt: "KLM Boeing 787-10 PH-BKA touching down at San Francisco International Airport, tire smoke at the main gear, panned so the bay and seawall streak behind"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "PH-BKA"]
+        - ["Type", "Boeing 787-10"]
+        - ["MSN", "42485"]
+        - ["Line no.", "862"]
+        - ["Engines", "GE GEnx-1B"]
+        - ["First flight", "2019-06-15"]
+        - ["Delivered", "2019-06"]
+        - ["Name", "Oranjebloesem (Orange Blossom); KLM names its 787-10s after flowers"]
+        - ["Livery", "KLM centenary &ldquo;100&rdquo; logo, carried since delivery in 2019 ahead of the airline&rsquo;s 100th birthday on 2019-10-07; &ldquo;The Flying Dutchman&rdquo; titles below the registration"]
+        - ["Note", "KLM&rsquo;s first 787-10"]
+        - ["Status", "Still flying with KLM (seen 2026-12)"]
+      history:
+        - ["2019-06-30", "Arrived at Schiphol as KLM&rsquo;s first 787-10, welcomed with a water salute"]
+        - ["2023-12-06", "Returned to Amsterdam on KL741 with an engine problem after dumping fuel"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "400 mm"]
+        - ["Aperture", "f/18"]
+        - ["Shutter", "1/80"]
+        - ["ISO", "50"]
+
+- img: "sfo/DSC02757"
+  shot: "2026-12-10 10:07:06"
+  date: "2026-12-10"
+  title: "🇸🇬 Singapore Airlines"
+  aircraft: "Airbus A350-900"
+  regs: ["9V-SJF"]
+  alt: "Singapore Airlines Airbus A350-900 9V-SJF rolling along the runway at San Francisco International Airport beside the bay, panned so the far shore blurs"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "9V-SJF"]
+        - ["Type", "Airbus A350-900"]
+        - ["Variant", "A350-941"]
+        - ["MSN", "599"]
+        - ["Engines", "Rolls-Royce Trent XWB-84"]
+        - ["Delivered", "2023-03"]
+        - ["Note", "Reportedly one of Singapore Airlines&rsquo; 13 Long Haul Plus A350s, the version it flies to the US West Coast"]
+        - ["Status", "Still flying with Singapore Airlines (seen 2026-12)"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "400 mm"]
+        - ["Aperture", "f/16"]
+        - ["Shutter", "1/100"]
+        - ["ISO", "64"]
+
+- img: "sfo/DSC02782"
+  shot: "2026-12-10 10:09:52"
+  date: "2026-12-10"
+  title: "🇺🇸 Frontier Airlines"
+  aircraft: "Airbus A321neo"
+  regs: ["N660FR"]
+  alt: "Frontier Airlines Airbus A321neo N660FR with a wood stork on its tail, panned on the runway at San Francisco International Airport so the terminal buildings streak behind"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "N660FR"]
+        - ["Type", "Airbus A321neo"]
+        - ["Variant", "A321-271NX"]
+        - ["MSN", "12224"]
+        - ["Engines", "Pratt &amp; Whitney PW1133GA-JM"]
+        - ["First flight", "2025-01-24"]
+        - ["Delivered", "2025-02-05"]
+        - ["Name", "Flint the Wood Stork, the only stork native to North America, after its bald-head nickname &ldquo;flinthead&rdquo;"]
+        - ["Note", "Built at Airbus&rsquo; Mobile, Alabama plant; registered to Bank of Utah as trustee for its lessor"]
+        - ["Status", "Still flying with Frontier Airlines (seen 2026-12)"]
+      history:
+        - ["2025-02-05", "Delivered new to Frontier, ferried from Mobile to Tampa"]
+        - ["2025-02-22", "Frontier introduced Flint the Wood Stork as its newest tail"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "382 mm"]
+        - ["Aperture", "f/16"]
+        - ["Shutter", "1/80"]
+        - ["ISO", "50"]
+
+- img: "sfo/DSC03100"
+  shot: "2026-12-10 11:18:09"
+  date: "2026-12-10"
+  title: "🇯🇵 ANA"
+  aircraft: "Boeing 777-300ER"
+  regs: ["JA790A"]
+  alt: "ANA Boeing 777-300ER JA790A with Inspiration of JAPAN titles on the runway at San Francisco International Airport, panned against the bay"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "JA790A"]
+        - ["Type", "Boeing 777-300ER"]
+        - ["Variant", "777-381ER"]
+        - ["MSN", "60136"]
+        - ["Line no.", "1283"]
+        - ["Engines", "GE GE90-115B"]
+        - ["Delivered", "2015-03-27"]
+        - ["Note", "One of ANA&rsquo;s last three 777-300ERs still in the older cabin, without THE Room business class or THE Suite first class"]
+        - ["Status", "Still flying with ANA (seen 2026-12)"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "327 mm"]
+        - ["Aperture", "f/20"]
+        - ["Shutter", "1/60"]
+        - ["ISO", "50"]
+
+- img: "sfo/DSC03164"
+  shot: "2026-12-10 11:26:42"
+  date: "2026-12-10"
+  title: "🇺🇸 United Airlines"
+  aircraft: "Boeing 777-200ER"
+  regs: ["N794UA"]
+  liveries: ["Star Alliance livery"]
+  alt: "United Airlines Boeing 777-200ER N794UA in the Star Alliance livery about to touch down at San Francisco International Airport, panned against the bay"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "N794UA"]
+        - ["Type", "Boeing 777-200ER"]
+        - ["Variant", "777-222ER"]
+        - ["MSN", "26953"]
+        - ["Line no.", "105"]
+        - ["Engines", "Pratt &amp; Whitney PW4090"]
+        - ["Delivered", "1997-11-18"]
+        - ["Livery", "Star Alliance, worn since about 2012"]
+        - ["Note", "One of United&rsquo;s original 1990s 777s, and one of about five of its 777-200ERs in Star Alliance colors"]
+        - ["Status", "Still flying with United Airlines (seen 2026-12)"]
+      history:
+        - ["1997-11-18", "Delivered new to United Air Lines"]
+        - ["2024-06-09", "Diverted to Gander with a hydraulic leak on UA915 Washington to Paris"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "400 mm"]
+        - ["Aperture", "f/18"]
+        - ["Shutter", "1/80"]
+        - ["ISO", "50"]
+
+- img: "sfo/DSC03286"
+  shot: "2026-12-10 11:53:18"
+  date: "2026-12-10"
+  title: "🇰🇷 Korean Air"
+  aircraft: "Boeing 787-10"
+  regs: ["HL8732"]
+  alt: "Korean Air Boeing 787-10 HL8732 in the airline&rsquo;s new light blue livery with large KOREAN titles, on the runway at San Francisco International Airport beside the bay"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "HL8732"]
+        - ["Type", "Boeing 787-10"]
+        - ["MSN", "66883"]
+        - ["Line no.", "1254"]
+        - ["Engines", "GE GEnx-1B"]
+        - ["Delivered", "2025-10-15"]
+        - ["Livery", "Korean Air&rsquo;s 2025 livery, metallic light blue with bold KOREAN titles and a simplified taeguk, worn from delivery"]
+        - ["Status", "Still flying with Korean Air (seen 2026-12)"]
+      history:
+        - ["2025-10-15", "Delivered new to Korean Air"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "400 mm"]
+        - ["Aperture", "f/18"]
+        - ["Shutter", "1/100"]
+        - ["ISO", "64"]
