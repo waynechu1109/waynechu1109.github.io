@@ -1371,3 +1371,33 @@
         - ["Aperture", "f/18"]
         - ["Shutter", "1/100"]
         - ["ISO", "64"]
+
+- img: "sfo/DSC03187"
+  shot: "2026-12-10 11:34:45"
+  date: "2026-12-10"
+  title: "🇳🇿 Air New Zealand"
+  aircraft: "Boeing 787-9"
+  regs: ["ZK-NZF"]
+  alt: "Air New Zealand Boeing 787-9 ZK-NZF, white forward and black aft with the silver fern, just above the runway at San Francisco International Airport with the bay in front, panned so the seawall blurs"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "ZK-NZF"]
+        - ["Type", "Boeing 787-9"]
+        - ["MSN", "34335"]
+        - ["Line no.", "213"]
+        - ["Engines", "Rolls-Royce Trent 1000"]
+        - ["Delivered", "2014-09-27"]
+        - ["Note", "Air New Zealand&rsquo;s second 787-9, after the all-black ZK-NZE; for a few weeks in 2014 the two were its only 787s"]
+        - ["Status", "Still flying with Air New Zealand (seen 2026-12)"]
+      history:
+        - ["2014-09-27", "Delivered new to Air New Zealand"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "400 mm"]
+        - ["Aperture", "f/16"]
+        - ["Shutter", "1/100"]
+        - ["ISO", "50"]
+
