@@ -595,8 +595,12 @@ header_subtitle: "Selected aircraft photography organized by airport."
             stack.classList.add('is-lead-stack');
             cards.forEach(function (c) { if (c.querySelector('.lead-facts')) c.classList.add('is-lead'); });
           }
-          // flip in the order they were taken
-          cards.sort(function (a, b) { return a.dataset.shot < b.dataset.shot ? -1 : 1; });
+          // flip in the order they were taken, unless a card sets stack: n to claim a position
+          cards.sort(function (a, b) {
+            var pa = Number(a.dataset.stack) || Infinity, pb = Number(b.dataset.stack) || Infinity;
+            if (pa !== pb) return pa - pb;
+            return a.dataset.shot < b.dataset.shot ? -1 : 1;
+          });
           stack.dataset.shot = cards[0].dataset.shot;
           var tabs = document.createElement('div');
           tabs.className = 'stack-tabs';
