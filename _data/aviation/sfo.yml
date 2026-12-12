@@ -903,6 +903,7 @@
   title: "🇺🇸 United Airlines"
   aircraft: "Boeing 777-200ER"
   regs: ["N78001"]
+  story: "One of Continental&rsquo;s first two 777s in 1998, carried into United by the 2010 merger and still flying 28 years on"
   alt: "United Airlines Boeing 777-200ER N78001 seen from behind on approach to San Francisco International Airport, with a United Boeing 737 climbing away below it"
   details:
     - group: "Aircraft"
@@ -967,6 +968,7 @@
   title: "🇳🇿 Air New Zealand"
   aircraft: "Boeing 787-9"
   regs: ["ZK-NZE"]
+  story: "The world&rsquo;s first delivered 787-9, flown in all black since 2014; reportedly grounded for almost a year after a catering truck hit it in 2019, and refitted with a new cabin in 2025"
   liveries: ["All-black livery"]
   alt: "Air New Zealand Boeing 787-9 ZK-NZE in the all-black livery with a silver fern on the rear fuselage, on approach to San Francisco International Airport"
   details:
@@ -1065,6 +1067,7 @@
   title: "🇰🇷 Air Premia"
   aircraft: "Boeing 787-9"
   regs: ["HL8389"]
+  story: "Built in 2021, then parked in the California desert for two years while Boeing&rsquo;s 787 deliveries were halted, before reaching Air Premia in 2023"
   alt: "Air Premia Boeing 787-9 HL8389 in white with a navy tail and three red dots, on approach to San Francisco International Airport"
   details:
     - group: "Aircraft"

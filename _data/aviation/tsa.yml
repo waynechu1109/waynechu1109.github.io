@@ -278,7 +278,7 @@
         - ["Delivered", "1993-04-06"]
         - ["History", "Previously N836AU with USAir"]
         - ["Livery", "清華大學高中學術列車, promoting National Tsing Hua University&rsquo;s talks for high schools across Taiwan; NTHU called it Taiwan&rsquo;s first university-themed aircraft livery"]
-        - ["Status", "Stored at Taipei Songshan since Far Eastern Air Transport stopped flying on 2019-12-12; no later fate found"]
+        - ["Status", "Stored at Taipei Songshan since Far Eastern Air Transport stopped flying on 2019-12-12; reportedly still there in 2023-01, and no later fate found by 2026-12"]
       history:
         - ["1993-04-06", "Delivered new to USAir as N836AU"]
         - ["1995-06-09", "Joined Far Eastern Air Transport as B-28021"]
@@ -286,6 +286,8 @@
         - ["2007-08-22", "Right main gear left the runway at Magong as flight EF185"]
         - ["2014-04-12", "Unveiled in the NTHU Academic Train livery at FAT&rsquo;s Taichung to Magong launch"]
         - ["2019-12-12", "Flew Kinmen to Taipei on Far Eastern&rsquo;s last night of service"]
+      watch:
+        - ["2027-06", "Far Eastern Air Transport&rsquo;s remaining jets were being auctioned in 2025&ndash;2026 (B-28017, B-28007 and B-28011 sold); check whether B-28021 has been sold, moved or broken up"]
     - group: "Photo"
       rows:
         - ["Camera", "Sony NEX-5R"]
