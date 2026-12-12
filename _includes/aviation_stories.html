@@ -1,5 +1,6 @@
 {%- comment %} Every card with a story: line, in page order. The year span runs from the first milestone row
-(first flight, delivery or build) or, failing that, the first history entry, to the last history entry or the year
+(first flight, delivery or build) or the first history entry, whichever is earlier, since a jet can fly years
+before it is delivered, to the last history entry or the year
 of the photo, whichever is later, so a jet that is still flying doesn't read as if its story ended {% endcomment -%}
 {%- assign keys = "tpe,tsa,hsz,sfo,sjc,sf_fleet_week,overhead,chena,hnd,nrt,oko,rjtj,can" | split: "," -%}
       <section id="airframe-stories" class="story-section" aria-labelledby="airframe-stories-heading">
@@ -24,7 +25,7 @@ of the photo, whichever is later, so a jet that is still flying doesn't read as 
           {%- endif %}{% endfor -%}
           {%- for h in g.history %}{% assign y = h[0] | remove: "early " | remove: "late " | slice: 0, 4 %}{% if forloop.first %}{% assign from = y %}{% endif %}{% assign to = y %}{% endfor -%}
           {%- endif %}{% endfor -%}
-          {%- if milestone != "" %}{% assign from = milestone %}{% endif -%}
+          {%- if milestone != "" %}{% if from == "" or milestone < from %}{% assign from = milestone %}{% endif %}{% endif -%}
           {%- assign shot = p.shot | slice: 0, 4 %}{% if to == "" or shot > to %}{% assign to = shot %}{% endif -%}
           {%- assign id = "p-" | append: p.img | replace: "/", "-" %}
           <a class="story-card" href="#{{ id }}" data-opens="{{ id }}">

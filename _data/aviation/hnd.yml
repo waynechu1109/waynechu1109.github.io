@@ -114,6 +114,7 @@
   title: "🇩🇪 Lufthansa"
   aircraft: "Boeing 747-8"
   regs: ["D-ABYP"]
+  story: "The 1,500th Boeing 747 ever built, handed to Lufthansa at Everett in 2014 with a commemorative 1500 logo"
   liveries: ["1500th 747"]
   alt: "Lufthansa Boeing 747-8 D-ABYP, the 1,500th Boeing 747 built, taking off from Tokyo Haneda Airport past container cranes"
   details:
@@ -378,6 +379,7 @@
   title: "🇮🇹 ITA Airways"
   aircraft: "Airbus A350-900"
   regs: ["EI-IFE"]
+  story: "Built in 2019 for Hainan Airlines, which never took it; reportedly parked in Europe for three years before joining ITA Airways in 2022"
   alt: "ITA Airways Airbus A350-900 lifting off at Tokyo Haneda Airport"
   details:
     - group: "Aircraft"
@@ -767,6 +769,7 @@
   title: "🇯🇵 ANA"
   aircraft: "Boeing 737-500"
   regs: ["JA301K"]
+  story: "Flew ANA&rsquo;s 737-500 &ldquo;Super Dolphin&rdquo; routes for over 20 years, then stayed at Haneda as a maintenance training airframe after its last flight in 2018"
   liveries: ["ANA Technical Training"]
   alt: "ANA Technical Training Boeing 737-500 JA301K, a retired Super Dolphin kept as a maintenance trainer, in the ANA hangar at Tokyo Haneda Airport"
   details:
@@ -777,12 +780,12 @@
         - ["Variant", "737-54K"]
         - ["MSN", "27435"]
         - ["Engines", "CFM International CFM56-3"]
-        - ["Delivered", "1997-05-20"]
+        - ["Built", "1997-04-21"]
         - ["Livery", "ANA Technical Training titles"]
         - ["History", "Retired from ANA&rsquo;s &ldquo;Super Dolphin&rdquo; 737-500 fleet in 2018 and kept at Haneda as a maintenance training airframe"]
         - ["Status", "Retired from passenger service in 2018; kept at Haneda as an ANA maintenance training airframe (seen 2025-03)"]
       history:
-        - ["2018-02-01", "Last revenue flight with ANA&rsquo;s 737-500 fleet"]
+        - ["2018-02-01", "Last revenue flight, NH1231 Komatsu to Fukuoka, then ferried to Haneda"]
         - ["2018-07", "Began use as a maintenance training airframe at Haneda"]
     - group: "Photo"
       rows:
@@ -837,12 +840,12 @@
         - ["Variant", "737-54K"]
         - ["MSN", "27435"]
         - ["Engines", "CFM International CFM56-3"]
-        - ["Delivered", "1997-05-20"]
+        - ["Built", "1997-04-21"]
         - ["Livery", "ANA Technical Training titles"]
         - ["History", "Retired from ANA&rsquo;s &ldquo;Super Dolphin&rdquo; 737-500 fleet in 2018 and kept at Haneda as a maintenance training airframe"]
         - ["Status", "Retired from passenger service in 2018; kept at Haneda as an ANA maintenance training airframe (seen 2025-03)"]
       history:
-        - ["2018-02-01", "Last revenue flight with ANA&rsquo;s 737-500 fleet"]
+        - ["2018-02-01", "Last revenue flight, NH1231 Komatsu to Fukuoka, then ferried to Haneda"]
         - ["2018-07", "Began use as a maintenance training airframe at Haneda"]
     - group: "Photo"
       rows:

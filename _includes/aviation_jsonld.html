@@ -11,7 +11,7 @@
   "name": "Aviation Gallery",
   "description": {{ page.description | jsonify }},
   "url": {{ page_url | jsonify }},
-  "author": { "@type": "Person", "name": "Wei-Teng (Wayne) Chu", "url": {{ base | jsonify }} },
+  "author": { "@type": "Person", "@id": "https://waynechu1109.github.io/#person", "name": "Wei-Teng (Wayne) Chu", "url": {{ base | jsonify }}, "sameAs": ["https://www.instagram.com/waynechu_aviation/"] },
   "associatedMedia": [
   {%- assign first = true -%}
   {%- for set in site.data.aviation -%}
