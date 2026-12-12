@@ -999,6 +999,99 @@ header_subtitle: "Selected aircraft photography organized by airport."
           if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) turn(state, state.page + (dx < 0 ? 1 : -1), true);
         });
       });
+      // A row of shooting days above each airport that pages: a chip turns to the page holding that day's photos
+      // and briefly marks them. It jumps rather than filters, so the reader can keep paging on either side of it.
+      // Chips follow the newest-first page as built and light up for whatever days the current page shows
+      var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+      var dayOf = function (card) { var tm = card.querySelector('.photo-date time'); return tm ? tm.getAttribute('datetime') : ''; };
+      var daysOf = function (cell) {
+        var cards = cell.classList.contains('photo-stack') ? cell.querySelectorAll(':scope > .photo-card') : [cell];
+        return Array.prototype.map.call(cards, dayOf);
+      };
+      pagers.forEach(function (state) {
+        var counts = {};
+        state.grid.querySelectorAll('.photo-card').forEach(function (c) { var d = dayOf(c); if (d) counts[d] = (counts[d] || 0) + 1; });
+        var days = Object.keys(counts).sort().reverse();
+        if (days.length < 2) return;
+        var bar = document.createElement('nav');
+        bar.className = 'date-jump';
+        bar.setAttribute('aria-label', state.section.querySelector('.airport-name').textContent.trim() + ' shooting days');
+        var html = '', year = '';
+        days.forEach(function (d) {
+          var y = d.slice(0, 4), m = MONTHS[+d.slice(5, 7) - 1], dd = d.length >= 10 ? +d.slice(8, 10) : 0;
+          if (y !== year) { html += '<span class="date-jump-year" data-year="' + y + '">' + y + '</span>'; year = y; }
+          html += '<button type="button" class="date-jump-day" data-day="' + d + '" data-year="' + y + '" aria-label="Photos from '
+            + (dd ? m + ' ' + dd + ', ' : m + ' ') + y + '">' + m + (dd ? ' ' + dd : '') + '<span class="date-jump-n" aria-hidden="true">' + counts[d] + '</span></button>';
+        });
+        bar.innerHTML = html;
+        state.grid.insertAdjacentElement('beforebegin', bar);
+        state.days = bar;
+        bar.addEventListener('click', function (e) {
+          var b = e.target.closest('.date-jump-day');
+          if (!b) return;
+          var day = b.dataset.day;
+          var match = function (c) { return !c.hidden && dayOf(c) === day; };
+          // a day can straddle two pages; go to the one holding most of it, the earlier one on a tie
+          var best = -1, most = 0;
+          state.pages.forEach(function (pg, k) {
+            var n = pg.filter(function (c) { return daysOf(c).indexOf(day) !== -1; }).length;
+            if (n > most) { most = n; best = k; }
+          });
+          if (best < 0) return;
+          var cell = state.pages[best].filter(function (c) { return daysOf(c).indexOf(day) !== -1; })[0];
+          var card = Array.prototype.filter.call(cell.classList.contains('photo-stack') ? cell.querySelectorAll(':scope > .photo-card') : [cell], match)[0];
+          if (card && cell.showCard) cell.showCard(card);
+          turn(state, best, true);
+          state.pages[best].forEach(function (c) {
+            (c.classList.contains('photo-stack') ? Array.prototype.slice.call(c.querySelectorAll(':scope > .photo-card')) : [c]).forEach(function (x) {
+              if (!match(x)) return;
+              x.classList.remove('is-flash');
+              void x.offsetWidth;
+              x.classList.add('is-flash');
+            });
+          });
+        });
+        // a row wider than the section fades at whichever edge still has chips past it
+        var edges = function () {
+          var more = bar.scrollWidth > bar.clientWidth + 1;
+          bar.classList.toggle('more-right', more && bar.scrollLeft + bar.clientWidth < bar.scrollWidth - 1);
+          bar.classList.toggle('more-left', more && bar.scrollLeft > 1);
+        };
+        bar.addEventListener('scroll', edges, { passive: true });
+        window.addEventListener('resize', edges);
+        state.edges = edges;
+        state.grid.addEventListener('animationend', function (e) { if (e.animationName === 'day-flash') e.target.classList.remove('is-flash'); });
+      });
+      // a filter can empty a day; its chip goes, and so does the row when fewer than two days or one page are left
+      function updateDays(state) {
+        if (!state.days) return;
+        var live = {};
+        state.pages.forEach(function (pg) { pg.forEach(function (c) { daysOf(c).forEach(function (d) { live[d] = true; }); }); });
+        var years = {}, n = 0;
+        state.days.querySelectorAll('.date-jump-day').forEach(function (b) {
+          b.hidden = !live[b.dataset.day];
+          if (!b.hidden) { years[b.dataset.year] = true; n++; }
+        });
+        state.days.querySelectorAll('.date-jump-year').forEach(function (s) { s.hidden = !years[s.dataset.year]; });
+        state.days.hidden = n < 2 || state.pages.length < 2;
+      }
+      function markDays(state) {
+        if (!state.days || state.days.hidden) return;
+        var here = {};
+        (state.pages[state.page] || []).forEach(function (c) { daysOf(c).forEach(function (d) { here[d] = true; }); });
+        var first = null;
+        state.days.querySelectorAll('.date-jump-day').forEach(function (b) {
+          var on = !!here[b.dataset.day];
+          b.classList.toggle('is-here', on);
+          if (on && !first) first = b;
+        });
+        // keep the lit chips in view inside the row without scrolling the page itself
+        if (first) {
+          var row = state.days, left = first.offsetLeft - row.offsetLeft;
+          if (left < row.scrollLeft || left + first.offsetWidth > row.scrollLeft + row.clientWidth) row.scrollLeft = Math.max(0, left - 24);
+        }
+        state.edges();
+      }
       function paginate(state) {
         var shown = cellsOf(state.grid).filter(function (c) { return !c.hidden; });
         var first = shown[0] && (shown[0].classList.contains('is-lead') || shown[0].classList.contains('is-lead-stack')) ? PER_PAGE + 1 : PER_PAGE;
@@ -1006,6 +1099,7 @@ header_subtitle: "Selected aircraft photography organized by airport."
         for (var i = first; i < shown.length; i += PER_PAGE) state.pages.push(shown.slice(i, i + PER_PAGE));
         state.total = shown.length;
         state.page = 0;
+        updateDays(state);
         render(state);
       }
       // with many pages only the ends and the neighbors of the current page get a number
@@ -1024,6 +1118,7 @@ header_subtitle: "Selected aircraft photography organized by airport."
         });
         var n = state.pages.length;
         state.nav.hidden = n < 2;
+        markDays(state);
         if (n < 2) return;
         state.nav.querySelector('.pager-prev').disabled = state.page === 0;
         state.nav.querySelector('.pager-next').disabled = state.page === n - 1;
