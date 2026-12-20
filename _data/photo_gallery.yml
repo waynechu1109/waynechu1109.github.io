@@ -13,12 +13,17 @@ regions:
 # Map pins; each photo's "place" must match one of these ids.
 places:
   - { id: "laniakea-beach", label: "Laniakea Beach", name: "Laniakea Beach, Oahu", region: "hi", lat: 21.6187, lng: -158.0853 }
+  - { id: "diamond-head", label: "Diamond Head", name: "Diamond Head, Honolulu", region: "hi", lat: 21.2614, lng: -157.8056 }
   - { id: "ka-lae", label: "Ka Lae", name: "Ka Lae (South Point), Hawaii Island", region: "hi", lat: 18.9110, lng: -155.6810 }
+  - { id: "mauna-kea", label: "Mauna Kea", name: "Mauna Kea, Hawaii Island", region: "hi", lat: 19.7610, lng: -155.4560 }
+  - { id: "kilauea", label: "Kīlauea", name: "Kīlauea, Hawaiʻi Volcanoes National Park", region: "hi", lat: 19.4069, lng: -155.2834 }
+  - { id: "magic-island", label: "Magic Island", name: "Magic Island, Honolulu", region: "hi", lat: 21.2858, lng: -157.8484 }
   - { id: "matanuska-glacier", label: "Matanuska Glacier", name: "Matanuska Glacier, AK", region: "ak", lat: 61.7906, lng: -147.7650 }
   - { id: "fairbanks", label: "Fairbanks", name: "Fairbanks, AK", region: "ak", lat: 64.8378, lng: -147.7164 }
   - { id: "stanford", label: "Stanford", name: "Stanford, CA", region: "ca", lat: 37.4275, lng: -122.1697 }
   - { id: "santa-monica", label: "Santa Monica", name: "Santa Monica, CA", region: "ca", lat: 34.0094, lng: -118.4973 }
   - { id: "petco-park", label: "Petco Park", name: "Petco Park, San Diego", region: "ca", lat: 32.7073, lng: -117.1566 }
+  - { id: "sf-bay", label: "Bay Area", name: "San Francisco Bay Area, from the air", region: "ca", lat: 37.55, lng: -122.15 }
   - { id: "san-francisco", label: "San Francisco", name: "San Francisco, CA", region: "ca", lat: 37.7749, lng: -122.4194 }
   - { id: "oracle-park", label: "Oracle Park", name: "Oracle Park, San Francisco", region: "ca", lat: 37.7786, lng: -122.3893 }
   - { id: "yosemite", label: "Yosemite", name: "Yosemite, CA", region: "ca", lat: 37.7456, lng: -119.5936 }
@@ -29,6 +34,20 @@ places:
   - { id: "himeji", label: "Himeji", name: "Himeji, Japan", region: "jp", lat: 34.8394, lng: 134.6939 }
 
 photos:
+  - img: "sf_bay/DSC04453"
+    place: "sf-bay"
+    title: "🇺🇸 Bay Area at dawn, from the air"
+    date: "2026-12-19"
+    widths: [426, 853, 1707]
+    alt: "View from a plane window before sunrise: the wing and winglet lit red by the navigation light, over the street lights of the Bay Area with an orange glow along the hills on the horizon"
+    exif:
+      - ["Camera", "Sony α6700"]
+      - ["Lens", "FE 20mm F1.8 G"]
+      - ["Focal", "20 mm"]
+      - ["Aperture", "f/1.8"]
+      - ["Shutter", "1/60"]
+      - ["ISO", "4000"]
+
   - img: "laniakea_beach/DSC04358"
     place: "laniakea-beach"
     title: "🇺🇸 Laniakea Beach, Oahu"
@@ -41,6 +60,19 @@ photos:
       - ["Focal", "20 mm"]
       - ["Aperture", "f/18"]
       - ["Shutter", "1/25"]
+      - ["ISO", "100"]
+
+  - img: "diamond_head/DSC04147"
+    place: "diamond-head"
+    title: "🇺🇸 Diamond Head, Honolulu"
+    date: "2026-12-17"
+    alt: "Waikiki and Honolulu seen from the summit of Diamond Head, turquoise water curving along the hotel towers and the green of Kapiolani Park below, with an old bunker on the crater rim and clouds over the Koolau Range"
+    exif:
+      - ["Camera", "Sony α6700"]
+      - ["Lens", "FE 20mm F1.8 G"]
+      - ["Focal", "20 mm"]
+      - ["Aperture", "f/4"]
+      - ["Shutter", "1/3200"]
       - ["ISO", "100"]
 
   - img: "southernmost_point_usa/DSC03862"
@@ -69,6 +101,47 @@ photos:
       - ["Focal", "20 mm"]
       - ["Aperture", "f/6.3"]
       - ["Shutter", "1/800"]
+      - ["ISO", "100"]
+
+  - img: "mauna_kea/DSC03609"
+    place: "mauna-kea"
+    title: "🇺🇸 Mauna Kea, Hawaii Island"
+    date: "2026-12-15"
+    alt: "The sun setting into a starburst over a sea of clouds from the slopes of Mauna Kea, a dark ridge to the left and grass and bare trees silhouetted on the right"
+    exif:
+      - ["Camera", "Sony α6700"]
+      - ["Lens", "FE 20mm F1.8 G"]
+      - ["Focal", "20 mm"]
+      - ["Aperture", "f/10"]
+      - ["Shutter", "1/80"]
+      - ["ISO", "100"]
+
+  - img: "kilauea/DSC03576"
+    place: "kilauea"
+    title: "🇺🇸 Kīlauea, Hawaii Island"
+    date: "2026-12-15"
+    widths: [426, 853, 1706]
+    alt: "A white plume of volcanic gas rising from a vent in Kīlauea&rsquo;s summit crater, drifting across the dark caldera floor under a deep blue sky"
+    exif:
+      - ["Camera", "Sony α6700"]
+      - ["Lens", "FE 20mm F1.8 G"]
+      - ["Focal", "20 mm"]
+      - ["Aperture", "f/5"]
+      - ["Shutter", "1/2000"]
+      - ["ISO", "100"]
+
+  - img: "magic_island/DSC03383"
+    place: "magic-island"
+    title: "🇺🇸 Magic Island, Honolulu"
+    date: "2026-12-13"
+    widths: [426, 853, 1706]
+    alt: "Sunset under heavy orange-lit storm clouds and falling rain at Magic Island, with two sailboats on the horizon and people silhouetted along the beach"
+    exif:
+      - ["Camera", "Sony α6700"]
+      - ["Lens", "FE 20mm F1.8 G"]
+      - ["Focal", "20 mm"]
+      - ["Aperture", "f/4"]
+      - ["Shutter", "1/320"]
       - ["ISO", "100"]
 
   - img: "matanuska_glacier/DSC01406"
