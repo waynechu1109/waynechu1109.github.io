@@ -4,6 +4,7 @@
 default_widths: [640, 1280, 2560]
 
 regions:
+  - { key: "hi", label: "🇺🇸 Hawaii" }
   - { key: "ak", label: "🇺🇸 Alaska" }
   - { key: "ca", label: "🇺🇸 California" }
   - { key: "ny", label: "🇺🇸 New York" }
@@ -11,6 +12,8 @@ regions:
 
 # Map pins; each photo's "place" must match one of these ids.
 places:
+  - { id: "laniakea-beach", label: "Laniakea Beach", name: "Laniakea Beach, Oahu", region: "hi", lat: 21.6187, lng: -158.0853 }
+  - { id: "ka-lae", label: "Ka Lae", name: "Ka Lae (South Point), Hawaii Island", region: "hi", lat: 18.9110, lng: -155.6810 }
   - { id: "matanuska-glacier", label: "Matanuska Glacier", name: "Matanuska Glacier, AK", region: "ak", lat: 61.7906, lng: -147.7650 }
   - { id: "fairbanks", label: "Fairbanks", name: "Fairbanks, AK", region: "ak", lat: 64.8378, lng: -147.7164 }
   - { id: "stanford", label: "Stanford", name: "Stanford, CA", region: "ca", lat: 37.4275, lng: -122.1697 }
@@ -26,6 +29,48 @@ places:
   - { id: "himeji", label: "Himeji", name: "Himeji, Japan", region: "jp", lat: 34.8394, lng: 134.6939 }
 
 photos:
+  - img: "laniakea_beach/DSC04358"
+    place: "laniakea-beach"
+    title: "🇺🇸 Laniakea Beach, Oahu"
+    date: "2026-12-17"
+    widths: [426, 853, 1706]
+    alt: "Sun bursting through dark clouds over the North Shore at Laniakea Beach, its light running across tide pools and bright green algae-covered rocks toward the surf"
+    exif:
+      - ["Camera", "Sony α6700"]
+      - ["Lens", "FE 20mm F1.8 G"]
+      - ["Focal", "20 mm"]
+      - ["Aperture", "f/18"]
+      - ["Shutter", "1/25"]
+      - ["ISO", "100"]
+
+  - img: "southernmost_point_usa/DSC03862"
+    place: "ka-lae"
+    title: "🇺🇸 South Point Road, Hawaii Island"
+    date: "2026-12-16"
+    widths: [426, 853, 1706]
+    alt: "A narrow paved road running straight through dry grassland toward Ka Lae, with a dark cliff and a row of wind turbines on the horizon under a deep blue sky"
+    exif:
+      - ["Camera", "Sony α6700"]
+      - ["Lens", "FE 20mm F1.8 G"]
+      - ["Focal", "20 mm"]
+      - ["Aperture", "f/6.3"]
+      - ["Shutter", "1/1250"]
+      - ["ISO", "100"]
+
+  - img: "southernmost_point_usa/DSC03852"
+    place: "ka-lae"
+    title: "🇺🇸 Ka Lae, Hawaii Island"
+    date: "2026-12-16"
+    widths: [426, 853, 1706]
+    alt: "Black lava cliffs dropping into deep blue water at Ka Lae, the southernmost point of the 50 states, with a fishing platform and hoist on the edge and a person fishing in a red cap"
+    exif:
+      - ["Camera", "Sony α6700"]
+      - ["Lens", "FE 20mm F1.8 G"]
+      - ["Focal", "20 mm"]
+      - ["Aperture", "f/6.3"]
+      - ["Shutter", "1/800"]
+      - ["ISO", "100"]
+
   - img: "matanuska_glacier/DSC01406"
     place: "matanuska-glacier"
     title: "🇺🇸 Matanuska Valley, AK"

@@ -1,0 +1,68 @@
+- img: "koa/DSC03947"
+  shot: "2026-12-16 16:04:37"
+  date: "2026-12-16"
+  title: "🇺🇸 Delta Air Lines"
+  aircraft: "Boeing 767-300ER"
+  regs: ["N171DZ"]
+  alt: "Delta Air Lines Boeing 767-300ER N171DZ parked on the ramp at Kona International Airport in low afternoon sun, boarding stairs at its doors and the ocean beyond the lava fields"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "N171DZ"]
+        - ["Type", "Boeing 767-300ER"]
+        - ["Variant", "767-332(ER)"]
+        - ["MSN", "29690"]
+        - ["Line no.", "717"]
+        - ["Engines", "GE CF6-80C2B6F"]
+        - ["First flight", "1998-09-01"]
+        - ["Delivered", "1998-09-11"]
+        - ["Fleet no.", "1701, on the nose gear door"]
+        - ["Note", "Wore Delta&rsquo;s Habitat for Humanity livery from 2006; Delta plans to retire its 767-300ERs by 2030, with no date given for this one"]
+        - ["Status", "Still flying with Delta Air Lines (seen 2026-12)"]
+      history:
+        - ["1998-09-11", "Delivered new to Delta Air Lines"]
+        - ["2006-12", "Began flying in Delta&rsquo;s Habitat for Humanity livery"]
+        - ["2011-05", "Fitted with blended winglets"]
+        - ["2014-11", "Reportedly repainted out of the Habitat for Humanity livery"]
+        - ["2023-01-03", "Reportedly returned to Orlando after a left engine failure on takeoff as DL2553"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 20mm F1.8 G"]
+        - ["Focal", "20 mm"]
+        - ["Aperture", "f/4"]
+        - ["Shutter", "1/2000"]
+        - ["ISO", "100"]
+
+- img: "koa/DSC03932"
+  shot: "2026-12-16 16:03:47"
+  date: "2026-12-16"
+  title: "🇺🇸 Hawaiian Airlines"
+  aircraft: "Boeing 717-200"
+  regs: ["N477HA"]
+  alt: "Hawaiian Airlines Boeing 717 N477HA, named ʻApapane, on the ramp at Kona International Airport with passengers on the purple Hawaiian Airlines boarding stairs at its forward door in late afternoon sun"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "N477HA"]
+        - ["Type", "Boeing 717-200"]
+        - ["Variant", "717-22A"]
+        - ["MSN", "55122"]
+        - ["Line no.", "5061"]
+        - ["Engines", "Rolls-Royce BR715"]
+        - ["Delivered", "2001-04-30"]
+        - ["Name", "ʻApapane, a Hawaiian honeycreeper"]
+        - ["Note", "&ldquo;Operated by Alaska Airlines&rdquo; titles under the name; Alaska plans to replace Hawaiian&rsquo;s 717s with 737-800s from 2028"]
+        - ["Status", "Still flying with Hawaiian Airlines (seen 2026-12)"]
+      history:
+        - ["2001-04-30", "Delivered to Hawaiian Airlines"]
+        - ["2025-10-29", "Began flying under Alaska Airlines&rsquo; FAA operating certificate, as all Hawaiian jets did"]
+        - ["2026-07-21", "Alaska announced that 737-800s would replace the 717 fleet, starting in 2028"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 20mm F1.8 G"]
+        - ["Focal", "20 mm"]
+        - ["Aperture", "f/4.5"]
+        - ["Shutter", "1/1600"]
+        - ["ISO", "100"]

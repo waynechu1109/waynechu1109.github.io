@@ -56,6 +56,166 @@
         - ["Shutter", "1/500"]
         - ["ISO", "320"]
 
+- img: "sfo/DSC03979"
+  shot: "2026-07-18 17:02:09"
+  date: "2026-07-18"
+  title: "🇯🇵 ANA"
+  aircraft: "Boeing 777-300ER"
+  regs: ["JA784A"]
+  liveries: ["Eevee Jet NH"]
+  alt: "ANA Boeing 777-300ER JA784A in Eevee Jet NH Pokémon livery seen from below as it passes overhead near San Francisco International Airport, registration on the underside of the left wing and a thin vapor trail behind"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "JA784A"]
+        - ["Type", "Boeing 777-300ER"]
+        - ["Variant", "777-381(ER)"]
+        - ["MSN", "37950"]
+        - ["Line no.", "833"]
+        - ["Engines", "GE90-115B"]
+        - ["Delivered", "2010-01"]
+        - ["Livery", "Eevee Jet NH (Pokémon Air Adventures), since 2023-09-01"]
+        - ["Note", "Flies ANA&rsquo;s Haneda long-haul routes to London and the U.S."]
+        - ["Status", "Still flying with ANA in Eevee Jet livery (seen 2026-08)"]
+      history:
+        - ["2023-09-01", "Began flying in the Eevee Jet NH livery"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "400 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/640"]
+        - ["ISO", "100"]
+
+- img: "sfo/DSC04038"
+  shot: "2026-07-18 17:10:18"
+  date: "2026-07-18"
+  title: "🇯🇵 ANA"
+  aircraft: "Boeing 777-300ER"
+  regs: ["JA784A"]
+  liveries: ["Eevee Jet NH"]
+  alt: "ANA Boeing 777-300ER JA784A in Eevee Jet NH Pokémon livery on approach to San Francisco International Airport, Eevee and its evolutions along the fuselage against a clear blue sky"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "JA784A"]
+        - ["Type", "Boeing 777-300ER"]
+        - ["Variant", "777-381(ER)"]
+        - ["MSN", "37950"]
+        - ["Line no.", "833"]
+        - ["Engines", "GE90-115B"]
+        - ["Delivered", "2010-01"]
+        - ["Livery", "Eevee Jet NH (Pokémon Air Adventures), since 2023-09-01"]
+        - ["Note", "Flies ANA&rsquo;s Haneda long-haul routes to London and the U.S."]
+        - ["Status", "Still flying with ANA in Eevee Jet livery (seen 2026-08)"]
+      history:
+        - ["2023-09-01", "Began flying in the Eevee Jet NH livery"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "400 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/1000"]
+        - ["ISO", "100"]
+
+- img: "sfo/DSC04064"
+  shot: "2026-07-18 17:10:27"
+  date: "2026-07-18"
+  title: "🇯🇵 ANA"
+  aircraft: "Boeing 777-300ER"
+  regs: ["JA784A"]
+  liveries: ["Eevee Jet NH"]
+  alt: "ANA Boeing 777-300ER JA784A in Eevee Jet NH Pokémon livery on approach to San Francisco International Airport with its gear down, seen from the side against a clear blue sky"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "JA784A"]
+        - ["Type", "Boeing 777-300ER"]
+        - ["Variant", "777-381(ER)"]
+        - ["MSN", "37950"]
+        - ["Line no.", "833"]
+        - ["Engines", "GE90-115B"]
+        - ["Delivered", "2010-01"]
+        - ["Livery", "Eevee Jet NH (Pokémon Air Adventures), since 2023-09-01"]
+        - ["Note", "Flies ANA&rsquo;s Haneda long-haul routes to London and the U.S."]
+        - ["Status", "Still flying with ANA in Eevee Jet livery (seen 2026-08)"]
+      history:
+        - ["2023-09-01", "Began flying in the Eevee Jet NH livery"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "300 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/800"]
+        - ["ISO", "100"]
+
+- img: "sfo/DSC04088"
+  shot: "2026-07-18 17:10:37"
+  date: "2026-07-18"
+  title: "🇯🇵 ANA"
+  aircraft: "Boeing 777-300ER"
+  regs: ["JA784A"]
+  liveries: ["Eevee Jet NH"]
+  alt: "ANA Boeing 777-300ER JA784A in Eevee Jet NH Pokémon livery in full side view on approach to San Francisco International Airport against a clear blue sky"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "JA784A"]
+        - ["Type", "Boeing 777-300ER"]
+        - ["Variant", "777-381(ER)"]
+        - ["MSN", "37950"]
+        - ["Line no.", "833"]
+        - ["Engines", "GE90-115B"]
+        - ["Delivered", "2010-01"]
+        - ["Livery", "Eevee Jet NH (Pokémon Air Adventures), since 2023-09-01"]
+        - ["Note", "Flies ANA&rsquo;s Haneda long-haul routes to London and the U.S."]
+        - ["Status", "Still flying with ANA in Eevee Jet livery (seen 2026-08)"]
+      history:
+        - ["2023-09-01", "Began flying in the Eevee Jet NH livery"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "282 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/800"]
+        - ["ISO", "100"]
+
+- img: "sfo/DSC04127"
+  shot: "2026-07-18 17:11:03"
+  date: "2026-07-18"
+  title: "🇯🇵 ANA"
+  aircraft: "Boeing 777-300ER"
+  regs: ["JA784A"]
+  liveries: ["Eevee Jet NH"]
+  alt: "ANA Boeing 777-300ER JA784A in Eevee Jet NH Pokémon livery on short final over the bay at San Francisco International Airport, seen from behind with fog spilling over San Bruno Mountain and a pier in the foreground"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "JA784A"]
+        - ["Type", "Boeing 777-300ER"]
+        - ["Variant", "777-381(ER)"]
+        - ["MSN", "37950"]
+        - ["Line no.", "833"]
+        - ["Engines", "GE90-115B"]
+        - ["Delivered", "2010-01"]
+        - ["Livery", "Eevee Jet NH (Pokémon Air Adventures), since 2023-09-01"]
+        - ["Note", "Flies ANA&rsquo;s Haneda long-haul routes to London and the U.S."]
+        - ["Status", "Still flying with ANA in Eevee Jet livery (seen 2026-08)"]
+      history:
+        - ["2023-09-01", "Began flying in the Eevee Jet NH livery"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "400 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/1000"]
+        - ["ISO", "100"]
+
 - img: "sfo/DSC04058"
   shot: "2026-07-18 17:10:24"
   date: "2026-07-18"
@@ -203,6 +363,37 @@
         - ["Shutter", "1/1000"]
         - ["ISO", "100"]
 
+- img: "sfo/DSC02062"
+  shot: "2026-06-21 16:33:14"
+  date: "2026-06-21"
+  title: "🇹🇼 EVA AIR"
+  aircraft: "Boeing 777-300ER"
+  regs: ["B-16736"]
+  alt: "EVA Air Boeing 777-300ER B-16736 on approach to San Francisco International Airport with its gear down against a clear deep blue sky"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "B-16736"]
+        - ["Type", "Boeing 777-300ER"]
+        - ["Variant", "777-36N(ER)"]
+        - ["MSN", "42106"]
+        - ["Line no.", "1479"]
+        - ["Engines", "GE90-115B"]
+        - ["First flight", "2017-03-02"]
+        - ["Delivered", "2017-03-29"]
+        - ["Status", "Still flying with EVA Air (seen 2026-06)"]
+      history:
+        - ["2017-03-29", "Delivered new to EVA Air"]
+        - ["2018-11-25", "Shut down its left engine after a bird strike leaving San Francisco on BR27 and landed back at SFO about 50 minutes later, with no injuries"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "339 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/800"]
+        - ["ISO", "100"]
+
 - img: "sfo/DSC01932"
   shot: "2026-06-21 16:14:10"
   date: "2026-06-21"
@@ -316,6 +507,127 @@
         - ["Shutter", "1/800"]
         - ["ISO", "100"]
 
+- img: "sfo/DSC00049"
+  shot: "2026-06-18 13:21:41"
+  date: "2026-06-18"
+  title: "🇫🇷 Air Caraïbes"
+  aircraft: "Airbus A350-900"
+  regs: ["F-HHAV"]
+  alt: "Air Caraïbes Airbus A350-900 F-HHAV flaring to land at San Francisco International Airport just above the seawall, the East Bay hills behind"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "F-HHAV"]
+        - ["Type", "Airbus A350-900"]
+        - ["Variant", "A350-941"]
+        - ["MSN", "082"]
+        - ["Engines", "Rolls-Royce Trent XWB-84"]
+        - ["Delivered", "2017-02"]
+        - ["Note", "Air Caraïbes&rsquo; first A350; in summer 2026 it flew Paris Orly to San Francisco for sister airline French Bee"]
+        - ["Status", "Still flying with Air Caraïbes (seen 2026-11)"]
+      history:
+        - ["2017-02", "Delivered new to Air Caraïbes as its first A350"]
+        - ["2026-07", "Flying French Bee&rsquo;s San Francisco to Paris Orly service"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "400 mm"]
+        - ["Aperture", "f/9"]
+        - ["Shutter", "1/640"]
+        - ["ISO", "100"]
+
+- img: "sfo/DSC00165"
+  shot: "2026-06-18 13:33:56"
+  date: "2026-06-18"
+  title: "🇬🇧 British Airways"
+  aircraft: "Airbus A380-800"
+  regs: ["G-XLEC"]
+  alt: "British Airways Airbus A380 G-XLEC on final approach to San Francisco International Airport with its gear down, the East Bay hills and a cloudy sky behind"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "G-XLEC"]
+        - ["Type", "Airbus A380-800"]
+        - ["Variant", "A380-841"]
+        - ["MSN", "124"]
+        - ["Engines", "Rolls-Royce Trent 970"]
+        - ["First flight", "2013-03-25"]
+        - ["Delivered", "2013-10"]
+        - ["Status", "Still with British Airways; in Manila for a cabin retrofit since 2026-08-09"]
+      history:
+        - ["2020-12", "Ferried from Châteauroux to Teruel for storage during the pandemic"]
+        - ["2022-06-06", "Back in passenger service"]
+        - ["2026-08-09", "Flew to Manila for its cabin retrofit, expected to be the first of British Airways&rsquo; A380s to get it"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "400 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/1000"]
+        - ["ISO", "100"]
+
+- img: "sfo/DSC00259"
+  shot: "2026-06-18 13:48:45"
+  date: "2026-06-18"
+  title: "🇶🇦 Qatar Airways"
+  aircraft: "Airbus A350-1000"
+  regs: ["A7-AND"]
+  alt: "Qatar Airways Airbus A350-1000 A7-AND about to touch down at San Francisco International Airport, the East Bay hills behind"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "A7-AND"]
+        - ["Type", "Airbus A350-1000"]
+        - ["Variant", "A350-1041"]
+        - ["MSN", "125"]
+        - ["Engines", "Rolls-Royce Trent XWB-97"]
+        - ["Delivered", "2018-09"]
+        - ["Status", "Still flying with Qatar Airways (seen 2026-08)"]
+      history:
+        - ["2018-09", "Delivered new to Qatar Airways"]
+        - ["2018-10-28", "Reportedly flew Qatar&rsquo;s first A350-1000 service to New York JFK, QR701"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "400 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/500"]
+        - ["ISO", "50"]
+
+- img: "sfo/DSC00954"
+  shot: "2026-06-18 15:24:50"
+  date: "2026-06-18"
+  title: "🇺🇸 Kalitta Air"
+  aircraft: "Boeing 747-400F"
+  regs: ["N701CK"]
+  alt: "All-white Kalitta Air Boeing 747-400 freighter N701CK, with no titles, flaring to land at San Francisco International Airport above the seawall, the East Bay hills behind"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "N701CK"]
+        - ["Type", "Boeing 747-400F"]
+        - ["Variant", "747-4B5F"]
+        - ["MSN", "26416"]
+        - ["Line no.", "1246"]
+        - ["Engines", "Pratt &amp; Whitney PW4056"]
+        - ["Delivered", "2000-05-25"]
+        - ["Note", "Flew for Korean Air Cargo as HL7448 from 2000 to 2017; now flies in plain white with no titles"]
+        - ["Status", "Still flying with Kalitta Air (seen 2026-09)"]
+      history:
+        - ["2000-05-25", "Delivered new to Korean Air Cargo as HL7448"]
+        - ["2017-05", "Joined Kalitta Air as N701CK, leased from GECAS"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "400 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/800"]
+        - ["ISO", "100"]
+
 - img: "sfo/DSC00463"
   shot: "2026-06-18 14:11:54"
   date: "2026-06-18"
@@ -368,6 +680,141 @@
         - ["Aperture", "f/8"]
         - ["Shutter", "1/800"]
         - ["ISO", "100"]
+
+- img: "sfo/DSC00030"
+  shot: "2026-05-06 07:45:39"
+  date: "2026-05-06"
+  title: "🇺🇸 Alaska Airlines"
+  aircraft: "Boeing 737-800"
+  regs: ["N559AS"]
+  liveries: ["Xáat Kwáani livery"]
+  alt: "Alaska Airlines Boeing 737-800 N559AS in the blue and white Xáat Kwáani salmon livery rolling along the seawall at San Francisco International Airport, the East Bay hills under low cloud behind"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "N559AS"]
+        - ["Type", "Boeing 737-800"]
+        - ["Variant", "737-890"]
+        - ["MSN", "35178"]
+        - ["Line no.", "2026"]
+        - ["Engines", "CFM International CFM56-7B27"]
+        - ["Delivered", "2006-10"]
+        - ["Livery", "&ldquo;Xáat Kwáani&rdquo;, Tlingit for Salmon People, in Northwest Coast formline art by Juneau artist Crystal Kaakeeyáa Worl"]
+        - ["Note", "Alaska calls it the first US airline aircraft named in an Alaska Native language"]
+        - ["Status", "Still flying with Alaska Airlines in the Xáat Kwáani livery (seen 2026-08)"]
+      history:
+        - ["2006-10", "Delivered new to Alaska Airlines"]
+        - ["2023-04-25", "Last flight in the Salmon-Thirty-Salmon livery before a repaint"]
+        - ["2023-05-11", "Unveiled in the Xáat Kwáani livery in Anchorage"]
+        - ["2023-05-12", "Back in service on AS62, Anchorage to Seattle via Juneau, Sitka and Ketchikan"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6000"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "400 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/320"]
+        - ["ISO", "125"]
+
+- img: "sfo/DSC00333"
+  shot: "2026-05-06 08:23:03"
+  date: "2026-05-06"
+  title: "🇺🇸 DHL"
+  aircraft: "Boeing 767-300ER"
+  regs: ["N283CM"]
+  alt: "DHL Boeing 767-300 freighter N283CM in yellow and red, gear down just above the seawall as it lands at San Francisco International Airport, the East Bay hills behind"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "N283CM"]
+        - ["Type", "Boeing 767-300ER"]
+        - ["Variant", "767-381ER(BDSF)"]
+        - ["MSN", "40566"]
+        - ["Line no.", "998"]
+        - ["Engines", "GE CF6-80C2B6F"]
+        - ["Delivered", "2011-01-18"]
+        - ["Operator", "21 Air, for DHL"]
+        - ["Note", "Built as an ANA passenger jet, JA621A; reportedly converted to a freighter at Tel Aviv in 2023"]
+        - ["Status", "Still flying for DHL with 21 Air (seen 2026-08)"]
+      history:
+        - ["2011-01-18", "Delivered new to ANA as JA621A"]
+        - ["2023-01", "Left ANA and came off the Japanese register"]
+        - ["2023-02-02", "Registered N283CM to Cargo Aircraft Management"]
+        - ["2023-12", "Reportedly converted to a freighter at Tel Aviv"]
+        - ["2024-03", "Flying for DHL with 21 Air"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6000"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "400 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/320"]
+        - ["ISO", "125"]
+
+- img: "sfo/DSC00373"
+  shot: "2026-05-06 08:33:40"
+  date: "2026-05-06"
+  title: "🇺🇸 Hawaiian Airlines"
+  aircraft: "Airbus A330-200"
+  regs: ["N374HA"]
+  alt: "Hawaiian Airlines Airbus A330-200 N374HA with the Pualani tail taxiing along the seawall at San Francisco International Airport, a business jet parked behind it"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "N374HA"]
+        - ["Type", "Airbus A330-200"]
+        - ["Variant", "A330-243"]
+        - ["MSN", "1565"]
+        - ["Engines", "Rolls-Royce Trent 772B-60"]
+        - ["Delivered", "2014-10"]
+        - ["Name", "Melemele, the Hawaiian name for the constellation Corvus"]
+        - ["Background", "A business jet parked behind"]
+        - ["Status", "Still flying with Hawaiian Airlines (seen 2026-05); registered to Alaska Airlines Inc since 2026-09-24 after the merger"]
+      history:
+        - ["2014-10", "Delivered new to Hawaiian Airlines"]
+        - ["2026-09-24", "Registration moved to Alaska Airlines Inc as the two airlines merged"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6000"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "400 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/400"]
+        - ["ISO", "125"]
+
+- img: "sfo/DSC00669"
+  shot: "2026-05-06 09:24:14"
+  date: "2026-05-06"
+  title: "🇺🇸 United Airlines"
+  aircraft: "Boeing 757-200"
+  regs: ["N14120"]
+  liveries: ["Star Alliance livery"]
+  alt: "United Airlines Boeing 757-200 N14120 in Star Alliance livery touching down at San Francisco International Airport, tire smoke at the main gear, the East Bay hills behind"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "N14120"]
+        - ["Type", "Boeing 757-200"]
+        - ["Variant", "757-224"]
+        - ["MSN", "27562"]
+        - ["Line no.", "761"]
+        - ["Engines", "Rolls-Royce RB211"]
+        - ["Delivered", "1997-06"]
+        - ["Livery", "Star Alliance, from Continental&rsquo;s entry into the alliance in 2009"]
+        - ["Note", "Built for Continental Airlines"]
+        - ["Status", "Still flying with United Airlines (seen 2026-09)"]
+      history:
+        - ["1997-06", "Delivered new to Continental Airlines"]
+        - ["2009-10-27", "Reportedly the jet Continental unveiled in Star Alliance colors at its alliance induction in Newark"]
+        - ["2012-07-20", "Registered to United Airlines Inc after the merger"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6000"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "400 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/500"]
+        - ["ISO", "125"]
 
 - img: "sfo/DSC00245"
   shot: "2026-05-06 08:20:15"
