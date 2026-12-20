@@ -338,7 +338,13 @@
         - ["MSN", "179"]
         - ["Engines", "Rolls-Royce Trent 970"]
         - ["Delivered", "2015-05-07"]
-        - ["Status", "Still flying with Asiana Airlines (seen 2026-10)"]
+        - ["Status", "Now with Korean Air, which took over Asiana&rsquo;s fleet when the two merged on 2026-12-17; no retirement date announced for the former Asiana A380s"]
+      history:
+        - ["2015-05-07", "Delivered new to Asiana Airlines"]
+        - ["2026-12-16", "Asiana flew its last day and left Star Alliance at midnight"]
+        - ["2026-12-17", "Passed to Korean Air as Asiana merged into it"]
+      watch:
+        - ["2027-06", "Check whether it is flying for Korean Air, its livery, and any retirement date for the former Asiana A380s"]
     - group: "Photo"
       rows:
         - ["Camera", "Sony α6000"]
@@ -1086,10 +1092,14 @@
         - ["Line no.", "481"]
         - ["Delivered", "2004-05-27"]
         - ["Livery", "Star Alliance"]
-        - ["Status", "Still flying with Asiana Airlines (seen 2026-10); Asiana leaves Star Alliance on 2026-12-16 and merges into Korean Air on 2026-12-17"]
+        - ["Status", "Now with Korean Air, which took over Asiana&rsquo;s fleet when the two merged on 2026-12-17"]
+      history:
+        - ["2004-05-27", "Delivered new to Asiana Airlines"]
+        - ["2026-12", "Reportedly ferried from Incheon to Changzhou, where the Star Alliance livery was expected to come off"]
+        - ["2026-12-16", "Asiana flew its last day and left Star Alliance at midnight"]
+        - ["2026-12-17", "Passed to Korean Air as Asiana merged into it"]
       watch:
-        - ["2026-12-16", "Asiana leaves Star Alliance; keep the tag, which describes the photo, but note in the Livery row whether the jet has been repainted"]
-        - ["2026-12-17", "Asiana merges into Korean Air; check the operator, registration and title"]
+        - ["2027-03", "Check whether the Star Alliance livery has come off and what it wears now, and update the Livery row; keep the tag, which describes the photo"]
     - group: "Photo"
       rows:
         - ["Camera", "Sony α6000"]
