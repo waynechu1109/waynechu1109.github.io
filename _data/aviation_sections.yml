@@ -1,6 +1,7 @@
 # Airport sections on the aviation page. Each group is a country or category; within a group the build
-# lists sections by photo count, most first, so adding photos can move a section up without touching this
-# file. Ties keep the order written here. "key" is the file name in _data/aviation/.
+# lists sections by how many grid cells they show (same-day photos of one aircraft stack into one cell),
+# most first, so adding photos can move a section up without touching this file. Ties keep the order
+# written here. "key" is the file name in _data/aviation/.
 groups:
   - label: "🇹🇼 Taiwan"
     keys: [tpe, tsa, hsz]

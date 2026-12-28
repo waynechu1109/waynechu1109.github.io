@@ -439,3 +439,63 @@
         - ["Aperture", "f/8"]
         - ["Shutter", "1/800"]
         - ["ISO", "100"]
+
+- img: "las/DSC05073"
+  shot: "2026-12-24 10:47:55"
+  date: "2026-12-24"
+  title: "🇺🇸 Alaska Airlines"
+  aircraft: "Boeing 737 MAX 9"
+  regs: ["N918AK"]
+  alt: "Alaska Airlines Boeing 737 MAX 9 N918AK climbing out of Las Vegas past the Strat tower, with high-rises below and the Spring Mountains behind"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "N918AK"]
+        - ["Type", "Boeing 737 MAX 9"]
+        - ["Variant", "737-9"]
+        - ["MSN", "44083"]
+        - ["Line no.", "7836"]
+        - ["Engines", "CFM International LEAP-1B28"]
+        - ["First flight", "2019"]
+        - ["Delivered", "2021-02"]
+        - ["Note", "&ldquo;918-MAX9&rdquo; on the nose gear door; one of the door-plug MAX 9s grounded after Alaska flight 1282 in January 2024"]
+        - ["Status", "Still flying with Alaska Airlines (seen 2026-12)"]
+      history:
+        - ["2021-02", "Delivered new to Alaska Airlines"]
+        - ["2024-01", "Grounded with every US 737 MAX 9 with door plugs after a plug blew out on Alaska flight 1282, a different aircraft"]
+        - ["2024-02", "Reportedly one of the last two still out of service, at Greensboro ahead of its return"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "241 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/1600"]
+        - ["ISO", "100"]
+
+- img: "las/DSC04947"
+  shot: "2026-12-24 10:37:38"
+  date: "2026-12-24"
+  title: "🇺🇸 Frontier Airlines"
+  aircraft: "Airbus A320neo"
+  regs: ["N360FR"]
+  alt: "Frontier Airlines Airbus A320neo N360FR with a reindeer on its tail climbing out of Las Vegas on Christmas Eve, gear still down, against a brown desert ridge"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "N360FR"]
+        - ["Type", "Airbus A320neo"]
+        - ["Variant", "A320-251N"]
+        - ["MSN", "9180"]
+        - ["Engines", "CFM International LEAP-1A26"]
+        - ["Name", "Ruby the Reindeer"]
+        - ["Note", "Test registration F-WZMP; registered to Bank of Utah as trustee for its lessor since 2019-10-17"]
+        - ["Status", "Still flying with Frontier Airlines (seen 2026-12)"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "400 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/1000"]
+        - ["ISO", "100"]

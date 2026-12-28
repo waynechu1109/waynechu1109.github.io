@@ -1,12 +1,17 @@
-{%- comment %} Sets av_groups, one "label|key,key" entry per group with its sections ordered by photo count, most first
-(ties keep the written order), and av_order, every key in page order. The padded count and reversed index make a
-plain string sort do both at once. {% endcomment -%}
+{%- comment %} Sets av_groups, one "label|key,key" entry per group with its sections ordered by how many grid cells they
+show, most first (ties keep the written order), and av_order, every key in page order. Cells rather than photos, because
+photos of one aircraft on one day stack into a single cell on the page; the stacking script groups the same way, by
+registrations plus a full date. The padded count and reversed index make a plain string sort do both at once. {% endcomment -%}
 {%- assign av_groups = "" | split: "" -%}
 {%- assign av_order = "" | split: "" -%}
 {%- for g in site.data.aviation_sections.groups -%}
   {%- assign ranked = "" | split: "" -%}
   {%- for k in g.keys -%}
-    {%- assign n = site.data.aviation[k].size | default: 0 | plus: 10000 -%}
+    {%- assign stacks = "" | split: "" %}{% assign n = 10000 -%}
+    {%- for p in site.data.aviation[k] -%}
+      {%- if p.regs and p.regs.size > 0 and p.date.size >= 10 %}{% capture s %}{{ p.regs | sort | join: "," }}|{{ p.date }}{% endcapture %}{% assign stacks = stacks | push: s %}{% else %}{% assign n = n | plus: 1 %}{% endif -%}
+    {%- endfor -%}
+    {%- assign stacks = stacks | uniq %}{% assign n = n | plus: stacks.size -%}
     {%- assign tie = 2000 | minus: forloop.index -%}
     {%- capture item %}{{ n }}-{{ tie }}~{{ k }}{% endcapture -%}
     {%- assign ranked = ranked | push: item -%}
