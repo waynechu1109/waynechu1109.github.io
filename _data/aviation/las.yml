@@ -191,6 +191,7 @@
   title: "🇺🇸 Southwest Airlines"
   aircraft: "Boeing 737 MAX 8"
   regs: ["N1801U"]
+  story: "Built in 2019 for India&rsquo;s SpiceJet as VT-MXL but never delivered; three years later it became Southwest&rsquo;s N1801U, reportedly still wearing a SpiceJet rudder after its repaint"
   alt: "Southwest Airlines Boeing 737 MAX 8 N1801U in Heart livery climbing out of Las Vegas past the Strat tower, with high-rises below and the Spring Mountains behind"
   details:
     - group: "Aircraft"
@@ -337,6 +338,38 @@
         - ["Camera", "Sony α6700"]
         - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
         - ["Focal", "303 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/800"]
+        - ["ISO", "100"]
+
+- img: "las/DSC04522"
+  shot: "2026-12-24 09:53:51"
+  date: "2026-12-24"
+  title: "🇺🇸 Frontier Airlines"
+  aircraft: "Airbus A320"
+  regs: ["N232FR"]
+  alt: "Frontier Airlines Airbus A320 N232FR with a squirrel on its tail taxiing past a number 6 sign at Harry Reid International Airport, layered desert mountains behind and razor wire blurred in the foreground"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "N232FR"]
+        - ["Type", "Airbus A320"]
+        - ["Variant", "A320-214"]
+        - ["MSN", "6838"]
+        - ["Engines", "CFM International CFM56-5B4/3"]
+        - ["First flight", "2015-10"]
+        - ["Delivered", "2015-11"]
+        - ["Name", "Sammy the Squirrel"]
+        - ["Note", "Built in Toulouse as F-WWDZ with sharklets; one of only six A320ceos left in Frontier&rsquo;s fleet of 164 at 2026-09-30"]
+        - ["Status", "Still flying with Frontier Airlines (seen 2026-12)"]
+      history:
+        - ["2015-10", "First flight at Toulouse as F-WWDZ"]
+        - ["2015-11", "Delivered new to Frontier Airlines"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "306 mm"]
         - ["Aperture", "f/8"]
         - ["Shutter", "1/800"]
         - ["ISO", "100"]

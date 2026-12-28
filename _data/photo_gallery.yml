@@ -4,6 +4,7 @@
 default_widths: [640, 1280, 2560]
 
 regions:
+  - { key: "nv", label: "🇺🇸 Nevada" }
   - { key: "hi", label: "🇺🇸 Hawaii" }
   - { key: "ak", label: "🇺🇸 Alaska" }
   - { key: "ca", label: "🇺🇸 California" }
@@ -12,6 +13,7 @@ regions:
 
 # Map pins; each photo's "place" must match one of these ids.
 places:
+  - { id: "hoover-dam", label: "Hoover Dam", name: "Hoover Dam, Nevada and Arizona", region: "nv", lat: 36.0161, lng: -114.7377 }
   - { id: "laniakea-beach", label: "Laniakea Beach", name: "Laniakea Beach, Oahu", region: "hi", lat: 21.6187, lng: -158.0853 }
   - { id: "diamond-head", label: "Diamond Head", name: "Diamond Head, Honolulu", region: "hi", lat: 21.2614, lng: -157.8056 }
   - { id: "ka-lae", label: "Ka Lae", name: "Ka Lae (South Point), Hawaii Island", region: "hi", lat: 18.9110, lng: -155.6810 }
@@ -60,6 +62,20 @@ photos:
       - ["Focal", "20 mm"]
       - ["Aperture", "f/13"]
       - ["Shutter", "1/200"]
+      - ["ISO", "100"]
+
+  - img: "hoover_dam/DSC05266"
+    place: "hoover-dam"
+    title: "🇺🇸 Hoover Dam"
+    date: "2026-12-24"
+    widths: [426, 853, 1707]
+    alt: "The access road coiling in a tight hairpin down through red rock toward the curved concrete face of Hoover Dam, a white car on the bend and power pylons on the canyon walls"
+    exif:
+      - ["Camera", "Sony α6700"]
+      - ["Lens", "FE 20mm F1.8 G"]
+      - ["Focal", "20 mm"]
+      - ["Aperture", "f/4.5"]
+      - ["Shutter", "1/160"]
       - ["ISO", "100"]
 
   - img: "sf_bay/DSC04453"
