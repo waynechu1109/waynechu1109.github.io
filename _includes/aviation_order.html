@@ -1,0 +1,19 @@
+{%- comment %} Sets av_groups, one "label|key,key" entry per group with its sections ordered by photo count, most first
+(ties keep the written order), and av_order, every key in page order. The padded count and reversed index make a
+plain string sort do both at once. {% endcomment -%}
+{%- assign av_groups = "" | split: "" -%}
+{%- assign av_order = "" | split: "" -%}
+{%- for g in site.data.aviation_sections.groups -%}
+  {%- assign ranked = "" | split: "" -%}
+  {%- for k in g.keys -%}
+    {%- assign n = site.data.aviation[k].size | default: 0 | plus: 10000 -%}
+    {%- assign tie = 2000 | minus: forloop.index -%}
+    {%- capture item %}{{ n }}-{{ tie }}~{{ k }}{% endcapture -%}
+    {%- assign ranked = ranked | push: item -%}
+  {%- endfor -%}
+  {%- assign ranked = ranked | sort | reverse -%}
+  {%- assign keys = "" | split: "" -%}
+  {%- for r in ranked %}{% assign k = r | split: "~" | last %}{% assign keys = keys | push: k %}{% assign av_order = av_order | push: k %}{% endfor -%}
+  {%- capture entry %}{{ g.label }}|{{ keys | join: "," }}{% endcapture -%}
+  {%- assign av_groups = av_groups | push: entry -%}
+{%- endfor -%}

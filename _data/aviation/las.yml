@@ -128,6 +128,7 @@
   title: "🇺🇸 Southwest Airlines"
   aircraft: "Boeing 737 MAX 8"
   regs: ["N8719Q"]
+  featured: true
   liveries: ["Liberty One"]
   alt: "Southwest Airlines Boeing 737 MAX 8 N8719Q in an American flag livery with America 250 titles climbing out of Las Vegas past the control tower, engine haze rippling the tower"
   details:
@@ -370,6 +371,71 @@
         - ["Camera", "Sony α6700"]
         - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
         - ["Focal", "306 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/800"]
+        - ["ISO", "100"]
+
+- img: "las/DSC04818"
+  shot: "2026-12-24 10:12:11"
+  date: "2026-12-24"
+  title: "🇺🇸 Delta Air Lines"
+  aircraft: "Boeing 757-300"
+  regs: ["N581NW"]
+  alt: "Delta Air Lines Boeing 757-300 N581NW, its long fuselage side-on, taxiing past a number 6 sign at Harry Reid International Airport, a FedEx jet passing in the heat haze behind and desert ridges beyond"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "N581NW"]
+        - ["Type", "Boeing 757-300"]
+        - ["Variant", "757-351"]
+        - ["MSN", "32982"]
+        - ["Line no.", "1001"]
+        - ["Engines", "Pratt &amp; Whitney PW2040"]
+        - ["First flight", "2002-02-19"]
+        - ["Delivered", "2002-08-16"]
+        - ["Fleet no.", "5801, on the tail tip and nose gear door"]
+        - ["Note", "Reportedly the first PW2000-powered 757-300 built, flown first as test aircraft N753JM; one of only 55 757-300s built and one of 16 Delta still flies, with no retirement date announced"]
+        - ["Status", "Still flying with Delta Air Lines (seen 2026-12)"]
+      history:
+        - ["2002-08-16", "Delivered new to Northwest Airlines, a month after its first 757-300, 5802"]
+        - ["2009-08", "Reportedly repainted into Delta colors after the Northwest merger"]
+        - ["2018-09-16", "Rejected its takeoff from San Francisco at about 123 knots after a right engine fire warning on DL1658; no injuries"]
+        - ["2026-08-09", "Diverted to Denver with a pressurization problem on DL2122, Minneapolis to Los Angeles"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "300 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/800"]
+        - ["ISO", "100"]
+
+- img: "las/DSC05161"
+  shot: "2026-12-24 11:09:02"
+  date: "2026-12-24"
+  title: "🇺🇸 Southwest Airlines"
+  aircraft: "Boeing 737-700"
+  regs: ["N498WN"]
+  alt: "Southwest Airlines Boeing 737-700 N498WN in Heart livery climbing out of Las Vegas with its gear still down, the rugged brown desert peaks filling the frame behind"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "N498WN"]
+        - ["Type", "Boeing 737-700"]
+        - ["Variant", "737-7H4"]
+        - ["MSN", "32480"]
+        - ["Line no.", "1633"]
+        - ["Engines", "CFM International CFM56-7B"]
+        - ["Delivered", "2005-01"]
+        - ["Note", "Built new for Southwest and flown only by Southwest; part of the 737-700 fleet Southwest is phasing out, with no date given for this one"]
+        - ["Status", "Still flying with Southwest Airlines (seen 2026-12)"]
+      history:
+        - ["2005-01", "Delivered new to Southwest Airlines"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "400 mm"]
         - ["Aperture", "f/8"]
         - ["Shutter", "1/800"]
         - ["ISO", "100"]

@@ -13,6 +13,7 @@ header_subtitle: "Selected aircraft photography organized by airport."
 
 
   {% include header.html %}
+  {% include aviation_order.html %}
 
   <main>
     <section class="inner-page">
@@ -280,21 +281,9 @@ header_subtitle: "Selected aircraft photography organized by airport."
 
       <div class="airport-links" aria-label="Airport categories">
         <a href="#airframe-stories" class="resource-btn">Airframe stories</a>
-        <a href="#rctp" class="resource-btn">🇹🇼 RCTP / TPE</a>
-        <a href="#rcss" class="resource-btn">🇹🇼 RCSS / TSA</a>
-        <a href="#hsinchu-air-base" class="resource-btn">🇹🇼 RCPO / HSZ</a>
-        <a href="#ksfo" class="resource-btn">🇺🇸 KSFO / SFO</a>
-        <a href="#ksjc" class="resource-btn">🇺🇸 KSJC / SJC</a>
-        <a href="#sf-fleet-week" class="resource-btn">🇺🇸 SF Fleet Week</a>
-        <a href="#overhead" class="resource-btn">🇺🇸 Overhead</a>
-        <a href="#chena-hot-springs" class="resource-btn">🇺🇸 Chena Hot Springs</a>
-        <a href="#phko" class="resource-btn">🇺🇸 PHKO / KOA</a>
-        <a href="#klas" class="resource-btn">🇺🇸 KLAS / LAS</a>
-        <a href="#rjtt" class="resource-btn">🇯🇵 RJTT / HND</a>
-        <a href="#rjaa" class="resource-btn">🇯🇵 RJAA / NRT</a>
-        <a href="#rjty" class="resource-btn">🇯🇵 RJTY / OKO</a>
-        <a href="#iruma-air-base" class="resource-btn">🇯🇵 RJTJ</a>
-        <a href="#zggg" class="resource-btn">🇨🇳 ZGGG / CAN</a>
+        {%- for key in av_order %}{% assign sec = site.data.aviation_sections.sections[key] %}
+        <a href="#{{ sec.id }}" class="resource-btn">{{ sec.chip }}</a>
+        {%- endfor %}
       </div>
 
       <div class="photo-filter" role="search">
@@ -321,9 +310,10 @@ header_subtitle: "Selected aircraft photography organized by airport."
 
       <!--
         === ADDING A PHOTO ===
-        Cards are generated from _data/aviation/<airport>.yml (tpe, tsa, hsz,
-        sfo, sjc, sf_fleet_week, hnd, nrt, oko, rjtj); this file only holds
-        the section headers.
+        Cards are generated from _data/aviation/<airport>.yml, and each
+        section's header, chip and table of contents entry from
+        _data/aviation_sections.yml, which also groups the sections by country.
+        Within a group, sections are listed by photo count, most first.
         1. Put the photo in media/gallery/aviation_gallery/<airport>/ and make
            the -640, -1280 and -2560 versions next to it (sips -Z).
         2. Add an entry to that airport's .yml. "shot" is the capture date and
@@ -334,245 +324,23 @@ header_subtitle: "Selected aircraft photography organized by airport."
         4. "regs" and "liveries" become the chips; "details" groups become the
            Aircraft / Photo lists and the lightbox boarding pass.
       -->
-      <section id="rctp" class="airport-section" data-code="TPE" data-code-sub="RCTP &middot; Taoyuan" aria-labelledby="rctp-heading">
+      {%- for key in av_order %}{% assign sec = site.data.aviation_sections.sections[key] %}
+      <section id="{{ sec.id }}" class="airport-section" data-code="{{ sec.code }}" data-code-sub="{{ sec.code_sub }}" aria-labelledby="{{ sec.id }}-heading">
         <div class="airport-header">
           <div>
-            <h3 id="rctp-heading" class="airport-name">🇹🇼 Taiwan Taoyuan International Airport</h3>
-            <p class="airport-meta">RCTP / TPE</p>
+            <h3 id="{{ sec.id }}-heading" class="airport-name">{{ sec.name }}</h3>
+            <p class="airport-meta">{{ sec.meta }}</p>
           </div>
         </div>
         <p class="airport-description">
-          Taiwan's main international gateway, known for long-haul traffic, widebody operations, and a strong mix of Taiwanese and international carriers.
+          {{ sec.description }}
         </p>
         <div class="photo-grid">
-          {% assign sorted = site.data.aviation.tpe | sort: "shot" | reverse %}{% assign feat = sorted | where: "featured", true %}{% assign rest = sorted | where_exp: "p", "p.featured != true" %}{% assign photos = feat | concat: rest %}
+          {% assign sorted = site.data.aviation[key] | sort: "shot" | reverse %}{% assign feat = sorted | where: "featured", true %}{% assign rest = sorted | where_exp: "p", "p.featured != true" %}{% assign photos = feat | concat: rest %}
           {%- for p in photos %}{% include aviation_card.html p=p i=forloop.index n=photos.size %}{% endfor %}
         </div>
       </section>
-
-      <section id="rcss" class="airport-section" data-code="TSA" data-code-sub="RCSS &middot; Songshan" aria-labelledby="rcss-heading">
-        <div class="airport-header">
-          <div>
-            <h3 id="rcss-heading" class="airport-name">🇹🇼 Taipei Songshan Airport</h3>
-            <p class="airport-meta">RCSS / TSA</p>
-          </div>
-        </div>
-        <p class="airport-description">
-          A compact downtown airport in Taipei, especially interesting for domestic flights, business aviation, and close-in spotting with the city as backdrop.
-        </p>
-        <div class="photo-grid">
-          {% assign sorted = site.data.aviation.tsa | sort: "shot" | reverse %}{% assign feat = sorted | where: "featured", true %}{% assign rest = sorted | where_exp: "p", "p.featured != true" %}{% assign photos = feat | concat: rest %}
-          {%- for p in photos %}{% include aviation_card.html p=p i=forloop.index n=photos.size %}{% endfor %}
-        </div>
-      </section>
-
-      <section id="hsinchu-air-base" class="airport-section" data-code="HSZ" data-code-sub="RCPO &middot; Hsinchu AB" aria-labelledby="hsinchu-air-base-heading">
-        <div class="airport-header">
-          <div>
-            <h3 id="hsinchu-air-base-heading" class="airport-name">🇹🇼 Hsinchu Air Base</h3>
-            <p class="airport-meta">RCPO / HSZ</p>
-          </div>
-        </div>
-        <p class="airport-description">
-          A major Republic of China Air Force base and one of the most recognizable military aviation locations in northern Taiwan.
-        </p>
-        <div class="photo-grid">
-          {% assign sorted = site.data.aviation.hsz | sort: "shot" | reverse %}{% assign feat = sorted | where: "featured", true %}{% assign rest = sorted | where_exp: "p", "p.featured != true" %}{% assign photos = feat | concat: rest %}
-          {%- for p in photos %}{% include aviation_card.html p=p i=forloop.index n=photos.size %}{% endfor %}
-        </div>
-      </section>
-
-      <section id="ksfo" class="airport-section" data-code="SFO" data-code-sub="KSFO &middot; San Francisco" aria-labelledby="ksfo-heading">
-        <div class="airport-header">
-          <div>
-            <h3 id="ksfo-heading" class="airport-name">🇺🇸 San Francisco International Airport</h3>
-            <p class="airport-meta">KSFO / SFO</p>
-          </div>
-        </div>
-        <p class="airport-description">
-          A major West Coast gateway for transpacific and transatlantic long-haul traffic, often shaped by the Bay Area's marine layer and dramatic coastline light.
-        </p>
-        <div class="photo-grid">
-          {% assign sorted = site.data.aviation.sfo | sort: "shot" | reverse %}{% assign feat = sorted | where: "featured", true %}{% assign rest = sorted | where_exp: "p", "p.featured != true" %}{% assign photos = feat | concat: rest %}
-          {%- for p in photos %}{% include aviation_card.html p=p i=forloop.index n=photos.size %}{% endfor %}
-        </div>
-      </section>
-
-      <section id="ksjc" class="airport-section" data-code="SJC" data-code-sub="KSJC &middot; San Jose" aria-labelledby="ksjc-heading">
-        <div class="airport-header">
-          <div>
-            <h3 id="ksjc-heading" class="airport-name">🇺🇸 Norman Y. Mineta San Jose International Airport</h3>
-            <p class="airport-meta">KSJC / SJC</p>
-          </div>
-        </div>
-        <p class="airport-description">
-          The South Bay's home airport in the heart of Silicon Valley, mixing domestic mainline traffic with a growing handful of transpacific and international services.
-        </p>
-        <div class="photo-grid">
-          {% assign sorted = site.data.aviation.sjc | sort: "shot" | reverse %}{% assign feat = sorted | where: "featured", true %}{% assign rest = sorted | where_exp: "p", "p.featured != true" %}{% assign photos = feat | concat: rest %}
-          {%- for p in photos %}{% include aviation_card.html p=p i=forloop.index n=photos.size %}{% endfor %}
-        </div>
-      </section>
-
-      <section id="sf-fleet-week" class="airport-section" data-code="SF BAY" data-code-sub="Fleet Week air show" aria-labelledby="sf-fleet-week-heading">
-        <div class="airport-header">
-          <div>
-            <h3 id="sf-fleet-week-heading" class="airport-name">🇺🇸 San Francisco Fleet Week</h3>
-            <p class="airport-meta">San Francisco Bay &middot; Air Show</p>
-          </div>
-        </div>
-        <p class="airport-description">
-          An annual October air show flown along San Francisco's northern waterfront, pairing military demonstration teams and civilian aerobatics with the Golden Gate Bridge as a backdrop.
-        </p>
-        <div class="photo-grid">
-          {% assign sorted = site.data.aviation.sf_fleet_week | sort: "shot" | reverse %}{% assign feat = sorted | where: "featured", true %}{% assign rest = sorted | where_exp: "p", "p.featured != true" %}{% assign photos = feat | concat: rest %}
-          {%- for p in photos %}{% include aviation_card.html p=p i=forloop.index n=photos.size %}{% endfor %}
-        </div>
-      </section>
-
-      <section id="overhead" class="airport-section" data-code="OVHD" data-code-sub="Overhead &middot; Stanford" aria-labelledby="overhead-heading">
-        <div class="airport-header">
-          <div>
-            <h3 id="overhead-heading" class="airport-name">🇺🇸 Overhead</h3>
-            <p class="airport-meta">San Francisco Bay Area &middot; In flight</p>
-          </div>
-        </div>
-        <p class="airport-description">
-          Aircraft caught high above the Bay Area, away from any airport: long-haul flights passing overhead, some at cruise altitude with contrails trailing behind.
-        </p>
-        <div class="photo-grid">
-          {% assign sorted = site.data.aviation.overhead | sort: "shot" | reverse %}{% assign feat = sorted | where: "featured", true %}{% assign rest = sorted | where_exp: "p", "p.featured != true" %}{% assign photos = feat | concat: rest %}
-          {%- for p in photos %}{% include aviation_card.html p=p i=forloop.index n=photos.size %}{% endfor %}
-        </div>
-      </section>
-
-      <section id="chena-hot-springs" class="airport-section" data-code="CHENA" data-code-sub="Chena Hot Springs, Alaska" aria-labelledby="chena-hot-springs-heading">
-        <div class="airport-header">
-          <div>
-            <h3 id="chena-hot-springs-heading" class="airport-name">🇺🇸 Chena Hot Springs Resort</h3>
-            <p class="airport-meta">Alaska</p>
-          </div>
-        </div>
-        <p class="airport-description">
-          A hot springs resort at the end of Chena Hot Springs Road, northeast of Fairbanks, where an Everts Air Cargo DC-6 stands on steel pylons after its final landing on the resort&rsquo;s own airstrip.
-        </p>
-        <div class="photo-grid">
-          {% assign sorted = site.data.aviation.chena | sort: "shot" | reverse %}{% assign feat = sorted | where: "featured", true %}{% assign rest = sorted | where_exp: "p", "p.featured != true" %}{% assign photos = feat | concat: rest %}
-          {%- for p in photos %}{% include aviation_card.html p=p i=forloop.index n=photos.size %}{% endfor %}
-        </div>
-      </section>
-
-      <section id="phko" class="airport-section" data-code="KOA" data-code-sub="PHKO &middot; Kona, Hawaii" aria-labelledby="phko-heading">
-        <div class="airport-header">
-          <div>
-            <h3 id="phko-heading" class="airport-name">🇺🇸 Ellison Onizuka Kona International Airport</h3>
-            <p class="airport-meta">PHKO / KOA</p>
-          </div>
-        </div>
-        <p class="airport-description">
-          The Big Island&rsquo;s west coast gateway at Keāhole, set among black lava fields, with open-air terminals and jets boarded by stairs on the ramp.
-        </p>
-        <div class="photo-grid">
-          {% assign sorted = site.data.aviation.koa | sort: "shot" | reverse %}{% assign feat = sorted | where: "featured", true %}{% assign rest = sorted | where_exp: "p", "p.featured != true" %}{% assign photos = feat | concat: rest %}
-          {%- for p in photos %}{% include aviation_card.html p=p i=forloop.index n=photos.size %}{% endfor %}
-        </div>
-      </section>
-
-      <section id="klas" class="airport-section" data-code="LAS" data-code-sub="KLAS &middot; Las Vegas" aria-labelledby="klas-heading">
-        <div class="airport-header">
-          <div>
-            <h3 id="klas-heading" class="airport-name">🇺🇸 Harry Reid International Airport</h3>
-            <p class="airport-meta">KLAS / LAS</p>
-          </div>
-        </div>
-        <p class="airport-description">
-          Las Vegas&rsquo; airport at the south end of the Strip, where departures climb past the control tower and the casino towers with the desert mountains behind.
-        </p>
-        <div class="photo-grid">
-          {% assign sorted = site.data.aviation.las | sort: "shot" | reverse %}{% assign feat = sorted | where: "featured", true %}{% assign rest = sorted | where_exp: "p", "p.featured != true" %}{% assign photos = feat | concat: rest %}
-          {%- for p in photos %}{% include aviation_card.html p=p i=forloop.index n=photos.size %}{% endfor %}
-        </div>
-      </section>
-
-      <section id="rjtt" class="airport-section" data-code="HND" data-code-sub="RJTT &middot; Haneda" aria-labelledby="rjtt-heading">
-        <div class="airport-header">
-          <div>
-            <h3 id="rjtt-heading" class="airport-name">🇯🇵 Tokyo Haneda Airport</h3>
-            <p class="airport-meta">RJTT / HND</p>
-          </div>
-        </div>
-        <p class="airport-description">
-          One of Tokyo's busiest airports, with dense domestic traffic, premium international carriers, and constant runway activity throughout the day.
-        </p>
-        <div class="photo-grid">
-          {% assign sorted = site.data.aviation.hnd | sort: "shot" | reverse %}{% assign feat = sorted | where: "featured", true %}{% assign rest = sorted | where_exp: "p", "p.featured != true" %}{% assign photos = feat | concat: rest %}
-          {%- for p in photos %}{% include aviation_card.html p=p i=forloop.index n=photos.size %}{% endfor %}
-        </div>
-      </section>
-
-      <section id="rjaa" class="airport-section" data-code="NRT" data-code-sub="RJAA &middot; Narita" aria-labelledby="rjaa-heading">
-        <div class="airport-header">
-          <div>
-            <h3 id="rjaa-heading" class="airport-name">🇯🇵 Narita International Airport</h3>
-            <p class="airport-meta">RJAA / NRT</p>
-          </div>
-        </div>
-        <p class="airport-description">
-          A classic long-haul and cargo hub near Tokyo, well known among spotters for its wide variety of airlines, aircraft types, and spotting locations.
-        </p>
-        <div class="photo-grid">
-          {% assign sorted = site.data.aviation.nrt | sort: "shot" | reverse %}{% assign feat = sorted | where: "featured", true %}{% assign rest = sorted | where_exp: "p", "p.featured != true" %}{% assign photos = feat | concat: rest %}
-          {%- for p in photos %}{% include aviation_card.html p=p i=forloop.index n=photos.size %}{% endfor %}
-        </div>
-      </section>
-
-      <section id="rjty" class="airport-section" data-code="OKO" data-code-sub="RJTY &middot; Yokota AB" aria-labelledby="rjty-heading">
-        <div class="airport-header">
-          <div>
-            <h3 id="rjty-heading" class="airport-name">🇯🇵 Yokota Air Base</h3>
-            <p class="airport-meta">RJTY / OKO</p>
-          </div>
-        </div>
-        <p class="airport-description">
-          A major U.S. Air Force installation in western Tokyo, notable for heavy military aircraft and the unique atmosphere of joint-use aviation in Japan.
-        </p>
-        <div class="photo-grid">
-          {% assign sorted = site.data.aviation.oko | sort: "shot" | reverse %}{% assign feat = sorted | where: "featured", true %}{% assign rest = sorted | where_exp: "p", "p.featured != true" %}{% assign photos = feat | concat: rest %}
-          {%- for p in photos %}{% include aviation_card.html p=p i=forloop.index n=photos.size %}{% endfor %}
-        </div>
-      </section>
-
-      <section id="iruma-air-base" class="airport-section" data-code="RJTJ" data-code-sub="Iruma AB" aria-labelledby="iruma-air-base-heading">
-        <div class="airport-header">
-          <div>
-            <h3 id="iruma-air-base-heading" class="airport-name">🇯🇵 Iruma Air Base</h3>
-            <p class="airport-meta">RJTJ / N/A</p>
-          </div>
-        </div>
-        <p class="airport-description">
-          A Japan Air Self-Defense Force base in Saitama, known for military transport aircraft, training activity, and airshow-style viewing opportunities.
-        </p>
-        <div class="photo-grid">
-          {% assign sorted = site.data.aviation.rjtj | sort: "shot" | reverse %}{% assign feat = sorted | where: "featured", true %}{% assign rest = sorted | where_exp: "p", "p.featured != true" %}{% assign photos = feat | concat: rest %}
-          {%- for p in photos %}{% include aviation_card.html p=p i=forloop.index n=photos.size %}{% endfor %}
-        </div>
-      </section>
-
-      <section id="zggg" class="airport-section" data-code="CAN" data-code-sub="ZGGG &middot; Guangzhou" aria-labelledby="zggg-heading">
-        <div class="airport-header">
-          <div>
-            <h3 id="zggg-heading" class="airport-name">🇨🇳 Guangzhou Baiyun International Airport</h3>
-            <p class="airport-meta">ZGGG / CAN</p>
-          </div>
-        </div>
-        <p class="airport-description">
-          Southern China&rsquo;s main gateway and the hub of China Southern Airlines, with long-haul widebodies arriving from the Middle East, Europe and beyond.
-        </p>
-        <div class="photo-grid">
-          {% assign sorted = site.data.aviation.can | sort: "shot" | reverse %}{% assign feat = sorted | where: "featured", true %}{% assign rest = sorted | where_exp: "p", "p.featured != true" %}{% assign photos = feat | concat: rest %}
-          {%- for p in photos %}{% include aviation_card.html p=p i=forloop.index n=photos.size %}{% endfor %}
-        </div>
-      </section>
+      {%- endfor %}
 
       <div class="portfolio-cta">
         <a
