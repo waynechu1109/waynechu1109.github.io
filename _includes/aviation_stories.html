@@ -1,7 +1,8 @@
 {%- comment %} Every card with a story: line, in page order. The year span runs from the first milestone row
 (first flight, delivery or build) or the first history entry, whichever is earlier, since a jet can fly years
 before it is delivered, to the last history entry or the year
-of the photo, whichever is later, so a jet that is still flying doesn't read as if its story ended {% endcomment -%}
+of the photo, whichever is later, so a jet that is still flying doesn't read as if its story ended. A photo of two jets
+names the one the story is about with story_title and story_aircraft {% endcomment -%}
 {%- include aviation_order.html -%}{%- assign keys = av_order -%}
       <section id="airframe-stories" class="story-section" aria-labelledby="airframe-stories-heading">
         <div class="airport-header story-header">
@@ -34,7 +35,7 @@ of the photo, whichever is later, so a jet that is still flying doesn't read as 
             <span class="story-body">
               <span class="story-years">{{ from }}{% if to != "" and to != from %}&ndash;{{ to }}{% endif %}</span>
               <span class="story-headline">{{ p.story }}</span>
-              <span class="story-meta">{{ p.title }} &middot; {{ p.aircraft }}</span>
+              <span class="story-meta">{{ p.story_title | default: p.title }} &middot; {{ p.story_aircraft | default: p.aircraft }}</span>
               <span class="story-regs"><span class="reg-chip">{{ reg }}</span>{% if now != "" %}<span class="story-arrow" aria-label="later">&rarr;</span><span class="reg-chip">{{ now }}</span>{% endif %}</span>
             </span>
           </a>

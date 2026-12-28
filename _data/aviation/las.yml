@@ -499,3 +499,101 @@
         - ["Aperture", "f/8"]
         - ["Shutter", "1/1000"]
         - ["ISO", "100"]
+
+- img: "las/DSC04921"
+  shot: "2026-12-24 10:35:45"
+  date: "2026-12-24"
+  title: "🇺🇸 United Airlines"
+  aircraft: "Boeing 737-900ER"
+  regs: ["N38443"]
+  alt: "United Airlines Boeing 737-900ER N38443 lifting off at Las Vegas in front of the Resorts World and Encore towers and the Sphere, with Southwest jets at the gates and razor wire blurred in the foreground"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "N38443"]
+        - ["Type", "Boeing 737-900ER"]
+        - ["Variant", "737-924ER"]
+        - ["MSN", "31655"]
+        - ["Line no.", "3393"]
+        - ["Engines", "CFM International CFM56-7B26"]
+        - ["Delivered", "2010-12-21"]
+        - ["Note", "Reportedly delivered in Continental titles, flown from Boeing Field to Orlando, as the merger with United was under way"]
+        - ["Status", "Still flying with United Airlines (seen 2026-12)"]
+      history:
+        - ["2010-12-21", "Delivered new to Continental Airlines"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "218 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/1250"]
+        - ["ISO", "100"]
+
+- img: "las/DSC05055"
+  shot: "2026-12-24 10:47:07"
+  date: "2026-12-24"
+  title: "🇺🇸 Southwest Airlines"
+  aircraft: "Boeing 737 MAX 8"
+  regs: ["N8719Q"]
+  liveries: ["Liberty One"]
+  alt: "Southwest Airlines Boeing 737 MAX 8 N8719Q in the Liberty One American flag livery climbing away from Las Vegas against a clear blue sky"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "N8719Q"]
+        - ["Type", "Boeing 737 MAX 8"]
+        - ["Variant", "737-8"]
+        - ["MSN", "42572"]
+        - ["Line no.", "7020"]
+        - ["Engines", "CFM International LEAP-1B28"]
+        - ["Delivered", "2018-07-20"]
+        - ["Name", "Liberty One"]
+        - ["Livery", "&ldquo;Liberty One&rdquo;, the American flag across the whole jet in the style of Freedom One, with America250 logos for the United States&rsquo; 250th anniversary, since 2026-04"]
+        - ["Note", "ETOPS marked on the nose gear door; one of three flag-liveried Southwest jets in 2026, with Freedom One and Independence One"]
+        - ["Status", "Still flying with Southwest in the Liberty One livery (seen 2026-12)"]
+      history:
+        - ["2018-07-20", "Delivered new to Southwest Airlines"]
+        - ["2026-04", "Unveiled as Liberty One for the America250 celebrations"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "247 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/1250"]
+        - ["ISO", "100"]
+
+- img: "las/DSC05059"
+  shot: "2026-12-24 10:47:11"
+  date: "2026-12-24"
+  title: "🇺🇸 Southwest Airlines"
+  aircraft: "Boeing 737 MAX 8"
+  regs: ["N8719Q"]
+  liveries: ["Liberty One"]
+  alt: "Southwest Airlines Boeing 737 MAX 8 N8719Q in the Liberty One American flag livery banking away from Las Vegas against a deep blue sky, America 250 titles on the nose"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "N8719Q"]
+        - ["Type", "Boeing 737 MAX 8"]
+        - ["Variant", "737-8"]
+        - ["MSN", "42572"]
+        - ["Line no.", "7020"]
+        - ["Engines", "CFM International LEAP-1B28"]
+        - ["Delivered", "2018-07-20"]
+        - ["Name", "Liberty One"]
+        - ["Livery", "&ldquo;Liberty One&rdquo;, the American flag across the whole jet in the style of Freedom One, with America250 logos for the United States&rsquo; 250th anniversary, since 2026-04"]
+        - ["Note", "ETOPS marked on the nose gear door; one of three flag-liveried Southwest jets in 2026, with Freedom One and Independence One"]
+        - ["Status", "Still flying with Southwest in the Liberty One livery (seen 2026-12)"]
+      history:
+        - ["2018-07-20", "Delivered new to Southwest Airlines"]
+        - ["2026-04", "Unveiled as Liberty One for the America250 celebrations"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "379 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/1000"]
+        - ["ISO", "100"]

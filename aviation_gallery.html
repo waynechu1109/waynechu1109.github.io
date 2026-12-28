@@ -337,7 +337,8 @@ header_subtitle: "Selected aircraft photography organized by airport."
         </p>
         <div class="photo-grid">
           {% assign sorted = site.data.aviation[key] | sort: "shot" | reverse %}{% assign feat = sorted | where: "featured", true %}{% assign rest = sorted | where_exp: "p", "p.featured != true" %}{% assign photos = feat | concat: rest %}
-          {%- for p in photos %}{% include aviation_card.html p=p i=forloop.index n=photos.size %}{% endfor %}
+          {%- assign lk = "" %}{% assign p0 = photos | first %}{% if photos.size >= 3 and p0.regs and p0.date.size >= 10 %}{% capture lk %}{{ p0.regs | sort | join: "," }}|{{ p0.date }}{% endcapture %}{% endif %}
+          {%- for p in photos %}{% include aviation_card.html p=p i=forloop.index n=photos.size lead_key=lk %}{% endfor %}
         </div>
       </section>
       {%- endfor %}

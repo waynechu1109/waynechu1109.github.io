@@ -274,6 +274,9 @@
   title: "🇩🇪 Lufthansa / 🇯🇵 ANA"
   aircraft: "Boeing 777-200ER &amp; Boeing 747-8"
   regs: ["JA743A", "D-ABYT"]
+  story_title: "🇯🇵 ANA"
+  story_aircraft: "Boeing 777-200ER"
+  story: "Flew as ANA&rsquo;s C-3PO Star Wars jet for almost nine years from 2017, then went to Taoyuan in January 2026 and came back in plain ANA colors"
   liveries: ["C-3PO Star Wars", "Lufthansa Retro"]
   livery_break: true
   alt: "ANA Boeing 777-200ER in C-3PO Star Wars livery taxiing past the Lufthansa retro-livery Boeing 747-8 at Tokyo Haneda Airport"
