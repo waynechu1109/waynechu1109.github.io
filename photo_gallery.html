@@ -43,10 +43,57 @@ header_subtitle: "Cities, landscapes, and moments worth remembering."
       </script>
       {% include spot_map.html title="Where these were taken" hint="Pick a region, then click a place to jump to its photos." %}
 
+      {%- comment %} one chip per region that has photos, counted here so the numbers never drift from the data {% endcomment %}
+      <nav class="region-chips" aria-label="Show photos from one region">
+        <button type="button" data-region="" aria-pressed="true">All<span class="region-n">{{ pg.photos.size }}</span></button>
+        {%- for r in pg.regions %}
+        {%- assign n = 0 %}{% for p in pg.photos %}{% assign pl = pg.places | where: "id", p.place | first %}{% if pl.region == r.key %}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}
+        {%- if n > 0 %}
+        <button type="button" data-region="{{ r.key }}" aria-pressed="false">{{ r.label }}<span class="region-n">{{ n }}</span></button>
+        {%- endif %}
+        {%- endfor %}
+      </nav>
+
       <div class="scenes-grid">
         {%- for p in pg.photos %}{% include scene_card.html p=p %}{% endfor %}
       </div>
       <script>
+        /* Region chips narrow the grid to one trip's worth of photos. The choice lives in ?region= so a filtered view
+           can be shared, and a map pin, shared link or back button that points at a hidden photo widens the view again */
+        (function () {
+          var bar = document.querySelector('.region-chips');
+          if (!bar) return;
+          var buttons = Array.prototype.slice.call(bar.querySelectorAll('button'));
+          var cards = Array.prototype.slice.call(document.querySelectorAll('.scene-card'));
+          var valid = function (key) { return buttons.some(function (b) { return b.dataset.region === key; }); };
+          function apply(key, push) {
+            if (!valid(key)) key = '';
+            buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.region === key)); });
+            cards.forEach(function (c) { c.hidden = !!key && c.dataset.region !== key; });
+            if (push === undefined) return;
+            var url = new URL(location.href);
+            if (key) url.searchParams.set('region', key); else url.searchParams.delete('region');
+            if (url.href !== location.href) history[push ? 'pushState' : 'replaceState'](null, '', url);
+          }
+          function fromUrl() { apply(new URLSearchParams(location.search).get('region') || ''); }
+          function showHash() {
+            var el = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+            if (el && el.hidden) apply(el.dataset.region, false);
+          }
+          bar.addEventListener('click', function (e) {
+            var b = e.target.closest('button');
+            if (b) apply(b.dataset.region, true);
+          });
+          window.addEventListener('popstate', function () { fromUrl(); showHash(); });
+          window.addEventListener('hashchange', showHash);
+          document.addEventListener('gallery:reveal', function (e) {
+            var hidden = e.detail.filter(function (c) { return c.hidden; });
+            if (hidden.length) apply(hidden[0].dataset.region, true);
+          });
+          fromUrl();
+          showHash();
+        })();
+
         /* the page guesses each landscape at 3:2; a panorama or square crop corrects its row once it loads */
         document.querySelectorAll('.scene-card .photo-image').forEach(function (img) {
           function fit() {

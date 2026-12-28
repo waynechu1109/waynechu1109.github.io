@@ -49,6 +49,8 @@
 
           function goTo(s) {
             if (s.href) { location.hash = s.href; return; }
+            // a page that filters its cards gets the chance to show these before the scroll
+            document.dispatchEvent(new CustomEvent('gallery:reveal', { detail: s.cards }));
             var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
             s.cards[0].scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });
             s.cards.forEach(function (c) {

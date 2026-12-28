@@ -9,6 +9,18 @@
        to its aspect ratio (--r), and the filler after the last card soaks up the spare space in the final
        row so it keeps the target height instead of stretching. The row height is set so three landscapes
        fit across; any taller and a row of two would be stretched well past its neighbours */
+    .region-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+    .region-chips button {
+      display: inline-flex; align-items: center; gap: 7px; padding: 6px 13px; border-radius: 999px; cursor: pointer;
+      font: inherit; font-size: .82rem; font-weight: 600; color: var(--text);
+      background: var(--surface); border: 1px solid var(--border);
+      transition: background .18s ease, color .18s ease, border-color .18s ease;
+    }
+    .region-chips button:hover { background: var(--hover); }
+    .region-chips button[aria-pressed="true"] { color: var(--surface); background: var(--primary-deep); border-color: var(--primary-deep); }
+    .region-n { font-size: .72rem; font-weight: 700; opacity: .6; }
+    .scene-card[hidden] { display: none; }
+
     .scenes-grid {
       --row-h: 220px;
       display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px;

@@ -84,6 +84,7 @@
       font-size: .72rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase;
       color: #f5b82e;
     }
+    .flap-board-links { display: inline-flex; gap: 18px; }
     .flap-board-ig { display: inline-flex; align-items: center; gap: 7px; color: inherit; text-decoration: none; opacity: .75; transition: opacity .18s ease; }
     .flap-board-ig:hover, .flap-board-ig:focus-visible { opacity: 1; text-decoration: underline; text-underline-offset: 3px; }
     .flap-board-ig .icon { width: 12px; height: 12px; fill: currentColor; }
@@ -665,7 +666,17 @@
       border-left: 4px solid var(--photo-glow); border-radius: 12px;
       background: #fff8ed; color: #5c4630;
     }
-    .portfolio-cta { margin-top: 28px; display: flex; justify-content: center; }
+    .portfolio-cta { margin-top: 28px; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    .jetphotos-btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 12px;
+      padding: 13px 22px; border-radius: 999px;
+      font-family: 'Source Sans 3', 'Hiragino Sans GB', 'Microsoft YaHei', 'WenQuanYi Micro Hei', sans-serif;
+      font-size: 15px; font-weight: 700; color: var(--primary-deep); text-decoration: none;
+      background: var(--surface); border: 1px solid var(--border);
+      transition: transform .25s ease, background .25s ease;
+    }
+    .jetphotos-btn:hover { transform: translateY(-2px); background: var(--hover); }
+    .jetphotos-btn .icon { width: 16px; height: 16px; fill: currentColor; }
     .instagram-btn {
       display: inline-flex; align-items: center; justify-content: center; gap: 12px;
       padding: 14px 22px; border-radius: 999px;

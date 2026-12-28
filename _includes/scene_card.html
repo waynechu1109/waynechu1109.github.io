@@ -1,10 +1,11 @@
 {%- assign p = include.p -%}
 {%- assign base = "media/gallery/photo_gallery/" | append: p.img -%}
+{%- assign pl = site.data.photo_gallery.places | where: "id", p.place | first -%}
 {%- assign w = p.widths | default: site.data.photo_gallery.default_widths -%}
 {%- comment %} files are cut to 1280 on the long edge, so a portrait's middle width gives its ratio;
 landscapes are taken as 3:2 until the image loads and the script reads its real size {% endcomment -%}
 {%- if p.widths %}{% assign r = w[1] | times: 1.0 | divided_by: 1280 | round: 4 %}{% else %}{% assign r = p.ratio | default: 1.5 %}{% endif -%}
-        <article class="scene-card" id="p-{{ p.img | replace: '/', '-' }}" data-place="{{ p.place }}" style="--r: {{ r }}">
+        <article class="scene-card" id="p-{{ p.img | replace: '/', '-' }}" data-place="{{ p.place }}" data-region="{{ pl.region }}" style="--r: {{ r }}">
           <img
             src="{{ base }}-1280.jpg"
             srcset="{{ base }}-640.jpg {{ w[0] }}w, {{ base }}-1280.jpg {{ w[1] }}w, {{ base }}-2560.jpg {{ w[2] }}w"
