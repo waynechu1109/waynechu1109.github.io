@@ -1,0 +1,342 @@
+- img: "las/DSC04744"
+  shot: "2026-12-24 10:08:24"
+  date: "2026-12-24"
+  title: "🇺🇸 Allegiant Air"
+  aircraft: "Airbus A319"
+  regs: ["N313NV"]
+  alt: "Allegiant Air Airbus A319 N313NV climbing out of Harry Reid International Airport past the control tower, its gear still retracting and engine haze rippling the tower behind"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "N313NV"]
+        - ["Type", "Airbus A319"]
+        - ["Variant", "A319-111"]
+        - ["MSN", "2300"]
+        - ["Engines", "CFM International CFM56-5B5/P"]
+        - ["First flight", "2004-09-10"]
+        - ["Delivered", "2004-10-15"]
+        - ["Note", "Flew for easyJet as G-EZEW for 13 years before joining Allegiant"]
+        - ["Status", "Still flying with Allegiant Air (seen 2026-12)"]
+      history:
+        - ["2004-10-15", "Delivered new to easyJet as G-EZEW"]
+        - ["2016-06-30", "Its crew retracted the flaps instead of the gear after takeoff from Bristol, an AAIB serious incident with no injuries"]
+        - ["2017-11", "Withdrawn by easyJet"]
+        - ["2018-03-12", "Entered service with Allegiant Air as N313NV"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "352 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/1250"]
+        - ["ISO", "100"]
+
+- img: "las/DSC04777"
+  shot: "2026-12-24 10:09:37"
+  date: "2026-12-24"
+  title: "🇺🇸 United Airlines"
+  aircraft: "Boeing 737-800"
+  regs: ["N24202"]
+  alt: "United Airlines Boeing 737-800 N24202 climbing out of Las Vegas above the Resorts World and Encore towers and the top of the Sphere, with the desert mountains behind"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "N24202"]
+        - ["Type", "Boeing 737-800"]
+        - ["Variant", "737-824"]
+        - ["MSN", "30429"]
+        - ["Engines", "CFM International CFM56-7B"]
+        - ["Delivered", "2000-06"]
+        - ["Note", "Built for Continental Airlines; fitted with winglets"]
+        - ["Status", "Still flying with United Airlines (seen 2026-12)"]
+      history:
+        - ["2000-06", "Delivered new to Continental Airlines"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "244 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/1250"]
+        - ["ISO", "100"]
+
+- img: "las/DSC04939"
+  shot: "2026-12-24 10:35:50"
+  date: "2026-12-24"
+  title: "🇺🇸 United Airlines"
+  aircraft: "Boeing 737-900ER"
+  regs: ["N38443"]
+  alt: "United Airlines Boeing 737-900ER N38443 climbing out of Las Vegas in front of the gold glass of the Mandalay Bay and W hotel towers, engine haze streaking the facade"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "N38443"]
+        - ["Type", "Boeing 737-900ER"]
+        - ["Variant", "737-924ER"]
+        - ["MSN", "31655"]
+        - ["Line no.", "3393"]
+        - ["Engines", "CFM International CFM56-7B26"]
+        - ["Delivered", "2010-12-21"]
+        - ["Note", "Reportedly delivered in Continental titles, flown from Boeing Field to Orlando, as the merger with United was under way"]
+        - ["Status", "Still flying with United Airlines (seen 2026-12)"]
+      history:
+        - ["2010-12-21", "Delivered new to Continental Airlines"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "315 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/1250"]
+        - ["ISO", "100"]
+
+- img: "las/DSC05017"
+  shot: "2026-12-24 10:46:15"
+  date: "2026-12-24"
+  title: "🇺🇸 Southwest Airlines"
+  aircraft: "Boeing 737-800"
+  regs: ["N8646B"]
+  liveries: ["Nevada One"]
+  alt: "Southwest Airlines Boeing 737-800 N8646B in the blue Nevada One state flag livery, with sagebrush and Battle Born banner, climbing above the Las Vegas control tower"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "N8646B"]
+        - ["Type", "Boeing 737-800"]
+        - ["Variant", "737-8H4"]
+        - ["MSN", "36935"]
+        - ["Line no.", "5042"]
+        - ["Engines", "CFM International CFM56-7B27E"]
+        - ["Delivered", "2014-08"]
+        - ["Livery", "&ldquo;Nevada One&rdquo;, the Nevada state flag with its star, sagebrush and Battle Born banner, since 2023-05; the second Southwest jet to wear it, after 737-700 N727SW"]
+        - ["Status", "Still flying with Southwest in the Nevada One livery (seen 2026-12)"]
+      history:
+        - ["2014-08", "Delivered new to Southwest Airlines"]
+        - ["2023-05", "Repainted into Nevada One, taking over the scheme from N727SW, retired in 2022"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "291 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/1250"]
+        - ["ISO", "100"]
+
+- img: "las/DSC05049-Duplicate"
+  shot: "2026-12-24 10:47:02"
+  date: "2026-12-24"
+  title: "🇺🇸 Southwest Airlines"
+  aircraft: "Boeing 737 MAX 8"
+  regs: ["N8719Q"]
+  liveries: ["Liberty One"]
+  alt: "Southwest Airlines Boeing 737 MAX 8 N8719Q in an American flag livery with America 250 titles climbing out of Las Vegas past the control tower, engine haze rippling the tower"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "N8719Q"]
+        - ["Type", "Boeing 737 MAX 8"]
+        - ["Variant", "737-8"]
+        - ["MSN", "42572"]
+        - ["Line no.", "7020"]
+        - ["Engines", "CFM International LEAP-1B28"]
+        - ["Delivered", "2018-07-20"]
+        - ["Name", "Liberty One"]
+        - ["Livery", "&ldquo;Liberty One&rdquo;, the American flag across the whole jet in the style of Freedom One, with America250 logos for the United States&rsquo; 250th anniversary, since 2026-04"]
+        - ["Note", "ETOPS marked on the nose gear door; one of three flag-liveried Southwest jets in 2026, with Freedom One and Independence One"]
+        - ["Status", "Still flying with Southwest in the Liberty One livery (seen 2026-12)"]
+      history:
+        - ["2018-07-20", "Delivered new to Southwest Airlines"]
+        - ["2026-04", "Unveiled as Liberty One for the America250 celebrations"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "303 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/1250"]
+        - ["ISO", "100"]
+
+- img: "las/DSC05138"
+  shot: "2026-12-24 11:05:38"
+  date: "2026-12-24"
+  title: "🇺🇸 Alaska Airlines"
+  aircraft: "Boeing 737 MAX 9"
+  regs: ["N731AL"]
+  alt: "Alaska Airlines Boeing 737 MAX 9 N731AL climbing out of Harry Reid International Airport in front of the tall control tower, with the terminal, palm trees and desert mountains below"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "N731AL"]
+        - ["Type", "Boeing 737 MAX 9"]
+        - ["Variant", "737-9"]
+        - ["MSN", "67811"]
+        - ["Line no.", "9100"]
+        - ["Engines", "CFM International LEAP-1B28"]
+        - ["Note", "&ldquo;ETOPS 731-MAX9&rdquo; on the nose gear door; flew Honolulu to Seattle three days after this photo"]
+        - ["Status", "Still flying with Alaska Airlines (seen 2026-12)"]
+      history:
+        - ["2025-05-30", "Registered to Alaska Airlines"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "279 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/1250"]
+        - ["ISO", "100"]
+
+- img: "las/DSC04505"
+  shot: "2026-12-24 09:53:08"
+  date: "2026-12-24"
+  title: "🇺🇸 Southwest Airlines"
+  aircraft: "Boeing 737 MAX 8"
+  regs: ["N1801U"]
+  alt: "Southwest Airlines Boeing 737 MAX 8 N1801U in Heart livery climbing out of Las Vegas past the Strat tower, with high-rises below and the Spring Mountains behind"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "N1801U"]
+        - ["Type", "Boeing 737 MAX 8"]
+        - ["Variant", "737-8"]
+        - ["MSN", "60223"]
+        - ["Line no.", "7424"]
+        - ["Engines", "CFM International LEAP-1B28B"]
+        - ["First flight", "2019"]
+        - ["Delivered", "2022-07-26"]
+        - ["Note", "Built in 2019 for SpiceJet as VT-MXL, which never took it; the first of 11 such SpiceJet jets Southwest took on as N1801U to N1811U"]
+        - ["Status", "Still flying with Southwest Airlines (seen 2026-12)"]
+      history:
+        - ["2019", "First flew as VT-MXL for SpiceJet, which never took delivery"]
+        - ["2022-03-09", "Reportedly flew back to Boeing Field after a repaint into Southwest colors, still wearing a SpiceJet rudder"]
+        - ["2022-07-26", "Delivered to Southwest Airlines"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "218 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/1250"]
+        - ["ISO", "100"]
+
+- img: "las/DSC04673"
+  shot: "2026-12-24 10:04:45"
+  date: "2026-12-24"
+  title: "🇺🇸 Frontier Airlines"
+  aircraft: "Airbus A320neo"
+  regs: ["N363FR"]
+  alt: "Frontier Airlines Airbus A320neo N363FR with a beaver on its tail climbing out of Las Vegas over the control tower, engine haze rippling the tower and a desert ridge behind"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "N363FR"]
+        - ["Type", "Airbus A320neo"]
+        - ["Variant", "A320-251N"]
+        - ["MSN", "9260"]
+        - ["Engines", "CFM International LEAP-1A26"]
+        - ["First flight", "2019-11-05"]
+        - ["Delivered", "2019-11-14"]
+        - ["Name", "Ward the Beaver"]
+        - ["Note", "Built at Airbus&rsquo; Mobile, Alabama plant under test registration F-WZMV; registered to Bank of Utah as trustee for its lessor"]
+        - ["Status", "Still flying with Frontier Airlines (seen 2026-12)"]
+      history:
+        - ["2019-11-05", "First flight at Mobile as F-WZMV"]
+        - ["2019-11-14", "Delivered new to Frontier Airlines"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "348 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/1000"]
+        - ["ISO", "100"]
+
+- img: "las/DSC04876"
+  shot: "2026-12-24 10:27:56"
+  date: "2026-12-24"
+  title: "🇺🇸 Southwest Airlines"
+  aircraft: "Boeing 737-700"
+  regs: ["N469WN"]
+  alt: "Southwest Airlines Boeing 737-700 N469WN in Heart livery banking hard after takeoff from Las Vegas against a deep blue sky, a contrail running below it"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "N469WN"]
+        - ["Type", "Boeing 737-700"]
+        - ["Variant", "737-7H4"]
+        - ["MSN", "33859"]
+        - ["Line no.", "1525"]
+        - ["Engines", "CFM International CFM56-7B"]
+        - ["Built", "2004"]
+        - ["Note", "Built new for Southwest; part of the 737-700 fleet Southwest is phasing out, with no date given for this one"]
+        - ["Status", "Still flying with Southwest Airlines (seen 2026-12)"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "330 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/640"]
+        - ["ISO", "100"]
+
+- img: "las/DSC04605"
+  shot: "2026-12-24 09:58:53"
+  date: "2026-12-24"
+  title: "🇺🇸 Frontier Airlines"
+  aircraft: "Airbus A320neo"
+  regs: ["N434FR"]
+  alt: "Frontier Airlines Airbus A320neo N434FR with a puffin on its tail taxiing at Harry Reid International Airport, the terminal and the brown desert mountains behind, razor wire blurred in the foreground"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "N434FR"]
+        - ["Type", "Airbus A320neo"]
+        - ["Variant", "A320-271N"]
+        - ["MSN", "13015"]
+        - ["Engines", "Pratt &amp; Whitney PW1127GA-JM"]
+        - ["First flight", "2025-12-11"]
+        - ["Delivered", "2026-01-17"]
+        - ["Name", "Paxton the Puffin, a name first carried by Frontier A320 N218FR"]
+        - ["Note", "Built in Toulouse under test registration F-WWBB"]
+        - ["Status", "Still flying with Frontier Airlines (seen 2026-12)"]
+      history:
+        - ["2025-12-11", "First flight at Toulouse as F-WWBB"]
+        - ["2026-01-17", "Delivered to Frontier, ferried from Toulouse to Tampa via Goose Bay"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "291 mm"]
+        - ["Aperture", "f/9"]
+        - ["Shutter", "1/800"]
+        - ["ISO", "100"]
+
+- img: "las/DSC05086"
+  shot: "2026-12-24 10:51:49"
+  date: "2026-12-24"
+  title: "🇺🇸 Breeze Airways"
+  aircraft: "Airbus A220-300"
+  regs: ["N249BZ"]
+  alt: "Breeze Airways Airbus A220-300, fleet number 249, taxiing at Harry Reid International Airport in its blue livery, with layered desert mountains behind and an American Airlines jet rolling past in the heat haze"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "N249BZ"]
+        - ["Type", "Airbus A220-300"]
+        - ["Variant", "BD-500-1A11"]
+        - ["MSN", "55345"]
+        - ["Engines", "Pratt &amp; Whitney PW1521G"]
+        - ["Delivered", "2025-05"]
+        - ["Fleet no.", "249, on the nose gear door; Breeze&rsquo;s fleet numbers reportedly follow the registration digits"]
+        - ["Note", "Built at Airbus&rsquo; Mobile, Alabama plant under test registration C-GPQR"]
+        - ["Status", "Still flying with Breeze Airways (seen 2026-12)"]
+      history:
+        - ["2025-04", "Reportedly first flew at Mobile as C-GPQR"]
+        - ["2025-05", "Delivered new to Breeze Airways"]
+    - group: "Photo"
+      rows:
+        - ["Camera", "Sony α6700"]
+        - ["Lens", "FE 100-400mm F4.5-5.6 GM OSS"]
+        - ["Focal", "303 mm"]
+        - ["Aperture", "f/8"]
+        - ["Shutter", "1/800"]
+        - ["ISO", "100"]

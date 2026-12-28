@@ -23,6 +23,7 @@ places:
   - { id: "stanford", label: "Stanford", name: "Stanford, CA", region: "ca", lat: 37.4275, lng: -122.1697 }
   - { id: "santa-monica", label: "Santa Monica", name: "Santa Monica, CA", region: "ca", lat: 34.0094, lng: -118.4973 }
   - { id: "petco-park", label: "Petco Park", name: "Petco Park, San Diego", region: "ca", lat: 32.7073, lng: -117.1566 }
+  - { id: "badwater-basin", label: "Badwater Basin", name: "Badwater Basin, Death Valley", region: "ca", lat: 36.2302, lng: -116.7670 }
   - { id: "sf-bay", label: "Bay Area", name: "San Francisco Bay Area, from the air", region: "ca", lat: 37.55, lng: -122.15 }
   - { id: "san-francisco", label: "San Francisco", name: "San Francisco, CA", region: "ca", lat: 37.7749, lng: -122.4194 }
   - { id: "oracle-park", label: "Oracle Park", name: "Oracle Park, San Francisco", region: "ca", lat: 37.7786, lng: -122.3893 }
@@ -34,6 +35,33 @@ places:
   - { id: "himeji", label: "Himeji", name: "Himeji, Japan", region: "jp", lat: 34.8394, lng: 134.6939 }
 
 photos:
+  - img: "badwater_basin/DSC05651-2"
+    place: "badwater-basin"
+    title: "🇺🇸 Panamint Range from Badwater Basin"
+    date: "2026-12-26"
+    widths: [426, 853, 1707]
+    alt: "Wisps of cirrus fanning out across a deep blue sky above the dark silhouette of the Panamint Range after the sun has set behind it, seen from Badwater Basin"
+    exif:
+      - ["Camera", "Sony α6700"]
+      - ["Lens", "FE 20mm F1.8 G"]
+      - ["Focal", "20 mm"]
+      - ["Aperture", "f/4"]
+      - ["Shutter", "1/1600"]
+      - ["ISO", "100"]
+
+  - img: "badwater_basin/DSC05608"
+    place: "badwater-basin"
+    title: "🇺🇸 Badwater Basin, Death Valley"
+    date: "2026-12-26"
+    alt: "A worn trail leading straight out across the Badwater Basin salt flats toward the low sun bursting into a starburst over the snow-dusted Panamint Range, under streaks of cirrus"
+    exif:
+      - ["Camera", "Sony α6700"]
+      - ["Lens", "FE 20mm F1.8 G"]
+      - ["Focal", "20 mm"]
+      - ["Aperture", "f/13"]
+      - ["Shutter", "1/200"]
+      - ["ISO", "100"]
+
   - img: "sf_bay/DSC04453"
     place: "sf-bay"
     title: "🇺🇸 Bay Area at dawn, from the air"

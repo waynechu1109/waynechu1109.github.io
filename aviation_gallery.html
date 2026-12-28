@@ -165,6 +165,7 @@ header_subtitle: "Selected aircraft photography organized by airport."
             { "key": "jp", "label": "🇯🇵 Tokyo area" },
             { "key": "ak", "label": "🇺🇸 Alaska" },
             { "key": "hi", "label": "🇺🇸 Hawaii" },
+            { "key": "lv", "label": "🇺🇸 Las Vegas" },
             { "key": "cn", "label": "🇨🇳 Guangzhou" }
           ],
           "spots": [
@@ -177,6 +178,7 @@ header_subtitle: "Selected aircraft photography organized by airport."
             { "label": "Overhead", "name": "Overhead, Stanford", "region": "us", "lat": 37.4275, "lng": -122.1697, "cards": "#overhead .photo-card", "href": "overhead" },
             { "label": "Chena", "name": "Chena Hot Springs Resort", "region": "ak", "lat": 65.0531, "lng": -146.0566, "cards": "#chena-hot-springs .photo-card", "href": "chena-hot-springs" },
             { "label": "KOA", "name": "Ellison Onizuka Kona International Airport", "region": "hi", "lat": 19.7388, "lng": -156.0456, "cards": "#phko .photo-card", "href": "phko" },
+            { "label": "LAS", "name": "Harry Reid International Airport", "region": "lv", "lat": 36.084, "lng": -115.1537, "cards": "#klas .photo-card", "href": "klas" },
             { "label": "HND", "name": "Tokyo Haneda Airport", "region": "jp", "lat": 35.5523, "lng": 139.7797, "cards": "#rjtt .photo-card", "href": "rjtt" },
             { "label": "NRT", "name": "Narita International Airport", "region": "jp", "lat": 35.7647, "lng": 140.3864, "cards": "#rjaa .photo-card", "href": "rjaa" },
             { "label": "OKO", "name": "Yokota Air Base", "region": "jp", "lat": 35.7485, "lng": 139.3485, "cards": "#rjty .photo-card", "href": "rjty" },
@@ -287,6 +289,7 @@ header_subtitle: "Selected aircraft photography organized by airport."
         <a href="#overhead" class="resource-btn">🇺🇸 Overhead</a>
         <a href="#chena-hot-springs" class="resource-btn">🇺🇸 Chena Hot Springs</a>
         <a href="#phko" class="resource-btn">🇺🇸 PHKO / KOA</a>
+        <a href="#klas" class="resource-btn">🇺🇸 KLAS / LAS</a>
         <a href="#rjtt" class="resource-btn">🇯🇵 RJTT / HND</a>
         <a href="#rjaa" class="resource-btn">🇯🇵 RJAA / NRT</a>
         <a href="#rjty" class="resource-btn">🇯🇵 RJTY / OKO</a>
@@ -471,6 +474,22 @@ header_subtitle: "Selected aircraft photography organized by airport."
         </p>
         <div class="photo-grid">
           {% assign sorted = site.data.aviation.koa | sort: "shot" | reverse %}{% assign feat = sorted | where: "featured", true %}{% assign rest = sorted | where_exp: "p", "p.featured != true" %}{% assign photos = feat | concat: rest %}
+          {%- for p in photos %}{% include aviation_card.html p=p i=forloop.index n=photos.size %}{% endfor %}
+        </div>
+      </section>
+
+      <section id="klas" class="airport-section" data-code="LAS" data-code-sub="KLAS &middot; Las Vegas" aria-labelledby="klas-heading">
+        <div class="airport-header">
+          <div>
+            <h3 id="klas-heading" class="airport-name">🇺🇸 Harry Reid International Airport</h3>
+            <p class="airport-meta">KLAS / LAS</p>
+          </div>
+        </div>
+        <p class="airport-description">
+          Las Vegas&rsquo; airport at the south end of the Strip, where departures climb past the control tower and the casino towers with the desert mountains behind.
+        </p>
+        <div class="photo-grid">
+          {% assign sorted = site.data.aviation.las | sort: "shot" | reverse %}{% assign feat = sorted | where: "featured", true %}{% assign rest = sorted | where_exp: "p", "p.featured != true" %}{% assign photos = feat | concat: rest %}
           {%- for p in photos %}{% include aviation_card.html p=p i=forloop.index n=photos.size %}{% endfor %}
         </div>
       </section>
