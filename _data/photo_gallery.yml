@@ -13,6 +13,8 @@ regions:
 
 # Map pins; each photo's "place" must match one of these ids.
 places:
+  - { id: "valley-of-fire", label: "Valley of Fire", name: "Valley of Fire State Park, NV", region: "nv", lat: 36.4308, lng: -114.5134 }
+  - { id: "fremont-street", label: "Fremont Street", name: "Fremont Street, Downtown Las Vegas", region: "nv", lat: 36.1708, lng: -115.1440 }
   - { id: "hoover-dam", label: "Hoover Dam", name: "Hoover Dam, Nevada and Arizona", region: "nv", lat: 36.0161, lng: -114.7377 }
   - { id: "laniakea-beach", label: "Laniakea Beach", name: "Laniakea Beach, Oahu", region: "hi", lat: 21.6187, lng: -158.0853 }
   - { id: "diamond-head", label: "Diamond Head", name: "Diamond Head, Honolulu", region: "hi", lat: 21.2614, lng: -157.8056 }
@@ -25,6 +27,7 @@ places:
   - { id: "stanford", label: "Stanford", name: "Stanford, CA", region: "ca", lat: 37.4275, lng: -122.1697 }
   - { id: "santa-monica", label: "Santa Monica", name: "Santa Monica, CA", region: "ca", lat: 34.0094, lng: -118.4973 }
   - { id: "petco-park", label: "Petco Park", name: "Petco Park, San Diego", region: "ca", lat: 32.7073, lng: -117.1566 }
+  - { id: "zabriskie-point", label: "Zabriskie Point", name: "Zabriskie Point, Death Valley", region: "ca", lat: 36.4202, lng: -116.8100 }
   - { id: "badwater-basin", label: "Badwater Basin", name: "Badwater Basin, Death Valley", region: "ca", lat: 36.2302, lng: -116.7670 }
   - { id: "sf-bay", label: "Bay Area", name: "San Francisco Bay Area, from the air", region: "ca", lat: 37.55, lng: -122.15 }
   - { id: "san-francisco", label: "San Francisco", name: "San Francisco, CA", region: "ca", lat: 37.7749, lng: -122.4194 }
@@ -64,6 +67,32 @@ photos:
       - ["Shutter", "1/200"]
       - ["ISO", "100"]
 
+  - img: "zabriskie_point/DSC05548"
+    place: "zabriskie-point"
+    title: "🇺🇸 Zabriskie Point, Death Valley"
+    date: "2026-12-26"
+    alt: "The eroded golden badlands of Zabriskie Point in afternoon light, the sharp peak of Manly Beacon on the left and the Panamint Range across Death Valley behind under thin cirrus"
+    exif:
+      - ["Camera", "Sony α6700"]
+      - ["Lens", "FE 20mm F1.8 G"]
+      - ["Focal", "20 mm"]
+      - ["Aperture", "f/4.5"]
+      - ["Shutter", "1/1250"]
+      - ["ISO", "100"]
+
+  - img: "valley_of_fire/DSC05412"
+    place: "valley-of-fire"
+    title: "🇺🇸 Valley of Fire, Nevada"
+    date: "2026-12-25"
+    alt: "Black-and-white close view of wind-carved sandstone at Valley of Fire, smooth rounded boulders and fine bedding lines folding into one another with deep shadow in the hollows"
+    exif:
+      - ["Camera", "Sony α6700"]
+      - ["Lens", "FE 20mm F1.8 G"]
+      - ["Focal", "20 mm"]
+      - ["Aperture", "f/4.5"]
+      - ["Shutter", "1/125"]
+      - ["ISO", "100"]
+
   - img: "hoover_dam/DSC05266"
     place: "hoover-dam"
     title: "🇺🇸 Hoover Dam"
@@ -76,6 +105,19 @@ photos:
       - ["Focal", "20 mm"]
       - ["Aperture", "f/4.5"]
       - ["Shutter", "1/160"]
+      - ["ISO", "100"]
+
+  - img: "fremont_street/DSC04485"
+    place: "fremont-street"
+    title: "🇺🇸 Fremont Street, Downtown Las Vegas"
+    date: "2026-12-23"
+    alt: "A Welcome to Fabulous Downtown Las Vegas sign off Fremont Street, in the style of the famous Strip sign, with its row of lettered bulbs, mounted on a steel structure with red mesh panels, seen from below"
+    exif:
+      - ["Camera", "Sony α6700"]
+      - ["Lens", "FE 20mm F1.8 G"]
+      - ["Focal", "20 mm"]
+      - ["Aperture", "f/4"]
+      - ["Shutter", "1/200"]
       - ["ISO", "100"]
 
   - img: "sf_bay/DSC04453"
