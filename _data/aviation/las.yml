@@ -597,3 +597,35 @@
         - ["Aperture", "f/8"]
         - ["Shutter", "1/1000"]
         - ["ISO", "100"]
+
+- img: "las/N8936Q_LAS"
+  video: "las/videos/N8936Q_LAS-720.mp4"
+  shot: "2026-12-24 ~01"
+  place_last: true
+  date: "2026-12-24"
+  title: "🇺🇸 Southwest Airlines"
+  aircraft: "Boeing 737 MAX 8"
+  regs: ["N8936Q"]
+  alt: "Southwest Airlines Boeing 737 MAX 8 N8936Q followed through its takeoff at Las Vegas, from the roll past the terminal to rotation and the climb into a clear sky"
+  details:
+    - group: "Aircraft"
+      rows:
+        - ["Registration", "N8936Q"]
+        - ["Type", "Boeing 737 MAX 8"]
+        - ["Variant", "737-8"]
+        - ["MSN", "68459"]
+        - ["Line no.", "9030"]
+        - ["Engines", "CFM International LEAP-1B28"]
+        - ["First flight", "2024-12"]
+        - ["Delivered", "2025-01"]
+        - ["Note", "Reportedly one of three Southwest MAX 8s that first flew days after Boeing restarted 737 MAX production following its machinists&rsquo; strike in late 2024"]
+        - ["Status", "Still flying with Southwest Airlines (seen 2026-12)"]
+      history:
+        - ["2024-12", "First flight, Renton to Boeing Field"]
+        - ["2025-01", "Delivered new to Southwest Airlines, flown from Boeing Field to Phoenix"]
+    - group: "Photo"
+      rows:
+        - ["Format", "Video clip, takeoff follow montage"]
+        - ["Length", "12 s loop"]
+        - ["Frame rate", "60 fps"]
+        - ["Resolution", "1920&times;1080 (16:9)"]

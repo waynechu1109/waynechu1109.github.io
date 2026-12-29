@@ -33,7 +33,8 @@
       "contentUrl": {{ img | append: "-2560.jpg" | jsonify }},
       "thumbnailUrl": {{ img | append: "-640.jpg" | jsonify }},
       "url": {{ page_url | append: "#p-" | append: anchor | jsonify }},
-      "dateCreated": {{ p.shot | replace: " ", "T" | jsonify }},
+      {%- comment %} a shot time marked with ~ is only approximate, so the structured data falls back to the date {% endcomment %}
+      "dateCreated": {% if p.shot contains "~" %}{{ p.date | jsonify }}{% else %}{{ p.shot | replace: " ", "T" | jsonify }}{% endif %},
       "contentLocation": { "@type": "Place", "name": {% include ld_text.html t=where %} },
       "keywords": {% include ld_text.html t=keywords %},
       "creator": { "@type": "Person", "name": "Wei-Teng (Wayne) Chu" },

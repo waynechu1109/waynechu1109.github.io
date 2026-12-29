@@ -320,7 +320,8 @@ header_subtitle: "Selected aircraft photography organized by airport."
            time ("2025-01-17 14:28:00"); sections sort on it, newest first, so
            entries can go anywhere in the file.
         3. Add "featured: true" to pin a photo as the section's large lead card;
-           otherwise the newest photo leads.
+           otherwise the newest photo leads. "place_last: true" sends a card
+           to the end of its section instead.
         4. "regs" and "liveries" become the chips; "details" groups become the
            Aircraft / Photo lists and the lightbox boarding pass.
       -->
@@ -336,7 +337,7 @@ header_subtitle: "Selected aircraft photography organized by airport."
           {{ sec.description }}
         </p>
         <div class="photo-grid">
-          {% assign sorted = site.data.aviation[key] | sort: "shot" | reverse %}{% assign feat = sorted | where: "featured", true %}{% assign rest = sorted | where_exp: "p", "p.featured != true" %}{% assign photos = feat | concat: rest %}
+          {% assign sorted = site.data.aviation[key] | sort: "shot" | reverse %}{% assign feat = sorted | where: "featured", true %}{% assign tail = sorted | where: "place_last", true %}{% assign rest = sorted | where_exp: "p", "p.featured != true and p.place_last != true" %}{% assign photos = feat | concat: rest | concat: tail %}
           {%- assign lk = "" %}{% assign p0 = photos | first %}{% if photos.size >= 3 and p0.regs and p0.date.size >= 10 %}{% capture lk %}{{ p0.regs | sort | join: "," }}|{{ p0.date }}{% endcapture %}{% endif %}
           {%- for p in photos %}{% include aviation_card.html p=p i=forloop.index n=photos.size lead_key=lk %}{% endfor %}
         </div>
