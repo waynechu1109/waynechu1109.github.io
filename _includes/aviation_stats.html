@@ -34,9 +34,10 @@ owners left out), and airports are the sections on this page. {% endcomment -%}
           {%- endfor %}
           {%- assign ranked = ranked | sort | reverse %}
           {%- for r in ranked %}{% assign i = r | split: "~" | last | plus: 0 %}{% assign m = site.data.manufacturers[i] %}{% assign pre = m.prefix | append: " " %}
-          <p class="spot-maker">{% if m.logo %}<img src="media/gallery/aviation_gallery/makers/{{ m.logo }}" alt="{{ m.name }}" loading="lazy"{% if m.height %} style="height: {{ m.height }}px"{% endif %}>{% else %}<span>{{ m.name }}</span>{% endif %}</p>
+          <p class="spot-maker">{% if m.logo %}<img src="media/gallery/aviation_gallery/makers/{{ m.logo }}" alt="{{ m.name }}" loading="lazy"{% if m.height %} style="height: {{ m.height }}px"{% endif %}{% assign ext = m.logo | split: "." | last %}{% if ext == "jpg" %} class="is-boxed"{% endif %}>{% else %}<span>{{ m.name }}</span>{% endif %}</p>
             {%- for x in types %}{% assign head = x | slice: 0, pre.size %}{% if head == pre %}<button type="button" data-type="{{ x }}">{{ x | remove_first: pre }}</button>{% endif %}{% endfor %}
           {%- endfor %}
+          <p class="spot-stat-credit">Maker logos from Wikimedia Commons, public domain except the AIDC logo (CC BY-SA 4.0).</p>
         </div>
         <div class="spot-stat-list" id="stat-list-airlines" hidden>
           {%- for x in airlines %}{% assign logo = site.data.airline_logos[x] %}<button type="button" data-airline="{{ x }}">
