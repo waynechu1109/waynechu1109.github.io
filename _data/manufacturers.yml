@@ -1,7 +1,8 @@
 # Manufacturers for grouping the Types list in the stats card. A type joins the first group whose prefix starts its
 # name. Logos are public domain wordmarks from Wikimedia Commons (AIDC's is CC BY-SA 4.0, credited on the page), copied
 # into media/gallery/aviation_gallery/makers/;
-# groups without one show their name. "height" enlarges a wordmark that reads small at the default 18 px.
+# groups without one show their name. "height" enlarges a wordmark that reads small at the default 18 px; "boxed" marks a logo on a solid
+# background, which keeps its colours on a white disc in dark mode instead of being inverted.
 - { name: "Airbus", prefix: "Airbus", logo: "airbus.svg" }
 - { name: "Boeing", prefix: "Boeing", logo: "boeing.svg", height: 26 }
 - { name: "Embraer", prefix: "Embraer", logo: "embraer.svg" }
@@ -13,7 +14,7 @@
 - { name: "Douglas", prefix: "Douglas", logo: "douglas.svg", height: 34 }
 - { name: "Bell", prefix: "Bell", logo: "bell.svg", height: 28 }
 - { name: "Kawasaki", prefix: "Kawasaki", logo: "kawasaki.svg", height: 16 }
-- { name: "AIDC", prefix: "AIDC", logo: "aidc.jpg", height: 34 }
+- { name: "AIDC", prefix: "AIDC", logo: "aidc.png", height: 34, boxed: true }
 - { name: "Aero Vodochody", prefix: "Aero", logo: "aero-vodochody.svg", height: 20 }
 - { name: "Fokker", prefix: "Fokker" }
 - { name: "NAMC", prefix: "NAMC", logo: "namc.png", height: 34 }
