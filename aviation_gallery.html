@@ -294,6 +294,7 @@ header_subtitle: "Selected aircraft photography organized by airport."
           <button type="button" data-filter="airliner" aria-pressed="false">Airliners</button>
           <button type="button" data-filter="military" aria-pressed="false">Military</button>
           <button type="button" data-filter="retired" aria-pressed="false">Retired or moved on</button>
+          <button type="button" data-filter="video" aria-pressed="false">Videos</button>
         </div>
         <div class="photo-browse">
           <select id="browse-airline" aria-label="Browse by airline or operator"><option value="">All airlines &amp; operators</option></select>
@@ -685,7 +686,8 @@ header_subtitle: "Selected aircraft photography organized by airport."
             squashed: squash(text.join(' ')),
             livery: !!card.querySelector('.livery-tag'),
             military: MILITARY.test(title),
-            gone: /retired|moved/.test(card.dataset.status || '')
+            gone: /retired|moved/.test(card.dataset.status || ''),
+            video: !!card.querySelector('.has-video')
           });
         });
       });
@@ -998,7 +1000,8 @@ header_subtitle: "Selected aircraft photography organized by airport."
             || (filter === 'livery' && it.livery)
             || (filter === 'military' && it.military)
             || (filter === 'airliner' && !it.military)
-            || (filter === 'retired' && it.gone);
+            || (filter === 'retired' && it.gone)
+            || (filter === 'video' && it.video);
           if (ok && airlineSelect.value) ok = it.airlines.indexOf(airlineSelect.value) !== -1;
           if (ok && typeSelect.value) ok = it.types.indexOf(typeSelect.value) !== -1;
           if (ok && q) ok = it.text.indexOf(q) !== -1 || (sq && it.squashed.indexOf(sq) !== -1);
