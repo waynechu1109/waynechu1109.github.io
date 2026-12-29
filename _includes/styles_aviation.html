@@ -85,6 +85,38 @@
       color: #f5b82e;
     }
     .flap-board-links { display: inline-flex; gap: 18px; }
+    .spot-stats { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; margin: 14px 0 6px; }
+    .spot-stat {
+      display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 12px 6px 11px;
+      border-radius: 14px; background: var(--surface); border: 1px solid rgba(var(--line-rgb),.16);
+    }
+    button.spot-stat { font: inherit; cursor: pointer; transition: background .18s ease, border-color .18s ease; }
+    button.spot-stat:hover { background: var(--hover); }
+    button.spot-stat[aria-expanded="true"] { border-color: var(--primary-deep); box-shadow: inset 0 0 0 1px var(--primary-deep); }
+    button.spot-stat .spot-stat-label::after { content: " \25BE"; }
+    .spot-stat-list { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 6px; padding: 12px; border-radius: 14px; background: var(--surface); border: 1px solid rgba(var(--line-rgb),.16); max-height: 260px; overflow-y: auto; }
+    .spot-stat-list[hidden] { display: none; }
+    .spot-stat-list button, .spot-stat-list a {
+      padding: 4px 10px; border-radius: 999px; font: inherit; font-size: .78rem; font-weight: 600; text-decoration: none; cursor: pointer;
+      color: var(--text); background: var(--surface-alt); border: 1px solid rgba(var(--line-rgb),.18);
+    }
+    .spot-stat-list button:hover, .spot-stat-list a:hover { background: var(--hover); }
+    .spot-maker { flex-basis: 100%; display: flex; align-items: center; margin: 10px 2px 2px; min-height: 22px; }
+    .spot-maker:first-child { margin-top: 0; }
+    .spot-maker img { height: 18px; width: auto; max-width: 180px; }
+    .spot-maker span { font-size: .78rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+    [data-theme="dark"] .spot-maker img { filter: brightness(0) invert(.9); }
+    #stat-list-airlines { gap: 8px; }
+    #stat-list-airlines button { display: inline-flex; align-items: center; gap: 8px; padding: 3px 12px 3px 3px; }
+    .spot-logo { width: 30px; height: 30px; border-radius: 50%; object-fit: contain; flex: none; padding: 1px; background: #fff; }
+    .spot-stat-credit { flex-basis: 100%; margin: 4px 2px 0; font-size: .7rem; color: var(--muted); }
+    .spot-stat-list button:disabled { cursor: default; opacity: .55; }
+    [data-theme="dark"] .spot-stat-list { background: var(--surface-alt); border-color: var(--border); }
+    [data-theme="dark"] .spot-stat-list button, [data-theme="dark"] .spot-stat-list a { background: var(--surface); border-color: var(--border); }
+    .spot-stat-n { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 1.45rem; font-weight: 700; color: var(--primary-deep); line-height: 1.1; }
+    .spot-stat-label { font-size: .7rem; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); text-align: center; }
+    @media (max-width: 760px) { .spot-stats { grid-template-columns: repeat(3, 1fr); } }
+    [data-theme="dark"] .spot-stat { background: var(--surface-alt); border-color: var(--border); }
     .flap-board-ig { display: inline-flex; align-items: center; gap: 7px; color: inherit; text-decoration: none; opacity: .75; transition: opacity .18s ease; }
     .flap-board-ig:hover, .flap-board-ig:focus-visible { opacity: 1; text-decoration: underline; text-underline-offset: 3px; }
     .flap-board-ig .icon { width: 12px; height: 12px; fill: currentColor; }
@@ -623,6 +655,8 @@
        the lightbox read it) but not the toggle */
     .photo-card .exif-details { display: none; }
     .photo-title { margin: 0 0 6px; color: var(--ink); font-size: 1.12rem; }
+    .card-logo { width: 22px; height: 22px; border-radius: 50%; object-fit: contain; padding: 1px; background: #fff; vertical-align: -5px; margin-right: 7px; box-shadow: 0 0 0 1px rgba(var(--line-rgb),.14); }
+    .photo-card.is-lead .card-logo { width: 26px; height: 26px; vertical-align: -6px; }
     .photo-caption { margin: 0; color: var(--muted); font-size: .96rem; }
     .photo-date { margin: 2px 0 0; color: var(--muted); font-size: .82rem; font-style: italic; letter-spacing: .04em; }
     .status { display: inline-flex; align-items: center; gap: 5px; margin-left: 10px; font-style: normal; font-size: .76rem; letter-spacing: .02em; }

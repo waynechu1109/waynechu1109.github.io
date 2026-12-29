@@ -158,6 +158,9 @@ header_subtitle: "Selected aircraft photography organized by airport."
         </div>
       </section>
 
+{% include aviation_stats.html %}
+      <script type="application/json" id="airline-logos">{{ site.data.airline_logos | jsonify }}</script>
+
       <script type="application/json" id="spot-map-data">
         {
           "regions": [
@@ -697,25 +700,39 @@ header_subtitle: "Selected aircraft photography organized by airport."
       var ALIAS = { 'JAL': 'Japan Airlines' };
       var AIRLINER = /^(Boeing 7\d7|Airbus|Embraer E1|ATR|Fokker|Douglas DC)/;
       // "Boeing 777-300ER, 737-800 & 787-9" lists three types; bare model numbers borrow the maker named before them
-      function families(aircraft) {
+      function exactTypes(aircraft) {
         var maker = '';
         return aircraft.replace(/\s*\(pair\)/, '').split(/\s*(?:,|&)\s*/).map(function (t) {
           var m = t.match(/^(Airbus|Boeing)\s/);
           if (m) maker = m[1]; else if (maker && /^[A7]\d/.test(t)) t = maker + ' ' + t;
-          var fam = t.match(/^Boeing 7\d7/) || t.match(/^Airbus A3\d\d/);
-          return fam ? fam[0] : t;
+          return t;
         }).filter(function (t, i, all) { return all.indexOf(t) === i; });
       }
+      // a family gathers the variants of one airliner: every 777 under "Boeing 777 family", the A320 and A320neo under
+      // "Airbus A320 family"; the word keeps a family apart from a variant that happens to share its bare name
+      function familyOf(t) {
+        var fam = t.match(/^Boeing 7\d7/) || t.match(/^Airbus A3\d\d/);
+        return fam ? fam[0] + ' family' : t;
+      }
+      var familyMembers = {};
       function fill(select, groups) {
         groups.forEach(function (g) {
-          var names = Object.keys(g.counts).sort(function (a, b) { return a.localeCompare(b); });
+          // a family sorts just ahead of its own variants
+          var key = function (n) { var f = g.family ? familyOf(n) : n; return (f === n ? n.replace(/ family$/, '') + ' \u0000' : f.replace(/ family$/, '') + ' \u0001' + n); };
+          var names = Object.keys(g.counts).sort(function (a, b) { return key(a).localeCompare(key(b)); });
           if (!names.length) return;
           var og = document.createElement('optgroup');
           og.label = g.label;
           names.forEach(function (n) {
+            // the type list offers both a whole family and its single variants; a family with only one variant
+            // would repeat it, so it is left out, and variants sit indented under their family
+            var members = g.family ? familyMembers[n] : null;
+            if (members && Object.keys(members).length < 2) return;
             var o = document.createElement('option');
             o.value = n;
-            o.textContent = n + ' (' + g.counts[n] + ')';
+            var fam = g.family && familyOf(n);
+            var under = fam && fam !== n && familyMembers[fam] && Object.keys(familyMembers[fam]).length > 1;
+            o.textContent = (under ? '\u00a0\u00a0\u00a0' : '') + n + ' (' + g.counts[n] + ')';
             og.appendChild(o);
           });
           select.appendChild(og);
@@ -731,12 +748,19 @@ header_subtitle: "Selected aircraft photography organized by airport."
           n = n.replace(/[\u{1F1E6}-\u{1F1FF}]/gu, '').trim();
           return ALIAS[n] || n;
         });
-        it.types = families(it.card.querySelector('.photo-aircraft').textContent);
+        it.exact = exactTypes(it.card.querySelector('.photo-aircraft').textContent);
+        it.types = it.exact.slice();
+        it.exact.forEach(function (t) {
+          var f = familyOf(t);
+          if (f === t) return;
+          (familyMembers[f] = familyMembers[f] || {})[t] = true;
+          if (it.types.indexOf(f) === -1) it.types.push(f);
+        });
         it.airlines.forEach(function (n) { bump(it.military ? airlineCounts.military : airlineCounts.civil, n); });
         it.types.forEach(function (t) { bump(it.military ? typeCounts.military : AIRLINER.test(t) ? typeCounts.airliner : typeCounts.other, t); });
       });
       fill(airlineSelect, [{ label: 'Civil', counts: airlineCounts.civil }, { label: 'Military', counts: airlineCounts.military }]);
-      fill(typeSelect, [{ label: 'Airliners', counts: typeCounts.airliner }, { label: 'Military', counts: typeCounts.military }, { label: 'Business & other', counts: typeCounts.other }]);
+      fill(typeSelect, [{ label: 'Airliners', counts: typeCounts.airliner, family: true }, { label: 'Military', counts: typeCounts.military }, { label: 'Business & other', counts: typeCounts.other }]);
 
       var filter = 'all';
       var stories = document.getElementById('airframe-stories');
@@ -1074,6 +1098,18 @@ header_subtitle: "Selected aircraft photography organized by airport."
         apply(true);
         filterBar.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
+      // the same logos as the stats card's airline list, set in front of each airline name on the cards
+      var logos = JSON.parse(document.getElementById('airline-logos').textContent);
+      function logo(name) {
+        if (!logos[name]) return null;
+        var img = document.createElement('img');
+        img.className = 'card-logo';
+        img.src = 'media/gallery/aviation_gallery/logos/' + logos[name];
+        img.alt = '';
+        img.width = img.height = 22;
+        img.loading = 'lazy';
+        return img;
+      }
       function shortcut(label, attr, value) {
         var b = document.createElement('button');
         b.type = 'button';
@@ -1089,13 +1125,15 @@ header_subtitle: "Selected aircraft photography organized by airport."
         titleEl.textContent = '';
         parts.forEach(function (part, i) {
           if (i) titleEl.appendChild(document.createTextNode(' / '));
+          var mark = logo(it.airlines[i]);
+          if (mark) titleEl.appendChild(mark);
           titleEl.appendChild(shortcut(part, 'data-airline', it.airlines[i]));
         });
-        if (it.types.length === 1) {
+        if (it.exact.length === 1) {
           var typeEl = it.card.querySelector('.photo-aircraft');
           var label = typeEl.textContent;
           typeEl.textContent = '';
-          typeEl.appendChild(shortcut(label, 'data-type', it.types[0]));
+          typeEl.appendChild(shortcut(label, 'data-type', it.exact[0]));
         }
       });
       document.addEventListener('click', function (e) {

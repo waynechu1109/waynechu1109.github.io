@@ -63,7 +63,7 @@
   shot: "2025-02-28 10:22:53"
   date: "2025-02-28"
   title: "🇹🇼 EVA AIR"
-  aircraft: "Airbus A321-200"
+  aircraft: "Airbus A321"
   regs: ["B-16217"]
   liveries: ["Hello Kitty Pinky Jet"]
   alt: "EVA Air Airbus A321 B-16217 in Hello Kitty Pinky Jet livery taking off at Taiwan Taoyuan International Airport"
@@ -71,7 +71,7 @@
     - group: "Aircraft"
       rows:
         - ["Registration", "B-16217"]
-        - ["Type", "Airbus A321-200"]
+        - ["Type", "Airbus A321"]
         - ["Variant", "A321-211 (sharklets)"]
         - ["MSN", "6585"]
         - ["Engines", "CFM56-5B"]
@@ -1242,9 +1242,9 @@
         - ["MSN", "34265"]
         - ["Line no.", "1372"]
         - ["Delivered", "2006-06-29"]
-        - ["Status", "Still flying with China Airlines Cargo (seen 2026-09); China Airlines is selling four of its eight 747-400Fs to Cargolux for removal in 2027, and which four has not been made public"]
+        - ["Status", "Still flying with China Airlines Cargo (seen 2026-12); China Airlines is selling four of its eight 747-400Fs to Cargolux for removal in 2027, and which four has not been made public"]
       watch:
-        - ["2027-01", "China Airlines hands four 747-400Fs to Cargolux during 2027; check whether this is one of them"]
+        - ["2027-04", "China Airlines hands four 747-400Fs to Cargolux during 2027, and none had been named by 2026-12; check whether this is one of them"]
     - group: "Photo"
       rows:
         - ["Camera", "Sony α6000"]

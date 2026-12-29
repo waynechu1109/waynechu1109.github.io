@@ -30,14 +30,15 @@
   shot: "2026-09-06 19:12:09"
   date: "2026-09-06"
   title: "🇩🇪 Lufthansa"
-  aircraft: "Airbus A380-841"
+  aircraft: "Airbus A380-800"
   regs: ["D-AIML"]
   alt: "Lufthansa Airbus A380 on approach to San Francisco International Airport in golden evening light"
   details:
     - group: "Aircraft"
       rows:
         - ["Registration", "D-AIML"]
-        - ["Type", "Airbus A380-841"]
+        - ["Type", "Airbus A380-800"]
+        - ["Variant", "A380-841"]
         - ["MSN", "149"]
         - ["Engines", "Rolls-Royce Trent 970"]
         - ["First flight", "2013-12-02"]
@@ -381,7 +382,7 @@
         - ["Engines", "GE90-115B"]
         - ["First flight", "2017-03-02"]
         - ["Delivered", "2017-03-29"]
-        - ["Status", "Still flying with EVA Air (seen 2026-06)"]
+        - ["Status", "Still flying with EVA Air (seen 2026-12)"]
       history:
         - ["2017-03-29", "Delivered new to EVA Air"]
         - ["2018-11-25", "Shut down its left engine after a bird strike leaving San Francisco on BR27 and landed back at SFO about 50 minutes later, with no injuries"]

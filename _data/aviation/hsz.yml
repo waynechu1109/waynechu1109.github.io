@@ -9,7 +9,7 @@
     - group: "Aircraft"
       rows:
         - ["Serial", "2057 / 2044"]
-        - ["Type", "Dassault Mirage 2000-5 (pair)"]
+        - ["Type", "Dassault Mirage 2000-5"]
         - ["2057", "Mirage 2000-5Di (two-seat), c/n Di07"]
         - ["2044", "Mirage 2000-5Ei (single-seat), c/n Ei44"]
         - ["Unit", "499th Tactical Fighter Wing, Hsinchu"]

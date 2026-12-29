@@ -1,0 +1,107 @@
+{%- comment %} A row of totals counted from the card data at build time, so it moves on its own as photos are added.
+Aircraft are distinct registrations (a few military photos have none and are left out), types come from each aircraft's
+Type row, airlines from the card titles with their flags dropped (JAL folded into Japan Airlines as the filter does, private
+owners left out), and airports are the sections on this page. {% endcomment -%}
+{%- assign regs = "" | split: "" %}{% assign types = "" | split: "" %}{% assign airlines = "" | split: "" %}{% assign liveries = "" | split: "" -%}
+{%- assign photos = 0 %}{% assign videos = 0 -%}
+{%- for set in site.data.aviation -%}
+  {%- for p in set[1] -%}
+    {%- assign photos = photos | plus: 1 -%}
+    {%- if p.video %}{% assign videos = videos | plus: 1 %}{% endif -%}
+    {%- for r in p.regs %}{% assign regs = regs | push: r %}{% endfor -%}
+    {%- for l in p.liveries %}{% assign liveries = liveries | push: l %}{% endfor -%}
+    {%- assign names = p.title | split: " / " -%}
+    {%- for n in names %}{% assign flag = n | split: " " | first %}{% assign a = n | remove_first: flag | strip %}{% if a == "JAL" %}{% assign a = "Japan Airlines" %}{% endif %}{% unless a == "Private" %}{% assign airlines = airlines | push: a %}{% endunless %}{% endfor -%}
+    {%- for g in p.details %}{% assign g0 = g.group | slice: 0, 8 %}{% if g0 == "Aircraft" %}{% for row in g.rows %}{% if row[0] == "Type" %}{% assign types = types | push: row[1] %}{% endif %}{% endfor %}{% endif %}{% endfor -%}
+  {%- endfor -%}
+{%- endfor -%}
+{%- assign regs = regs | uniq %}{% assign types = types | uniq %}{% assign airlines = airlines | uniq %}{% assign liveries = liveries | uniq -%}
+{%- assign types = types | sort_natural %}{% assign airlines = airlines | sort_natural %}{% assign liveries = liveries | sort_natural -%}
+      <section class="spot-stats" aria-label="Collection totals">
+        <div class="spot-stat"><span class="spot-stat-n">{{ photos }}</span><span class="spot-stat-label">Photos</span></div>
+        <div class="spot-stat"><span class="spot-stat-n">{{ regs.size }}</span><span class="spot-stat-label">Aircraft</span></div>
+        <button type="button" class="spot-stat" aria-expanded="false" aria-controls="stat-list-types"><span class="spot-stat-n">{{ types.size }}</span><span class="spot-stat-label">Types</span></button>
+        <button type="button" class="spot-stat" aria-expanded="false" aria-controls="stat-list-airlines"><span class="spot-stat-n">{{ airlines.size }}</span><span class="spot-stat-label">Airlines &amp; operators</span></button>
+        <button type="button" class="spot-stat" aria-expanded="false" aria-controls="stat-list-airports"><span class="spot-stat-n">{{ site.data.aviation_sections.sections.size }}</span><span class="spot-stat-label">Airports &amp; places</span></button>
+        <button type="button" class="spot-stat" aria-expanded="false" aria-controls="stat-list-liveries"><span class="spot-stat-n">{{ liveries.size }}</span><span class="spot-stat-label">Special liveries</span></button>
+        {%- comment %} one panel per list; picking an entry drives the filters below, jumps to the airport, or searches the livery {% endcomment %}
+        <div class="spot-stat-list" id="stat-list-types" hidden>
+          {%- comment %} types grouped by maker, the makers with the most types first (ties keep the data order) {% endcomment %}
+          {%- assign ranked = "" | split: "" %}
+          {%- for m in site.data.manufacturers %}{% assign n = 0 %}{% assign pre = m.prefix | append: " " %}
+            {%- for x in types %}{% assign head = x | slice: 0, pre.size %}{% if head == pre %}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}
+            {%- if n > 0 %}{% assign padded = n | plus: 1000 %}{% assign tie = 100 | minus: forloop.index | plus: 100 %}{% capture item %}{{ padded }}-{{ tie }}~{{ forloop.index0 }}{% endcapture %}{% assign ranked = ranked | push: item %}{% endif %}
+          {%- endfor %}
+          {%- assign ranked = ranked | sort | reverse %}
+          {%- for r in ranked %}{% assign i = r | split: "~" | last | plus: 0 %}{% assign m = site.data.manufacturers[i] %}{% assign pre = m.prefix | append: " " %}
+          <p class="spot-maker">{% if m.logo %}<img src="media/gallery/aviation_gallery/makers/{{ m.logo }}" alt="{{ m.name }}" loading="lazy"{% if m.height %} style="height: {{ m.height }}px"{% endif %}>{% else %}<span>{{ m.name }}</span>{% endif %}</p>
+            {%- for x in types %}{% assign head = x | slice: 0, pre.size %}{% if head == pre %}<button type="button" data-type="{{ x }}">{{ x | remove_first: pre }}</button>{% endif %}{% endfor %}
+          {%- endfor %}
+        </div>
+        <div class="spot-stat-list" id="stat-list-airlines" hidden>
+          {%- for x in airlines %}{% assign logo = site.data.airline_logos[x] %}<button type="button" data-airline="{{ x }}">
+            {%- if logo %}<img class="spot-logo" src="media/gallery/aviation_gallery/logos/{{ logo }}" alt="" width="30" height="30" loading="lazy">{% endif %}{{ x }}</button>{% endfor %}
+          <p class="spot-stat-credit">Airline logos from FlightAware and RadarBox via the airline-logos collection; military operators show their national aircraft insignia.</p>
+        </div>
+        <div class="spot-stat-list" id="stat-list-airports" hidden>
+          {%- for key in av_order %}{% assign sec = site.data.aviation_sections.sections[key] %}<a href="#{{ sec.id }}">{{ sec.chip }}</a>{% endfor %}
+        </div>
+        <div class="spot-stat-list" id="stat-list-liveries" hidden>
+          {%- for x in liveries %}<button type="button" data-livery="{{ x }}">{{ x }}</button>{% endfor %}
+        </div>
+      </section>
+      <script>
+        (function () {
+          var box = document.querySelector('.spot-stats');
+          if (!box) return;
+          var tiles = Array.prototype.slice.call(box.querySelectorAll('button.spot-stat'));
+          tiles.forEach(function (tile) {
+            tile.addEventListener('click', function () {
+              var open = tile.getAttribute('aria-expanded') !== 'true';
+              tiles.forEach(function (t) {
+                var on = open && t === tile;
+                t.setAttribute('aria-expanded', String(on));
+                document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+              });
+            });
+          });
+          function toFilters() {
+            var bar = document.querySelector('.photo-filter');
+            if (bar) bar.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+          // the filter selects only offer values that some card uses, so an entry without a match is left as plain text
+          function pick(select, value) {
+            if (!select || !Array.prototype.some.call(select.options, function (o) { return o.value === value; })) return false;
+            select.value = value;
+            select.dispatchEvent(new Event('change'));
+            return true;
+          }
+          box.addEventListener('click', function (e) {
+            var b = e.target.closest('.spot-stat-list button');
+            if (!b) return;
+            // each entry is a fresh question, so whatever was filtered before is cleared first
+            var input = document.getElementById('photo-search');
+            ['browse-airline', 'browse-type'].forEach(function (id) { var s = document.getElementById(id); if (s) s.value = ''; });
+            input.value = '';
+            var all = document.querySelector('.photo-filter-chips [data-filter="all"]');
+            if (all) all.click();
+            var ok = true;
+            if (b.dataset.airline) ok = pick(document.getElementById('browse-airline'), b.dataset.airline);
+            else if (b.dataset.type) ok = pick(document.getElementById('browse-type'), b.dataset.type);
+            else if (b.dataset.livery) {
+              input.value = b.dataset.livery;
+              input.dispatchEvent(new Event('input'));
+            }
+            if (ok) toFilters();
+          });
+          // grey out entries the filters cannot show, once the selects have been filled
+          window.addEventListener('load', function () {
+            box.querySelectorAll('[data-airline],[data-type]').forEach(function (b) {
+              var sel = document.getElementById(b.dataset.airline ? 'browse-airline' : 'browse-type');
+              var want = b.dataset.airline || b.dataset.type;
+              var has = sel && Array.prototype.some.call(sel.options, function (o) { return o.value === want; });
+              if (!has) { b.disabled = true; b.title = 'Not available as a filter'; }
+            });
+          });
+        })();
+      </script>
